@@ -1,4 +1,6 @@
-<h1 align="center">GoonerCraft: The Sex Update</h1>
+<h1 align="center">
+  <img src="art/logo.png" alt="GoonerCraft: The Sex Update" width="640">
+</h1>
 
 <p align="center">
   <b>An adult adventure mod for Minecraft.</b><br>
