@@ -1,0 +1,24 @@
+{
+  "anal": true,
+  "order": 1,
+  "start": "intro",
+  "dialogue": "goblin.dialogue.",
+  "xray": {"position": "standing", "steps": {"intro": "start", "slow": "slow", "fast": "fast", "cum": "finish"}},
+  "steps": {
+    "intro": {"action": "NELSON_INTRO", "animation": "animation.goblin.nelson_intro", "loop": true},
+    "slow": {"action": "NELSON_SLOW", "animation": "animation.goblin.nelson_slow", "variants": ["animation.goblin.nelson_slow", "animation.goblin.nelson_slow2"], "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "NELSON_FAST", "animation": "animation.goblin.nelson_fasts", "jump_animation": "animation.goblin.nelson_fastc", "loop": true, "finish": "cum"},
+    "cum": {"action": "NELSON_CUM", "animation": "animation.goblin.nelson_cum", "loop": true, "last": true}
+  },
+  "markers": {
+    "pound": [{"say": "nelsontext1"}, {"sound": "goonercraft:misc.pounding", "horny": 0.04}],
+    "neslon_introDone": [{"goto": "slow", "horny_meter": "show"}],
+    "nelson_slowDone": [{"say": "nelsontext2"}, {"reroll": true, "chance": 0.5}],
+    "neslon_fastSwitch": [{"say": "nelsontext3"}, {"jump_pose": true}],
+    "neslon_fastBackSwitch": [{"restart_if_jumping": true}],
+    "nelsonFastDone": [{"goto": "slow", "partner_only": true}],
+    "cum": [{"say": "nelsontext4"}, {"sound": "goonercraft:misc.smallinserts", "volume": 3.0}],
+    "blackScreen": [{"black_screen": true}],
+    "nelson_cumDone": [{"end": true}]
+  }
+}

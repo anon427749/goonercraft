@@ -1,0 +1,260 @@
+{
+ "girl": "galath",
+ "position": "cowgirl",
+ "hole": "vaginal",
+ "frameW": 96,
+ "frameH": 166,
+ "actions": {
+  "start": {
+   "bare": {
+    "file": "galath_cowgirl_vaginal_start_bare.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom": {
+    "file": "galath_cowgirl_vaginal_start_condom.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom1": {
+    "file": "galath_cowgirl_vaginal_start_condom1.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom2": {
+    "file": "galath_cowgirl_vaginal_start_condom2.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom3": {
+    "file": "galath_cowgirl_vaginal_start_condom3.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom4": {
+    "file": "galath_cowgirl_vaginal_start_condom4.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  },
+  "slow": {
+   "bare": {
+    "file": "galath_cowgirl_vaginal_slow_bare.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom": {
+    "file": "galath_cowgirl_vaginal_slow_condom.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom1": {
+    "file": "galath_cowgirl_vaginal_slow_condom1.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom2": {
+    "file": "galath_cowgirl_vaginal_slow_condom2.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom3": {
+    "file": "galath_cowgirl_vaginal_slow_condom3.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom4": {
+    "file": "galath_cowgirl_vaginal_slow_condom4.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "fast": {
+   "bare": {
+    "file": "galath_cowgirl_vaginal_fast_bare.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom": {
+    "file": "galath_cowgirl_vaginal_fast_condom.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom1": {
+    "file": "galath_cowgirl_vaginal_fast_condom1.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom2": {
+    "file": "galath_cowgirl_vaginal_fast_condom2.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom3": {
+    "file": "galath_cowgirl_vaginal_fast_condom3.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom4": {
+    "file": "galath_cowgirl_vaginal_fast_condom4.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "finish": {
+   "bare": {
+    "file": "galath_cowgirl_vaginal_finish_bare.png",
+    "frames": 94,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   },
+   "condom": {
+    "file": "galath_cowgirl_vaginal_finish_condom.png",
+    "frames": 94,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   },
+   "condom2": {
+    "file": "galath_cowgirl_vaginal_finish_condom2.png",
+    "frames": 94,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   },
+   "torn3": {
+    "file": "galath_cowgirl_vaginal_finish_torn3.png",
+    "frames": 94,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   }
+  },
+  "pullout": {
+   "bare": {
+    "file": "galath_cowgirl_vaginal_pullout_bare.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom": {
+    "file": "galath_cowgirl_vaginal_pullout_condom.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom2": {
+    "file": "galath_cowgirl_vaginal_pullout_condom2.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "torn3": {
+    "file": "galath_cowgirl_vaginal_pullout_torn3.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  }
+ },
+ "action_map": {
+  "RAPE_INTRO": "start",
+  "RAPE_ON_GOING": "fast",
+  "RAPE_CUM": "finish",
+  "RAPE_CUM_IDLE": "finish"
+ },
+ "after_finish": "pullout"
+}

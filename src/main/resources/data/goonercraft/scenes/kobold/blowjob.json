@@ -1,0 +1,133 @@
+{
+  "menu": "action.names.blowjob",
+  "order": 0,
+  "start": "start",
+  "dialogue": "kobold.dialogue.",
+  "steps": {
+    "start": {
+      "action": "STARTBLOWJOB",
+      "animation": "animation.kobold.blowjobStart"
+    },
+    "slow": {
+      "action": "SUCKBLOWJOB_BLINK",
+      "animation": "animation.kobold.blowjobSlowR",
+      "loop": true,
+      "shift": "fast",
+      "finish": "cum",
+      "variants": [
+        "animation.kobold.blowjobSlowR",
+        "animation.kobold.blowjobSlowL",
+        "animation.kobold.blowjobSlowRSwitch",
+        "animation.kobold.blowjobSlowLSwitch"
+      ]
+    },
+    "fast": {
+      "action": "THRUSTBLOWJOB",
+      "animation": "animation.kobold.blowjobFast",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "CUMBLOWJOB",
+      "animation": "animation.kobold.blowjobCum",
+      "last": true
+    }
+  },
+  "markers": {
+    "bjmoan": [
+      {
+        "sound": "goonercraft:girls.kobold.bjmoan"
+      }
+    ],
+    "touch": [{"say": "blowjobtext2"}, 
+      {
+        "sound": "goonercraft:misc.touch"
+      }
+    ],
+    "blackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "blowjobStartMSG1": [{"say": "blowjobtext1"}, 
+      {
+        "hook": "blowjob_camera_1"
+      }
+    ],
+    "blowjobStartMSG2": [
+      {
+        "hook": "blowjob_camera_2"
+      }
+    ],
+    "blowjobStartbreath": [
+      {
+        "one_of": [
+          {
+            "sound": "goonercraft:girls.kobold.lightbreathing#0"
+          },
+          {
+            "sound": "goonercraft:girls.kobold.lightbreathing#1"
+          },
+          {
+            "sound": "goonercraft:girls.kobold.lightbreathing#2"
+          }
+        ]
+      }
+    ],
+    "lipsound": [
+      {
+        "horny": 0.02,
+        "one_of": [
+          {
+            "sound": "goonercraft:girls.allie.lipsound",
+            "volume": 1.5
+          },
+          {
+            "sound": "goonercraft:girls.jenny.lipsound",
+            "volume": 1.5
+          }
+        ]
+      }
+    ],
+    "blowjobStartDone": [
+      {
+        "hook": "blowjob_side_reset",
+        "goto": "slow",
+        "horny_meter": "show"
+      }
+    ],
+    "switch": [{"say": "blowjobtext3"}, 
+      {
+        "hook": "blowjob_switch"
+      }
+    ],
+    "endSwitch": [
+      {
+        "hook": "blowjob_end_switch"
+      }
+    ],
+    "blowjobFastDone": [{"say": "blowjobtext4"}, 
+      {
+        "goto": "slow",
+        "unless_jumping": true
+      }
+    ],
+    "cumLoud": [{"say": "blowjobtext5"}, 
+      {
+        "sound": "goonercraft:misc.smallinserts",
+        "volume": 3.0
+      }
+    ],
+    "cumQuiet": [
+      {
+        "sound": "goonercraft:misc.smallinserts",
+        "volume": 3.0
+      }
+    ],
+    "blowjobCumDone": [
+      {
+        "end": true
+      }
+    ]
+  }
+}

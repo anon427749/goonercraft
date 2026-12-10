@@ -1,0 +1,28 @@
+{
+  "dialogue": "galath.dialogue.",
+  "anal": true,
+  "order": 0,
+  "start": "intro",
+  "xray": {"position": "doggy", "steps": {"intro": "start", "slow": "slow", "fast": "fast", "cum": "finish"}},
+  "steps": {
+    "intro": {"action": "CORRUPT_INTRO", "animation": "animation.galath.corrupt_intro", "loop": true},
+    "slow": {"action": "CORRUPT_SLOW", "animation": "animation.galath.corrupt_slow", "loop": true, "finish": "cum"},
+    "fast": {"action": "CORRUPT_FAST", "animation": "animation.galath.corrupt_soft", "jump_animation": "animation.galath.corrupt_hard", "loop": true, "finish": "cum"},
+    "cum": {"action": "CORRUPT_CUM", "animation": "animation.galath.corrupt_cum", "loop": true, "last": true, "exit": true}
+  },
+  "markers": {
+    "enableBoyCam": [{"say": "corrupttext1"}, {"hook": "corrupt_boy_cam"}],
+    "setCamCorrupt": [{"hook": "corrupt_cam"}],
+    "sexui": [{"horny_meter": "show"}],
+    "pound": [{"sound": "goonercraft:misc.pounding"}],
+    "switchmoan": [{"hook": "switch_moan"}],
+    "addCum": [{"horny": 0.03}],
+    "corruptSwitch": [{"say": "corrupttext2"}, {"goto": "fast", "if_jumping": true}],
+    "corrupt_hard": [{"say": "corrupttext3"}, {"restart_if_jumping": true}],
+    "corrupt_hard_end": [{"goto": "slow"}],
+    "cum": [{"say": "corrupttext4"}, {"sound": "goonercraft:misc.smallinserts", "volume": 2.0}],
+    "creampie": [{"hook": "creampie"}, {"hook": "creampie_galath"}],
+    "clearcum": [{"hook": "clearcum"}],
+    "blackScreen": [{"black_screen": true}]
+  }
+}

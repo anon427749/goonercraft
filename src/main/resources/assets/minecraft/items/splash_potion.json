@@ -1,0 +1,43 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:potion_contents",
+    "cases": [
+      {
+        "when": {
+          "potion": "goonercraft:gender_fluid"
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "goonercraft:item/gender_fluid_splash_potion"
+        }
+      },
+      {
+        "when": {
+          "potion": "goonercraft:iridescent"
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/splash_potion",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": -2766604
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/splash_potion",
+      "tints": [
+        {
+          "type": "minecraft:potion",
+          "default": -13083194
+        }
+      ]
+    }
+  }
+}

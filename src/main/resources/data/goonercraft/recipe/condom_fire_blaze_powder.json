@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "goonercraft_condom_fire",
+  "ingredients": [
+    "goonercraft:condom",
+    "minecraft:blaze_powder"
+  ],
+  "result": {
+    "id": "goonercraft:condom",
+    "count": 1,
+    "components": {
+      "goonercraft:condom_kind": "fire"
+    }
+  }
+}

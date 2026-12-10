@@ -1,0 +1,14 @@
+{
+  "dialogue": "galath.dialogue.",
+  "order": 2,
+  "start": "masterbate",
+  "steps": {
+    "masterbate": {"action": "MASTERBATE", "animation": "animation.galath.masterbate", "loop": true, "exit": true}
+  },
+  "markers": {
+    "breath": [{"sound": "goonercraft:girls.galath.breathing"}],
+    "huh": [{"say": "masterbatetext1"}, {"sound": "goonercraft:girls.galath.huh"}],
+    "goodTiming": [{"sound": "goonercraft:girls.galath.dialog#4"}, {"hook": "good_timing"}],
+    "blackScreenMaster": [{"hook": "black_screen_master"}]
+  }
+}

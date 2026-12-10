@@ -1,0 +1,17 @@
+{
+  "order": 4,
+  "start": "intro",
+  "dialogue": "goblin.dialogue.",
+  "steps": {
+    "intro": {"action": "BREEDING_INTRO_2", "animation": "animation.goblin.breeding_intro_3", "loop": true},
+    "slow": {"action": "BREEDING_SLOW_2", "animation": "animation.goblin.breeding_slow_3", "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "BREEDING_FAST_2", "animation": "animation.goblin.breeding_fast_3", "loop": true, "finish": "cum"},
+    "cum": {"action": "BREEDING_CUM_2", "animation": "animation.goblin.breeding_cum_3", "loop": true, "last": true, "exit": true}
+  },
+  "markers": {
+    "breeding_intro_3Done": [{"goto": "slow"}],
+    "touch": [{"sound": "goonercraft:misc.touch", "volume": 3.0}],
+    "breeding_3_wiggle": [{"hook": "restart_loop", "chance": 0.5}],
+    "breeding_fast_3Done": [{"goto": "slow", "unless_jumping": true}]
+  }
+}

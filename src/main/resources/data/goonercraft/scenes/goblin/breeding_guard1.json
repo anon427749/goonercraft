@@ -1,0 +1,13 @@
+{
+  "order": 3,
+  "start": "intro",
+  "dialogue": "goblin.dialogue.",
+  "steps": {
+    "intro": {"action": "BREEDING_INTRO_1", "animation": "animation.goblin.breeding_intro_2", "loop": true},
+    "hold": {"action": "BREEDING_1", "animation": "animation.goblin.breeding_2", "loop": true, "finish": "cum"},
+    "cum": {"action": "BREEDING_CUM_1", "animation": "animation.goblin.breeding_cum_2", "loop": true, "last": true, "exit": true}
+  },
+  "markers": {
+    "breeding_intro_2Done": [{"goto": "hold"}]
+  }
+}

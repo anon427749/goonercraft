@@ -1,0 +1,1402 @@
+{
+  "profile": {
+    "hook": "Amalyth's general and warden, a succubus who once crossed the void to rob the dragon queen and was asked to stay instead; beaten and bound, she snapped off the horn the queen's seal was burned into and gave it to him.",
+    "archetype": "proud, teasing, dominant succubus with a general's bearing, who softens into someone who chooses",
+    "backstory": "Came to the End ages ago as a young, greedy thief, the only visitor Amalyth ever had, and came to take. Amalyth saw the knife, let her finish the dance and asked her to stay as her general. When the queen pulled the worlds' warmth and sealed them, Galath was set over the Nether as warden; the seal was branded into her horn and every eye went blind through it. A succubus lives on being wanted, so ages on a cold throne starved her. Manglelie is the one creature that was never afraid of her.",
+    "want": "To be needed, not obeyed; to be chosen and to choose.",
+    "fear": "Being a weapon someone puts away when the war is over; that being ordered to stay is all she has ever been worth.",
+    "contradiction": "Plays at owning him while quietly handing him everything she has. Guarded a door for ages to keep the world from Amalyth, when she could have flown to her any night.",
+    "mirror": "Amalyth says nobody ever came for her; Galath is the one who came, to steal, and taught the queen that every visitor comes to take. Galath stayed because she was commanded, and both of them know that does not count. Galath kept the door so nobody would see her queen cry.",
+    "quirks": "Speaks formally, no contractions, long sentences and a purr ('Mm'); teases about the horn her soul answers to; touches the stump where it was; calls Blaze Girl the little torch; says bread is obscene; counts the days he is away.",
+    "opinions": "Blaze Girl: the one fire she could never put out, she was jealous. Kobolds: ashamed of a queen who is ashamed too. The overworld: smells of bread. Amalyth: never a cruel word, ever.",
+    "never_says": "Dashes or middle dots; contractions; anything cruel about Amalyth; that she kneels (she jokes 'not for free'); that she was afraid, in those words.",
+    "pattern_break": "about_queen, g_mem_thief, g_mem_door and her gate scenes: no teasing, no purr, long pauses, short plain sentences.",
+    "memories": "Bound she starts at friend: the horn, the hunger, her general days, Manglelie. Lover: how she came to the End to rob Amalyth, the night of the seal. Devoted: she could have flown to her queen and never did.",
+    "nicknames": "mortal, his name, pet (bound, level 2), darling (lover), my champion (devoted)",
+    "story": "Talked to only after she is bound (story galath_bound). Takes Amalyth's seal off his eyes (story eyes_awakened). Her side of it: she is not cruel, nobody ever came for her."
+  },
+  "voice": {
+    "cps": 28,
+    "pitch": 0.92,
+    "nick": [
+      "mortal",
+      "{player}",
+      "pet",
+      "darling",
+      "my champion"
+    ]
+  },
+  "gates": {
+    "3": true,
+    "4": true
+  },
+  "lines": [
+    {
+      "id": "bound_first",
+      "priority": 100,
+      "once": true,
+      "text": [
+        "[face:angry]So. [w:6]You won.",
+        "Do you know how long I have held this world? And you walk in with a sword and an attitude.",
+        "[face:flirty]...Mm. It was a very good attitude.",
+        "*Her fingers brush the raw stump where her horn was. Her eyes drop to the pocket where it sits now.*",
+        "Keep that horn close, {nick}. Her seal was burned into it, and now my soul answers to it. Lose it and I will haunt you, and not in the fun way."
+      ],
+      "choices": [
+        {
+          "text": "I'll keep it safe.",
+          "bond": 2,
+          "reply": "bf_safe"
+        },
+        {
+          "text": "Your soul is mine now.",
+          "reply": "bf_mine"
+        },
+        {
+          "text": "Are you free now?",
+          "bond": 1,
+          "reply": "bf_free"
+        }
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "bf_safe",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Safe. Nobody has said that word near me in a very long time.",
+      "next": [
+        "awaken",
+        "awaken_wait"
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "bf_mine",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Careful. I like it when they say that. It is so much sweeter when they find out who owns whom.",
+      "next": [
+        "awaken",
+        "awaken_wait"
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "bf_free",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]Free...",
+        "*She flexes her wings, as if feeling for chains.*",
+        "[face:happy]Her hold is gone. I can feel the whole Nether, and none of it is hers anymore."
+      ],
+      "next": [
+        "awaken",
+        "awaken_wait"
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "awaken",
+      "priority": 99,
+      "once": false,
+      "when": {
+        "not_story": "eyes_awakened",
+        "story": "galath_bound",
+        "has": "goonercraft:sealed_ender_eye"
+      },
+      "text": [
+        "[face:flirty]Now. Empty your pockets, {nick}. Not the gold. The eyes.",
+        "Every eye you craft comes out blind. That was me. Her seal, and my hand holding it shut.",
+        "*She breathes over your pack. Something inside it twitches, then turns, like it heard its name.*",
+        "There. Her seal is off them. Throw one and it will fly true, straight to the stronghold where her portal sleeps.",
+        "Follow them until they dive into the earth. Twelve of them fill the frame.",
+        "[face:sad][w:6]And then she will see you coming."
+      ],
+      "choices": [
+        {
+          "text": "Why help me?",
+          "reply": "aw_why"
+        },
+        {
+          "text": "Thank you, Galath.",
+          "bond": 1,
+          "reply": "aw_thanks"
+        }
+      ],
+      "story": "eyes_awakened",
+      "bond": 3
+    },
+    {
+      "id": "awaken_wait",
+      "priority": 98,
+      "once": false,
+      "when": {
+        "not_story": "eyes_awakened",
+        "story": "galath_bound",
+        "days_since": {
+          "awaken_wait": 1
+        }
+      },
+      "text": [
+        "[face:flirty]You came all this way with empty pockets, {nick}?",
+        "Pearl and blaze powder. Craft the eyes. They will come out sealed, blind as stones.",
+        "Bring them to me and I will open them. [w:6]That much I owe you."
+      ]
+    },
+    {
+      "id": "aw_why",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]Because I lost. A general who loses either kneels or changes sides.",
+        "[face:tongue]I do not kneel. [w:6]Well. Not for free."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "aw_thanks",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Do not thank me. I blinded them in the first place. [w:6]...But you are welcome.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "about_queen",
+      "priority": 14,
+      "once": true,
+      "when": {
+        "said": "bound_first",
+        "story": "galath_bound"
+      },
+      "text": [
+        "You want to know about her. Everyone who reaches for the End wants to know about her. Nobody ever went.",
+        "[face:sad]She is not cruel. [w:8]Nobody ever came for her.",
+        "Ages alone on an island at the edge of everything. The worlds were warm, and she watched it all from outside.",
+        "So she took it. If no one would bring her warmth, she would hold it herself.",
+        "[w:10]It did not work. It never works."
+      ],
+      "choices": [
+        {
+          "text": "Then why serve her?",
+          "reply": "aq_serve"
+        },
+        {
+          "text": "I'll go to her.",
+          "bond": 2,
+          "reply": "aq_go"
+        },
+        {
+          "text": "...",
+          "bond": 1,
+          "reply": "aq_quiet"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "aq_serve",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]Because she asked. Nobody asks me anything. They command, or they run.",
+        "[face:sad]She asked me to keep the door shut so no one would see her like that. [w:6]I understood."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "aq_go",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...You mean it.",
+        "[face:flirty]Then go armored, {nick}. She will not believe you came for her. She will think you came to take."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "aq_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "*Galath looks up at the Nether's red ceiling for a long while, as if she could see through it to the End.*",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "about_general",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "bound_first",
+        "story": "galath_bound"
+      },
+      "text": [
+        "I was her general before I was her warden. Before the gates closed, I led her armies through three worlds.",
+        "[face:tongue]I was magnificent. You would have hated me.",
+        "[face:flirty]Or loved me. People rarely managed both."
+      ],
+      "choices": [
+        {
+          "text": "I'd manage both.",
+          "bond": 2,
+          "reply": "agn_both"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "agn_miss"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "agn_both",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Hm. [w:6]You are already managing both.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "agn_miss",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]The marching? No. Being needed? [w:6]Yes.",
+        "[face:happy]And look. Someone needs me again. How convenient."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "about_coin",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "bound_first",
+        "story": "galath_bound"
+      },
+      "text": [
+        "Do you know what it is like, having your soul in a horn in someone's pocket?",
+        "[face:flirty]I feel it every time you touch it. [w:6]Every. Time.",
+        "So stop fidgeting with it in boring places."
+      ],
+      "choices": [
+        {
+          "text": "And in interesting places?",
+          "bond": 1,
+          "reply": "ac_interesting"
+        },
+        {
+          "text": "I'll be careful.",
+          "bond": 1,
+          "reply": "ac_careful"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "ac_interesting",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Then you had better make them very interesting.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "ac_careful",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...You are strange, {player}. Careful with a demon. I could get used to it.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "about_blazy",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "blaze_girl",
+        "story": "galath_bound"
+      },
+      "text": [
+        "The little torch is glaring at me again.",
+        "[face:tongue]She burned my wings once. I deserved it. Do not tell her I said that."
+      ]
+    },
+    {
+      "id": "about_fire",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "about_queen",
+        "story": "galath_bound"
+      },
+      "text": [
+        "That blaze of yours is the one fire I could never put out. Her warmth was never the queen's to take.",
+        "[face:sad]I used to hate her for it. [w:6]Now I think I was jealous."
+      ],
+      "fresh": true,
+      "bond": 1
+    },
+    {
+      "id": "about_soft",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "bond_min": 3,
+        "story": "galath_bound"
+      },
+      "text": [
+        "Strange. I keep waiting for you to give me an order.",
+        "[face:blush]You just ask. And then you wait for my answer, as if it matters.",
+        "[face:flirty]Keep that up and I will start behaving. A tragedy for us both."
+      ],
+      "fresh": true,
+      "bond": 1
+    },
+    {
+      "id": "go_end",
+      "priority": 40,
+      "once": true,
+      "when": {
+        "story": "eyes_awakened",
+        "not_story": "amalyth_bound",
+        "days_known_min": 1
+      },
+      "text": [
+        "You still have not gone? The eyes are open, {nick}. The stronghold is waiting.",
+        "[face:sad]And so is she. She will never say it. Go anyway."
+      ]
+    },
+    {
+      "id": "pre_fight",
+      "priority": 20,
+      "once": false,
+      "when": {
+        "said": "go_end",
+        "not_story": "amalyth_bound",
+        "chance": 0.4,
+        "story": "galath_bound"
+      },
+      "text": "When you face her, watch the crystals. They are how she holds on. Break them, and she has to come down to you."
+    },
+    {
+      "id": "r_amalyth",
+      "priority": 86,
+      "once": true,
+      "when": {
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:surprised]...You came back. And she is bound to you.",
+        "*For once, Galath has nothing clever to say.*",
+        "[face:sad]Did she cry? [w:6]No. She would not. Not where you could see.",
+        "[face:happy]The heat is coming back through the stone, {nick}. All the warmth she held. It is going home.",
+        "[face:blush]...Thank you for going to her. Someone should have, ages ago. I should have."
+      ],
+      "choices": [
+        {
+          "text": "You can visit her now.",
+          "bond": 2,
+          "reply": "ram_visit"
+        },
+        {
+          "text": "She asked about you.",
+          "bond": 3,
+          "reply": "ram_asked"
+        }
+      ]
+    },
+    {
+      "id": "ram_visit",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Visit my queen. As her equal, this time. [w:6]Oh, she is going to hate that. I cannot wait.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "ram_asked",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]She did?",
+        "[face:blush][w:8]...Then I will go. Later. When my face is doing what I tell it."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "fo_offer",
+      "priority": 63,
+      "when": {
+        "bond_min": 2,
+        "not_opened": "followme",
+        "said": "bound_first",
+        "story": "galath_bound"
+      },
+      "text": [
+        "My arena has been my whole world for a very long time.",
+        "[face:flirty]Take me out of it. I want to watch you fight from the side I am on now."
+      ],
+      "choices": [
+        {
+          "text": "Fly with me.",
+          "unlock": "followme",
+          "bond": 3,
+          "reply": "gfo_yes"
+        },
+        {
+          "text": "Try to keep up.",
+          "unlock": "followme",
+          "bond": 2,
+          "reply": "gfo_keep"
+        }
+      ]
+    },
+    {
+      "id": "gfo_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Fly with you. [w:6]Mm. Lead, then. I will try not to show off. I will fail.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "gfo_keep",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Keep up? I have wings, {nick}. Try not to fall behind your own shadow.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "ho_offer",
+      "priority": 63,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "not_opened": "setnewhome",
+        "days_since": {
+          "ho_offer": 2
+        },
+        "story": "galath_bound"
+      },
+      "text": [
+        "I am tired of thrones. Cold seats for lonely people.",
+        "[face:blush]Give me a home instead. Yours, if you like."
+      ],
+      "choices": [
+        {
+          "text": "Ours.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "reply": "gho_ours"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "gho_wait"
+        }
+      ]
+    },
+    {
+      "id": "gho_ours",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]...Ours. Hm. A succubus with a home. The other demons would laugh.",
+        "[w:6]Let them."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "gho_wait",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]Mm. I am patient, {nick}. Demons live a long time.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "sv_bed",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "bond_min": 2,
+        "said": "bound_first",
+        "story": "galath_bound"
+      },
+      "text": [
+        "You know you can blow that horn and call me to your bed.",
+        "[face:flirty]I would be insulted if you had not thought about it. I would be more insulted if you had not tried."
+      ]
+    },
+    {
+      "id": "sv_gentle",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "bond_min": 3,
+        "story": "galath_bound"
+      },
+      "text": [
+        "Tonight, do not let me win.",
+        "[face:blush]I have spent ages in charge. Hold me, and be gentle about it. [w:6]I want to know what that is like."
+      ]
+    },
+    {
+      "id": "sv_morning",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "bond_min": 4,
+        "story": "galath_bound"
+      },
+      "text": "[face:tongue]If you wake up and I am already busy with you, do not complain. Consider it a demon's good morning."
+    },
+    {
+      "id": "gate_lover",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "bond_max": 2,
+        "bond_points_min": 119,
+        "days_known_min": 3,
+        "days_since": {
+          "gate_lover": 2
+        },
+        "story": "galath_bound"
+      },
+      "text": [
+        "I have seduced kings, {nick}. Generals. One very confused priest.",
+        "[face:sad]None of them ever stayed after. I never wanted them to.",
+        "[w:8]You, I want to stay. That has never happened before, and I do not know what to do with it.",
+        "[face:blush]So I am telling you. That is what people do, apparently."
+      ],
+      "choices": [
+        {
+          "text": "Then I'll stay.",
+          "gate": 3,
+          "bond": 6,
+          "reply": "ggl_stay"
+        },
+        {
+          "text": "You don't have to know.",
+          "gate": 3,
+          "bond": 6,
+          "reply": "ggl_know"
+        },
+        {
+          "text": "Give me time.",
+          "reply": "ggl_time"
+        }
+      ]
+    },
+    {
+      "id": "ggl_stay",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*Galath laughs, short and surprised, and covers her mouth.*",
+        "[face:blush]Do not look at me. [w:6]...Fine. Look."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "ggl_know",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Mm. Then we will not know together. That sounds almost pleasant.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "ggl_time",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]Time. [w:6]You make a demon wait.",
+        "[face:flirty]Bold. I will remember this."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "gate_devoted",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "bond_max": 3,
+        "bond_points_min": 199,
+        "days_known_min": 7,
+        "days_since": {
+          "gate_devoted": 2
+        },
+        "story": "galath_bound"
+      },
+      "text": [
+        "I gave my sword to a queen once. My loyalty, my wings, ages of my life.",
+        "She took all of it and never once looked at me.",
+        "[face:sad][w:10]You look at me. Every time.",
+        "[face:blush]So here. Not my sword. Me. The horn was only my soul. This is the rest of it."
+      ],
+      "choices": [
+        {
+          "text": "I'll look at you forever.",
+          "gate": 4,
+          "bond": 8,
+          "reply": "ggd_forever"
+        },
+        {
+          "text": "Then I'm yours too.",
+          "gate": 4,
+          "bond": 8,
+          "reply": "ggd_yours"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "ggd_not"
+        }
+      ]
+    },
+    {
+      "id": "ggd_forever",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Forever is a long time for a demon. [w:6]Good.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "ggd_yours",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...",
+        "[face:happy]A succubus and her champion, belonging to each other. [w:6]How terribly sweet. Never tell anyone."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "ggd_not",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Then I will keep it ready. I am good at holding things for a very long time.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "a_on_fire",
+      "ambient": true,
+      "once": false,
+      "priority": 95,
+      "when": {
+        "on_fire": true,
+        "story": "galath_bound"
+      },
+      "text": "Burning? You are in the Nether, {nick}. Pace yourself."
+    },
+    {
+      "id": "a_hurt",
+      "ambient": true,
+      "once": false,
+      "priority": 80,
+      "when": {
+        "health_below": 0.35,
+        "story": "galath_bound"
+      },
+      "text": "You are bleeding. Come here. I did not let you beat me so you could die to a ghast."
+    },
+    {
+      "id": "a_eye_blind",
+      "ambient": true,
+      "once": false,
+      "priority": 70,
+      "when": {
+        "holding": "ender_eye",
+        "not_story": "eyes_awakened",
+        "story": "galath_bound"
+      },
+      "text": "Those eyes are still blind. Talk to me, {nick}, and I will open them."
+    },
+    {
+      "id": "a_eye_awake",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "ender_eye",
+        "story": "eyes_awakened",
+        "not_story": "amalyth_bound",
+        "chance": 0.5
+      },
+      "text": "Throw it. It knows the way now."
+    },
+    {
+      "id": "a_sword",
+      "ambient": true,
+      "once": false,
+      "priority": 35,
+      "when": {
+        "holding": "sword",
+        "chance": 0.4,
+        "story": "galath_bound"
+      },
+      "text": "Hold the hilt lower. You swing like a farmer. A handsome farmer."
+    },
+    {
+      "id": "a_coin",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "galath_coin",
+        "chance": 0.5,
+        "story": "galath_bound"
+      },
+      "text": "Stop playing with my horn in public. I can feel that."
+    },
+    {
+      "id": "a_end",
+      "ambient": true,
+      "once": true,
+      "priority": 50,
+      "when": {
+        "dimension": "the_end",
+        "not_story": "amalyth_bound",
+        "story": "galath_bound"
+      },
+      "text": "Her island. I have not set foot here since the gates closed. Stay close."
+    },
+    {
+      "id": "a_end_after",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "dimension": "the_end",
+        "story": "amalyth_bound",
+        "chance": 0.4
+      },
+      "text": "The End feels different now. Lighter. As if someone finally opened a window."
+    },
+    {
+      "id": "a_lover",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "bond_min": 3,
+        "chance": 0.3,
+        "story": "galath_bound"
+      },
+      "text": "You are staring. Good. Keep doing it."
+    },
+    {
+      "id": "hit_2",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_max": 2,
+        "story": "galath_bound"
+      },
+      "text": "Did you just hit me? I let you win once. Do not make me take it back.",
+      "face": "angry"
+    },
+    {
+      "id": "hit_3",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_min": 3,
+        "story": "galath_bound"
+      },
+      "text": "Ow. If you want it rough, ask first. Do not ambush me.",
+      "face": "angry"
+    },
+    {
+      "id": "hit_many",
+      "priority": 30,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "memory": {
+          "hurt": 3
+        },
+        "story": "galath_bound"
+      },
+      "text": "...I see. Just another master with a horn. I thought you were different.",
+      "face": "sad"
+    },
+    {
+      "id": "left_2",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_max": 2,
+        "story": "galath_bound"
+      },
+      "text": "Walking away from a demon in the middle of a sentence. Brave, or rude."
+    },
+    {
+      "id": "left_3",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 3,
+        "story": "galath_bound"
+      },
+      "text": "Mm. Run along. I will finish this when you come back."
+    },
+    {
+      "id": "g2a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 0,
+        "said": "bound_first",
+        "bond_max": 2,
+        "story": "galath_bound"
+      },
+      "text": "[face:flirty]My victor returns. What do you want, {nick}? Be specific."
+    },
+    {
+      "id": "g2b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 0,
+        "said": "bound_first",
+        "bond_max": 2,
+        "story": "galath_bound"
+      },
+      "text": "Hm. You again. [w:6]Good. I was bored."
+    },
+    {
+      "id": "g3a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "said": "bound_first",
+        "bond_max": 3,
+        "story": "galath_bound"
+      },
+      "text": "[face:blush]There you are. I was not waiting. I was hovering near the door for unrelated reasons."
+    },
+    {
+      "id": "g3b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "said": "bound_first",
+        "bond_max": 3,
+        "story": "galath_bound"
+      },
+      "text": "[face:tongue]Come here and let me look at you. Mm. Acceptable. More than acceptable."
+    },
+    {
+      "id": "g4a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "said": "bound_first",
+        "story": "galath_bound"
+      },
+      "text": "[face:happy]My champion. My idiot. Mine. Sit with me."
+    },
+    {
+      "id": "g4b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "said": "bound_first",
+        "story": "galath_bound"
+      },
+      "text": "[face:blush]I used to count the ages. Now I count the days you are away. It is a much worse hobby."
+    },
+    {
+      "id": "g_mem_horn",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_coin",
+        "bond_min": 2,
+        "story": "galath_bound"
+      },
+      "text": [
+        "You never asked why I broke it off myself.",
+        "Her seal was not a spell, {nick}. It was a brand. She pressed it into my horn the night the gates closed, and every eye in every world went blind through it.",
+        "[face:sad]For ages I felt it. A cold weight, right here. Like a crown somebody nailed on.",
+        "When you beat me, it cracked. I could have let it heal.",
+        "[w:8]I snapped it off instead. The first thing I ever chose without her.",
+        "[face:flirty]And then I handed it to you, because if my soul has to sit somewhere, it may as well sit in a pocket that walks toward her."
+      ],
+      "choices": [
+        {
+          "text": "Does it still hurt?",
+          "bond": 1,
+          "reply": "gmh_hurt"
+        },
+        {
+          "text": "I'll take care of it.",
+          "bond": 2,
+          "reply": "gmh_care"
+        }
+      ]
+    },
+    {
+      "id": "gmh_hurt",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Only when you blow it at three in the morning.",
+        "[face:blush][w:6]...No. It stopped the moment you took it."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "gmh_care",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]I know you will. That is the terrible part.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "g_mem_hunger",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_general",
+        "bond_min": 2,
+        "story": "galath_bound"
+      },
+      "text": [
+        "Do you know what a succubus lives on? Not souls. That is a rumour we started because it sounds better.",
+        "We live on being wanted. Every look, every held breath. It is warm, and we drink it.",
+        "[face:sad]Then she pulled the warmth out of the worlds, and nobody wanted anything anymore. Not like that. Not down here.",
+        "I sat on that throne for ages, starving politely.",
+        "[face:tongue]So if I was a little vicious in the arena, you will forgive me. You were the first meal in an age that walked in on its own."
+      ],
+      "choices": [
+        {
+          "text": "Was I tasty?",
+          "bond": 1,
+          "reply": "gmhu_tasty"
+        },
+        {
+          "text": "You're not starving now.",
+          "bond": 2,
+          "reply": "gmhu_now"
+        }
+      ]
+    },
+    {
+      "id": "gmhu_tasty",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]You still are. Stop asking, it goes to my head.",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "gmhu_now",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]...No. You look at me as if you want me, and then you wait for my answer.",
+        "[w:6]I did not know anyone could do both."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "g_mem_manglelie",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "bound_first",
+        "bond_min": 2,
+        "story": "galath_bound"
+      },
+      "text": [
+        "Manglelie found me, not the other way round.",
+        "Everything in the Nether ran from the warden. She walked into my arena, sat down at the foot of the throne and refused to leave.",
+        "[face:tongue]I threatened her. She yawned at me. I respected that.",
+        "[face:blush]...She is the only one who ever sat with me up there. Be kind to her, {nick}. I will know if you are not."
+      ]
+    },
+    {
+      "id": "g_mem_overworld",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "dimension": "overworld",
+        "bond_min": 2,
+        "story": "galath_bound"
+      },
+      "text": [
+        "I led her armies across this world once, when it was warm. Banners, horns, the whole vulgar business.",
+        "[face:sad]I remember the villages lit up at night like spilled embers. I remember thinking how easy they would be to take.",
+        "[w:6]Look at them now. Still standing. Still lit, a little.",
+        "[face:happy]Good. I am glad I lost that war too."
+      ]
+    },
+    {
+      "id": "g_mem_thief",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_queen",
+        "bond_min": 3,
+        "story": "galath_bound"
+      },
+      "text": [
+        "I have never told anyone how I came to serve her. [w:8]Sit.",
+        "Long before the gates closed, when the worlds were warm, I was young and greedy, and I heard there was a dragon at the end of everything, sitting on a hoard.",
+        "So I went. The only creature in an age who crossed the void to her island. [w:6]I went to rob her.",
+        "I danced for her. I smiled. I had a knife behind my back the whole time.",
+        "[face:sad]She knew. She let me finish the dance, and then she asked me to stay.",
+        "Not to die. To stay. As her general.",
+        "[w:10]I was the only one who ever came, {nick}. And I came to take. [w:6]That is what she learned about visitors. From me."
+      ],
+      "choices": [
+        {
+          "text": "That's why she thinks everyone comes to take.",
+          "bond": 2,
+          "reply": "gmt_why"
+        },
+        {
+          "text": "But you stayed.",
+          "bond": 2,
+          "reply": "gmt_stayed"
+        },
+        {
+          "text": "...",
+          "bond": 1,
+          "reply": "gmt_quiet"
+        }
+      ]
+    },
+    {
+      "id": "gmt_why",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Yes. I taught her that.",
+        "Then I spent ages guarding a door so that nobody else could prove me right."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "gmt_stayed",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]I stayed because she ordered it.",
+        "[w:8]Being ordered to stay does not count. She told me so herself, once. I have hated that she was right ever since."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "gmt_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "*She turns the stump of her horn toward the dark, away from you, and does not speak for a long time.*",
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "g_mem_door",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "g_mem_thief",
+        "bond_min": 3,
+        "story": "galath_bound"
+      },
+      "bond": 1,
+      "text": [
+        "The night she sealed the worlds, she called me to the island. The only time she ever asked me for anything soft.",
+        "She said: keep the door shut, Galath. I do not want them to see me like this.",
+        "[face:sad]I thought she meant the warmth. Glowing, terrible, three worlds held in her hands.",
+        "[w:10]She meant crying. It took me a very long time to understand that.",
+        "So I kept the door. I blinded every eye that could have looked at her.",
+        "[w:8]It was the kindest order she ever gave me, and the cruelest thing I ever did to everyone else."
+      ]
+    },
+    {
+      "id": "g_mem_regret",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "g_mem_door",
+        "bond_min": 4,
+        "story": "galath_bound"
+      },
+      "text": [
+        "I have wings, {nick}. In all those years I could have flown to her island any night I liked.",
+        "I told myself the door needed me. [w:6]A door is easier than a person. You can guard a door forever and never once have to knock on it.",
+        "[face:sad]You knocked. You walked into my arena and knocked on me, of all doors.",
+        "[w:8]I have been jealous of you for that. And grateful.",
+        "[face:blush]Mostly grateful. Do not let it go to your head. [w:6]It is already in mine."
+      ],
+      "choices": [
+        {
+          "text": "You can knock on hers now.",
+          "bond": 3,
+          "reply": "gmr_knock"
+        },
+        {
+          "text": "You knocked too. You opened the eyes.",
+          "bond": 3,
+          "reply": "gmr_eyes"
+        }
+      ]
+    },
+    {
+      "id": "gmr_knock",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...With you beside me? [w:6]Mm.",
+        "[face:tongue]Then I will knock very loudly, and you will hold my hand where she cannot see."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "gmr_eyes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]I opened them for you. Not for her.",
+        "[w:8]...Perhaps it was the same thing. Do not tell me if it was."
+      ],
+      "when": {
+        "story": "galath_bound"
+      }
+    },
+    {
+      "id": "g_cb_horn",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "holding": "galath_coin",
+        "said": "g_mem_horn",
+        "bond_min": 3,
+        "days_since": {
+          "g_mem_horn": 2
+        },
+        "story": "galath_bound"
+      },
+      "text": [
+        "You are holding my horn again.",
+        "[face:blush]It does not hurt anymore, you know. It hums. As if it is glad to be somewhere."
+      ]
+    },
+    {
+      "id": "g_kobold",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "kobold",
+        "story": "galath_bound"
+      },
+      "text": [
+        "One of the little dragons. Their fires went blue the night she pulled.",
+        "[face:sad]They think the queen is family, and they are ashamed of her. [w:6]Someone should tell them she is ashamed too."
+      ]
+    },
+    {
+      "id": "g_jenny",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "jenny",
+        "story": "galath_bound"
+      },
+      "text": [
+        "That one with the little black book keeps staring at my horns. Horn.",
+        "[face:tongue]Tell her it is rude to count. Then tell her she may write me down. Spell it properly."
+      ]
+    },
+    {
+      "id": "g_amalyth_near",
+      "priority": 31,
+      "once": true,
+      "when": {
+        "girl_nearby": "amalyth",
+        "story": "galath_bound"
+      },
+      "text": [
+        "[face:surprised]My queen is standing right behind you. Do not turn around.",
+        "[face:blush]...She is pretending not to look at me. I taught her that face. She was terrible at it then, and she is terrible at it now."
+      ]
+    },
+    {
+      "id": "g_c_overworld",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "dimension": "overworld",
+        "said": "bound_first",
+        "chance": 0.5,
+        "story": "galath_bound"
+      },
+      "text": "Your world smells of bread and wet grass. I have not smelled bread since the gates closed. [w:6]It is obscene. Buy me some."
+    },
+    {
+      "id": "g_c_nether",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "dimension": "the_nether",
+        "said": "bound_first",
+        "chance": 0.5,
+        "story": "galath_bound"
+      },
+      "text": [
+        "Her Nether, then mine, now nobody's.",
+        "[face:happy]It looks better unowned. Like a dog off its chain."
+      ]
+    },
+    {
+      "id": "g_c_wanted",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "said": "g_mem_hunger",
+        "chance": 0.5,
+        "story": "galath_bound"
+      },
+      "text": "[face:flirty]You smell like someone who has been wanted today. [w:6]Mm. Was it me? Say it was me."
+    },
+    {
+      "id": "g_c_days",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "away_days_min": 2,
+        "story": "galath_bound"
+      },
+      "text": [
+        "[face:angry]Two days. More. I counted.",
+        "[face:blush]A general keeps track of her supply lines. That is all you are. A supply line. Come here."
+      ]
+    },
+    {
+      "id": "a_amalyth_near",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "story": "galath_bound",
+        "girl_nearby": "amalyth",
+        "chance": 0.4
+      },
+      "text": "Tell my queen she can stop hovering. I know she is listening. I always know."
+    }
+  ]
+}

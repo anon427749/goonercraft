@@ -1,0 +1,167 @@
+{
+  "menu": "action.names.anal",
+  "order": 2,
+  "anal": true,
+  "start": "intro",
+  "partner_pose": [
+    0.5,
+    -1.12,
+    0.4,
+    220.0
+  ],
+  "xray": {
+    "position": "doggy",
+    "steps": {
+      "intro": "start",
+      "slow": "slow",
+      "fast": "fast",
+      "cum": "finish"
+    }
+  },
+  "steps": {
+    "intro": {
+      "action": "CORRUPT_INTRO",
+      "animation": "animation.amalyth.corrupt_intro",
+      "loop": true
+    },
+    "slow": {
+      "action": "CORRUPT_SLOW",
+      "animation": "animation.amalyth.corrupt_slow",
+      "loop": true,
+      "finish": "cum"
+    },
+    "fast": {
+      "action": "CORRUPT_FAST",
+      "animation": "animation.amalyth.corrupt_soft",
+      "jump_animation": "animation.amalyth.corrupt_hard",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "CORRUPT_CUM",
+      "animation": "animation.amalyth.corrupt_cum",
+      "loop": true,
+      "last": true
+    }
+  },
+  "markers": {
+    "enableBoyCam": [
+      {
+        "face": "pout"
+      },
+      {
+        "hook": "corrupt_boy_cam"
+      }
+    ],
+    "setCamCorrupt": [
+      {
+        "face": "pout"
+      },
+      {
+        "hook": "corrupt_cam"
+      },
+      {
+        "goto": "slow",
+        "in_step": "intro"
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.hmph"
+      }
+    ],
+    "sexui": [
+      {
+        "face": "blush"
+      },
+      {
+        "horny_meter": "show"
+      }
+    ],
+    "pound": [
+      {
+        "sound": "goonercraft:misc.pounding"
+      },
+      {
+        "sound": "goonercraft:sfx.plap_wet"
+      }
+    ],
+    "switchmoan": [
+      {
+        "hook": "switch_moan"
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.mmm"
+      }
+    ],
+    "addCum": [
+      {
+        "horny": 0.03
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.moan"
+      }
+    ],
+    "corruptSwitch": [
+      {
+        "goto": "fast",
+        "if_jumping": true
+      }
+    ],
+    "corrupt_hard": [
+      {
+        "face": "heart"
+      },
+      {
+        "restart_if_jumping": true
+      }
+    ],
+    "corrupt_hard_end": [
+      {
+        "goto": "slow"
+      }
+    ],
+    "cum": [
+      {
+        "face": "ahegao"
+      },
+      {
+        "sound": "goonercraft:misc.smallinserts",
+        "volume": 2.0
+      },
+      {
+        "sound": "goonercraft:sfx.cum_in"
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.ahh"
+      }
+    ],
+    "creampie": [
+      {
+        "hook": "creampie"
+      },
+      {
+        "hook": "creampie_galath"
+      }
+    ],
+    "clearcum": [
+      {
+        "face": "normal"
+      },
+      {
+        "hook": "clearcum"
+      },
+      {
+        "end": true,
+        "in_step": "cum"
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.aftersessionmoan"
+      }
+    ],
+    "blackScreen": [
+      {
+        "black_screen": true
+      }
+    ]
+  },
+  "undress": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Bee",
+  "animation_group": "bee",
+  "index": {"order": 8, 
+    "description": "character.bee.description",
+    "location": "character.bee.location",
+    "chapter": 1
+  },
+  "bond_gates": {
+    "action.names.followme": 0,
+    "action.names.stopfollowme": 0,
+    "action.names.gohome": 0,
+    "action.names.setnewhome": 0
+  },
+  "babies": true,
+  "fertility": 0.35
+}

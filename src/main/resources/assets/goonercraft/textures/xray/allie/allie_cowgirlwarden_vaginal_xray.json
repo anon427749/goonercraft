@@ -1,0 +1,73 @@
+{
+ "girl": "allie",
+ "position": "cowgirlwarden",
+ "hole": "vaginal",
+ "frameW": 96,
+ "frameH": 166,
+ "actions": {
+  "start": {
+   "bare": {
+    "file": "allie_cowgirlwarden_vaginal_start_bare.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  },
+  "slow": {
+   "bare": {
+    "file": "allie_cowgirlwarden_vaginal_slow_bare.png",
+    "frames": 24,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "fast": {
+   "bare": {
+    "file": "allie_cowgirlwarden_vaginal_fast_bare.png",
+    "frames": 24,
+    "fps": 57.1429,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "finish": {
+   "bare": {
+    "file": "allie_cowgirlwarden_vaginal_finish_bare.png",
+    "frames": 123,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   }
+  },
+  "pullout": {
+   "bare": {
+    "file": "allie_cowgirlwarden_vaginal_pullout_bare.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  }
+ },
+ "action_map": {
+  "REVERSE_COWGIRL_START": "start",
+  "REVERSE_COWGIRL_SLOW": "slow",
+  "REVERSE_COWGIRL_FAST_START": "fast",
+  "REVERSE_COWGIRL_FAST_CONTINUES": "fast",
+  "REVERSE_COWGIRL_CUM": "finish"
+ },
+ "after_finish": "pullout",
+ "warden": true
+}

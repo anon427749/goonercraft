@@ -1,0 +1,283 @@
+{
+  "vaginal": true,
+  "start": "intro",
+  "partner_pose": [
+    0.0,
+    0.0,
+    0.0,
+    180.0
+  ],
+  "xray": {
+    "position": "cowgirl",
+    "steps": {
+      "intro": "start",
+      "hold": "slow",
+      "stare": "slow",
+      "fly": "finish"
+    },
+    "thrust": [
+      "catchStroke",
+      "catchAirStroke"
+    ]
+  },
+  "steps": {
+    "intro": {
+      "action": "BREEDING_INTRO_0",
+      "animation": "animation.amalyth.catch_intro"
+    },
+    "hold": {
+      "action": "BREEDING_SLOW_0",
+      "animation": "animation.amalyth.catch_hold",
+      "loop": true,
+      "finish": "fly",
+      "next": "stare"
+    },
+    "stare": {
+      "action": "BREEDING_FAST_0",
+      "animation": "animation.amalyth.catch_stare",
+      "next": "hold"
+    },
+    "fly": {
+      "action": "BREEDING_CUM_0",
+      "animation": "animation.amalyth.catch_fly",
+      "last": true
+    },
+    "escape": {
+      "action": "JUMP_0",
+      "animation": "animation.amalyth.catch_escape",
+      "last": true
+    }
+  },
+  "markers": {
+    "catchIntroRoar": [
+      {
+        "sound": "minecraft:entity.ender_dragon.growl",
+        "volume": 0.6
+      },
+      {
+        "hook": "catch_start"
+      }
+    ],
+    "catchHit": [
+      {
+        "sound": "minecraft:entity.player.hurt",
+        "volume": 0.8
+      },
+      {
+        "sound": "goonercraft:misc.slap",
+        "volume": 0.6
+      }
+    ],
+    "catchLand": [
+      {
+        "sound": "minecraft:entity.generic.big_fall",
+        "volume": 0.8
+      },
+      {
+        "sound": "minecraft:entity.ender_dragon.flap",
+        "volume": 0.7
+      }
+    ],
+    "catchWings": [
+      {
+        "sound": "minecraft:entity.ender_dragon.flap",
+        "volume": 0.5
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.giggle"
+      }
+    ],
+    "catchTease": [
+      {
+        "sound": "goonercraft:voice.amalyth.hmph",
+        "volume": 0.7
+      }
+    ],
+    "catchInsert": [
+      {
+        "sound": "goonercraft:misc.inserts",
+        "horny_meter": "reset"
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.ahh"
+      }
+    ],
+    "catchFull": [
+      {
+        "sound": "goonercraft:sfx.squish",
+        "volume": 0.5
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.moan"
+      }
+    ],
+    "catchIntroDone": [
+      {
+        "goto": "hold",
+        "horny_meter": "show"
+      }
+    ],
+    "catchStroke": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.35,
+        "horny": 0.015
+      },
+      {
+        "one_of": [
+          {
+            "sound": "goonercraft:voice.amalyth.mmm",
+            "weight": 3,
+            "volume": 1.0
+          },
+          {
+            "sound": "goonercraft:voice.amalyth.heavybreathing",
+            "weight": 1,
+            "volume": 1.0
+          },
+          {
+            "sound": "goonercraft:voice.amalyth.moan",
+            "weight": 1,
+            "volume": 1.0
+          }
+        ]
+      },
+      {
+        "hook": "catch_stroke"
+      }
+    ],
+    "catchBeat": [
+      {
+        "hook": "catch_beat"
+      }
+    ],
+    "catchStareOn": [
+      {
+        "sound": "minecraft:entity.enderman.stare",
+        "volume": 0.6
+      },
+      {
+        "hook": "stare_on"
+      }
+    ],
+    "catchStareOff": [
+      {
+        "hook": "stare_off"
+      }
+    ],
+    "catchStareDone": [
+      {
+        "hook": "stare_done"
+      }
+    ],
+    "catchShove": [
+      {
+        "sound": "minecraft:entity.player.attack.knockback"
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.ahh"
+      },
+      {
+        "horny_meter": "hide"
+      }
+    ],
+    "catchThud": [
+      {
+        "sound": "minecraft:entity.generic.small_fall"
+      },
+      {
+        "sound": "minecraft:entity.ender_dragon.flap",
+        "volume": 0.4
+      }
+    ],
+    "catchHiss": [
+      {
+        "sound": "goonercraft:voice.amalyth.hmph"
+      },
+      {
+        "sound": "minecraft:entity.ender_dragon.growl",
+        "volume": 0.35
+      }
+    ],
+    "catchBlink": [
+      {
+        "sound": "minecraft:entity.enderman.teleport",
+        "volume": 0.8
+      }
+    ],
+    "catchEscapeDone": [
+      {
+        "end": true
+      }
+    ],
+    "catchHug": [
+      {
+        "sound": "goonercraft:voice.amalyth.giggle"
+      }
+    ],
+    "catchFlap": [
+      {
+        "sound": "minecraft:entity.ender_dragon.flap",
+        "volume": 0.8
+      }
+    ],
+    "catchAirStroke": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.6,
+        "horny": 0.03
+      },
+      {
+        "one_of": [
+          {
+            "sound": "goonercraft:voice.amalyth.ahh",
+            "weight": 1,
+            "volume": 1.0
+          },
+          {
+            "sound": "goonercraft:voice.amalyth.moan",
+            "weight": 1,
+            "volume": 1.0
+          }
+        ]
+      }
+    ],
+    "catchCum": [
+      {
+        "sound": "goonercraft:misc.cuminflation#0",
+        "volume": 1.6
+      },
+      {
+        "sound": "goonercraft:sfx.cum_in"
+      },
+      {
+        "sound": "goonercraft:voice.amalyth.ahh"
+      },
+      {
+        "horny_meter": "hide"
+      }
+    ],
+    "catchKiss": [
+      {
+        "sound": "goonercraft:voice.amalyth.mmm"
+      }
+    ],
+    "catchRelease": [
+      {
+        "sound": "goonercraft:voice.amalyth.giggle"
+      },
+      {
+        "hook": "catch_release"
+      }
+    ],
+    "catchDrop": [
+      {
+        "hook": "catch_drop"
+      },
+      {
+        "end": true
+      }
+    ]
+  },
+  "undress": true
+}

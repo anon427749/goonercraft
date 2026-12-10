@@ -1,0 +1,295 @@
+{
+  "menu": "enderwoman.menu.dont_look",
+  "order": 3,
+  "start": "offer",
+  "dialogue": "enderwoman.dialogue.",
+  "vaginal": true,
+  "undress": true,
+  "undress_at": {
+    "step": "strip",
+    "seconds": 1.3
+  },
+  "steps": {
+    "offer": {
+      "action": "TOUCH_BOOBS_INTRO",
+      "animation": "animation.ender.dl_offer"
+    },
+    "strip": {
+      "action": "HUGSELECTED",
+      "animation": "animation.ender.dl_strip",
+      "overlay": "minecraft:textures/misc/pumpkinblur.png"
+    },
+    "slow": {
+      "action": "TOUCH_BOOBS_SLOW",
+      "animation": "animation.ender.dl_slow",
+      "loop": true,
+      "shift": "fast",
+      "finish": "cum",
+      "use": "caught",
+      "use_hint": "enderwoman.hint.unmask",
+      "overlay": "minecraft:textures/misc/pumpkinblur.png"
+    },
+    "fast": {
+      "action": "TOUCH_BOOBS_FAST",
+      "animation": "animation.ender.dl_fast",
+      "loop": true,
+      "finish": "cum",
+      "use": "caught",
+      "use_hint": "enderwoman.hint.unmask",
+      "overlay": "minecraft:textures/misc/pumpkinblur.png"
+    },
+    "cum": {
+      "action": "TOUCH_BOOBS_CUM",
+      "animation": "animation.ender.dl_cum",
+      "overlay": "minecraft:textures/misc/pumpkinblur.png"
+    },
+    "unmask": {
+      "action": "HEAD_PAT",
+      "animation": "animation.ender.dl_unmask",
+      "last": true
+    },
+    "caught": {
+      "action": "HUG",
+      "animation": "animation.ender.dl_caught",
+      "last": true
+    }
+  },
+  "markers": {
+    "dlofferMSG1": [
+      {
+        "sound": "goonercraft:voice.enderwoman.breath"
+      }
+    ],
+    "dlofferMSG2": [
+      {
+        "sound": "minecraft:entity.enderman.teleport",
+        "volume": 0.3,
+        "hook": "blink"
+      },
+      {
+        "sound": "minecraft:block.pumpkin.carve",
+        "volume": 0.6
+      }
+    ],
+    "dlofferMSG3": [
+      {
+        "sound": "minecraft:item.armor.equip_generic"
+      },
+      {
+        "sound": "goonercraft:voice.enderwoman.giggle"
+      }
+    ],
+    "dlofferDone": [
+      {
+        "goto": "strip"
+      }
+    ],
+    "dlstripMSG1": [
+      {
+        "sound": "goonercraft:voice.enderwoman.giggle"
+      }
+    ],
+    "dlstripPuff": [
+      {
+        "sound": "minecraft:entity.enderman.teleport",
+        "volume": 0.4,
+        "hook": "blink"
+      }
+    ],
+    "dlstripMSG2": [
+      {
+        "sound": "goonercraft:misc.touch#0"
+      }
+    ],
+    "dlstripMSG3": [
+      {
+        "sound": "minecraft:entity.generic.small_fall"
+      }
+    ],
+    "dlstripMSG4": [
+      {
+        "sound": "goonercraft:misc.smallinserts",
+        "horny_meter": "reset"
+      },
+      {
+        "sound": "goonercraft:voice.enderwoman.ahh"
+      }
+    ],
+    "dlstripMSG5": [
+      {
+        "sound": "goonercraft:sfx.squish",
+        "volume": 0.4
+      },
+      {
+        "sound": "goonercraft:voice.enderwoman.mmm"
+      }
+    ],
+    "dlstripDone": [
+      {
+        "goto": "slow",
+        "horny_meter": "show"
+      }
+    ],
+    "dlslowMSG1": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.33,
+        "horny": 0.012
+      },
+      {
+        "one_of": [
+          {
+            "sound": "goonercraft:voice.enderwoman.mmm",
+            "weight": 1
+          },
+          {
+            "sound": "goonercraft:voice.enderwoman.breath",
+            "weight": 3
+          }
+        ]
+      }
+    ],
+    "dlfastMSG1": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.7,
+        "horny": 0.025
+      },
+      {
+        "one_of": [
+          {
+            "sound": "goonercraft:voice.enderwoman.ahh",
+            "weight": 1
+          },
+          {
+            "sound": "goonercraft:voice.enderwoman.mmm",
+            "weight": 1
+          },
+          {
+            "sound": "goonercraft:voice.enderwoman.breath",
+            "weight": 3
+          }
+        ]
+      }
+    ],
+    "dlfastReady": [
+      {
+        "restart_if_jumping": true
+      }
+    ],
+    "dlfastDone": [
+      {
+        "goto": "slow"
+      }
+    ],
+    "dlcumMSG1": [
+      {
+        "sound": "goonercraft:misc.cuminflation#0",
+        "volume": 1.6
+      },
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 1.4
+      },
+      {
+        "sound": "goonercraft:voice.enderwoman.ahh"
+      }
+    ],
+    "dlcumMSG2": [
+      {
+        "sound": "goonercraft:voice.enderwoman.ahh"
+      }
+    ],
+    "dlcumMSG3": [
+      {
+        "sound": "goonercraft:voice.enderwoman.breath",
+        "horny_meter": "hide"
+      }
+    ],
+    "dlcumMSG4": [
+      {
+        "sound": "goonercraft:voice.enderwoman.breath"
+      }
+    ],
+    "dlcumMSG5": [
+      {
+        "sound": "goonercraft:voice.enderwoman.mmm"
+      }
+    ],
+    "dlcumDone": [
+      {
+        "goto": "unmask"
+      }
+    ],
+    "dlunmaskMSG1": [
+      {
+        "sound": "minecraft:item.armor.equip_generic",
+        "volume": 0.6
+      }
+    ],
+    "dlunmaskMSG2": [
+      {
+        "sound": "goonercraft:voice.enderwoman.ahh"
+      }
+    ],
+    "dlunmaskMSG3": [
+      {
+        "sound": "minecraft:block.wood.fall",
+        "volume": 0.5
+      },
+      {
+        "sound": "goonercraft:voice.enderwoman.breath"
+      }
+    ],
+    "dlunmaskBlink": [
+      {
+        "sound": "minecraft:entity.enderman.teleport",
+        "volume": 0.8,
+        "hook": "vanish"
+      }
+    ],
+    "dlunmaskDone": [
+      {
+        "end": true
+      }
+    ],
+    "dlcaughtMSG1": [
+      {
+        "sound": "minecraft:item.armor.equip_generic",
+        "volume": 0.6
+      }
+    ],
+    "dlcaughtMSG2": [
+      {
+        "sound": "goonercraft:voice.enderwoman.ahh",
+        "horny_meter": "hide"
+      }
+    ],
+    "dlcaughtMSG3": [
+      {
+        "sound": "minecraft:block.wood.fall",
+        "volume": 0.5
+      },
+      {
+        "sound": "goonercraft:voice.enderwoman.breath"
+      }
+    ],
+    "dlcaughtBlink": [
+      {
+        "sound": "minecraft:entity.enderman.teleport",
+        "volume": 0.8,
+        "hook": "vanish"
+      }
+    ],
+    "dlcaughtDone": [
+      {
+        "end": true
+      }
+    ],
+    "sexUiOn": [
+      {
+        "horny_meter": "show"
+      }
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "_comment": "Names and credits of the skins villager women sell. Every pack in skins/ is sold at random by every villager woman, listed here or not; an entry adds its name and author, sold false keeps it out of the shop. retired = skins older versions shipped: copies of them still in a player's skin folder are left out.",
+  "skins": [
+    {
+      "file": "Android 18A.zip",
+      "name": "Android 18",
+      "author": "4shyan"
+    },
+    {
+      "file": "Undyne.zip",
+      "name": "Undyne",
+      "author": "4shyan"
+    },
+    {
+      "file": "Tohru.zip",
+      "name": "Tohru",
+      "author": "4shyan"
+    },
+    {
+      "file": "Burnice White.zip",
+      "name": "Burnice White",
+      "author": "Kxmoda"
+    },
+    {
+      "file": "Nicole.zip",
+      "name": "Nicole",
+      "author": "Toast"
+    },
+    {
+      "file": "Lucoa.zip",
+      "name": "Lucoa",
+      "author": "4shyan"
+    },
+    {
+      "file": "Jane Doe.zip",
+      "name": "Jane Doe",
+      "author": "4shyan"
+    },
+    {
+      "file": "Toriel.zip",
+      "name": "Toriel",
+      "author": "4shyan"
+    },
+    {
+      "file": "Lady Dimitrescu.zip",
+      "name": "Lady Dimitrescu",
+      "author": "A2BR"
+    },
+    {
+      "file": "Chun Li.zip",
+      "name": "Chun Li",
+      "author": "A2BR"
+    },
+    {
+      "file": "Elma.zip",
+      "name": "Elma",
+      "author": "4shyan"
+    },
+    {
+      "file": "Chica.zip",
+      "name": "Chica",
+      "author": "4shyan"
+    },
+    {
+      "file": "Femcell.zip",
+      "name": "Femcell",
+      "author": "4shyan"
+    },
+    {
+      "file": "Arlecchino.zip",
+      "name": "Arlecchino",
+      "author": "Toast"
+    },
+    {
+      "file": "Rouge.zip",
+      "name": "Rouge",
+      "author": "Kxmoda and Resident Neco Arc"
+    },
+    {
+      "file": "Cheelai.zip",
+      "name": "Cheelai",
+      "author": "4shyan"
+    },
+    {
+      "file": "Sun Flower.zip",
+      "name": "Sun Flower",
+      "author": "4shyan"
+    },
+    {
+      "file": "Ankha.zip",
+      "name": "Ankha",
+      "author": "Resident Shiba"
+    },
+    {
+      "file": "Sylveon.zip",
+      "name": "Sylveon",
+      "author": ""
+    },
+    {
+      "file": "Meru.zip",
+      "name": "Meru",
+      "author": "4shyan"
+    },
+    {
+      "file": "Boa Hancock.zip",
+      "name": "Boa Hancock",
+      "author": ""
+    },
+    {
+      "file": "Boosette.zip",
+      "name": "Boosette",
+      "author": "Kxmoda"
+    },
+    {
+      "file": "Malenia.zip",
+      "name": "Malenia",
+      "author": "sneck4510"
+    },
+    {
+      "file": "Vermeil.zip",
+      "name": "Vermeil",
+      "author": ""
+    },
+    {
+      "file": "Hex Mother.zip",
+      "name": "Hex Mother",
+      "author": "A2BR"
+    },
+    {
+      "file": "Priscilla.zip",
+      "name": "Priscilla",
+      "author": "soorata"
+    },
+    {
+      "file": "Perona.zip",
+      "name": "Perona",
+      "author": "Resident Neco Arc"
+    },
+    {
+      "file": "Minotaur.zip",
+      "name": "Minotaur",
+      "author": "JxstChloe"
+    },
+    {
+      "file": "Lakitu.zip",
+      "name": "Lakitu",
+      "author": "Resident Neco Arc"
+    },
+    {
+      "file": "Moon Bee.zip",
+      "name": "Moon Bee",
+      "author": ""
+    },
+    {
+      "file": "Sun Bee.zip",
+      "name": "Sun Bee",
+      "author": ""
+    },
+    {
+      "file": "Bee Queen.zip",
+      "name": "Bee Queen",
+      "author": "ToniCloud"
+    },
+    {
+      "file": "Succubuzz.zip",
+      "name": "Succubuzz",
+      "author": "Resident Shiba"
+    },
+    {
+      "file": "Honey Bee.zip",
+      "name": "Honey Bee",
+      "author": "Resident Neco Arc"
+    },
+    {
+      "file": "Shaula.zip",
+      "name": "Shaula",
+      "author": ""
+    },
+    {
+      "file": "Magma Girl.zip",
+      "name": "Magma Girl",
+      "author": "s8duoX"
+    },
+    {
+      "file": "Koopa.zip",
+      "name": "Koopa",
+      "author": "Resident Neco Arc"
+    },
+    {
+      "file": "Bunny Waitress.zip",
+      "name": "Bunny Waitress",
+      "author": "Shift_JM"
+    },
+    {
+      "file": "Lola Reindeer.zip",
+      "name": "Lola Reindeer",
+      "author": ""
+    },
+    {
+      "file": "Purple Goblins.zip",
+      "name": "Purple Goblins",
+      "author": ""
+    },
+    {
+      "file": "Ankha Goblins.zip",
+      "name": "Ankha Goblins",
+      "author": ""
+    },
+    {
+      "file": "Tribal Goblins.zip",
+      "name": "Tribal Goblins",
+      "author": "VyP3X"
+    },
+    {
+      "file": "Teddy Goblins.zip",
+      "name": "Teddy Goblins",
+      "author": "Resident Neco Arc"
+    },
+    {
+      "file": "Rabbit Goblins.zip",
+      "name": "Rabbit Goblins",
+      "author": "Resident Neco Arc"
+    },
+    {
+      "file": "White Dragon Kobolds.zip",
+      "name": "White Dragon Kobolds",
+      "author": ""
+    },
+    {
+      "file": "Salazzle Kobolds.zip",
+      "name": "Salazzle Kobolds",
+      "author": "A2BR"
+    },
+    {
+      "file": "Ant Kobolds.zip",
+      "name": "Ant Kobolds",
+      "author": "VyP3X"
+    },
+    {
+      "file": "Deathclaw Kobolds.zip",
+      "name": "Deathclaw Kobolds",
+      "author": ""
+    },
+    {
+      "file": "Raptor Kobolds.zip",
+      "name": "Raptor Kobolds",
+      "author": "A2BR"
+    },
+    {
+      "file": "Elliot Hooters.zip",
+      "name": "Elliot Hooters",
+      "author": "A2BR"
+    },
+    {
+      "file": "Elliot Pajama.zip",
+      "name": "Elliot Pajama",
+      "author": "A2BR"
+    },
+    {
+      "file": "Jenny x Warden.zip",
+      "name": "Jenny x Warden",
+      "author": "sneck4510",
+      "sold": false
+    },
+    {
+      "file": "Bia x Warden.zip",
+      "name": "Bia x Warden",
+      "author": "sneck4510",
+      "sold": false
+    }
+  ],
+  "retired": [
+    "(1.1)Cammy Classic.zip",
+    "(1.2)Elastigirl.zip",
+    "Vault Girl.zip",
+    "(1.2)Alice The Angel.zip",
+    "(2.4)Chubby Girl.zip",
+    "(1.2)(ShortHair)(New)Marika Rework.zip",
+    "ankha goth.zip",
+    "TsunadeDelux.zip",
+    "(1.5)(ShorHair)Bowsette.zip",
+    "varesa瓦雷莎 (3).zip",
+    "Power Bia-Model.zip",
+    "Tiger.zip",
+    "Cow Girl for Ellie.zip",
+    "Wolffy.zip",
+    "(default)Ms.Pamela.zip",
+    "ChelGoth.zip",
+    "(FIXV2)Ada Wong.zip",
+    "(1.2)Widowmaker.zip",
+    "(3.4)HexManiac.zip",
+    "Raiden_Shogun_1.1 (2).zip",
+    "(1.5 Re created) Esdeath.zip",
+    "2b wfm.zip",
+    "Arctic Bunny.zip",
+    "(1.0)Emma Frost.zip",
+    "(1.3)(SideTips)Cynthia.zip",
+    "(1.7)(normal)CreeperGirl.zip",
+    "(1.0)(normal(Gardevoir(ellie).zip",
+    "Female Allay Allie_Model.zip",
+    "Poisonous_Bee.zip",
+    "Tinker Bell.zip",
+    "BubbleSlime.zip",
+    "Slime Girl remake clothes.zip",
+    "haloweenie (1).zip",
+    "Marionette_Nude.zip",
+    "Albedo.zip"
+  ]
+}

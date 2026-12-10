@@ -1,0 +1,34 @@
+{
+  "vaginal": true,
+  "menu": "action.names.reversecowgirl",
+  "order": 1,
+  "start": "start",
+  "dialogue": "allie.dialogue.",
+  "xray": {"position": "cowgirl", "steps": {"start": "start", "slow": "slow", "fast_start": "fast", "fast": "fast", "cum": "finish"}, "thrust": ["pounding"]},
+  "steps": {
+    "start": {"action": "REVERSE_COWGIRL_START", "animation": "animation.allie.reverse_cowgirl_start", "loop": true},
+    "slow": {"action": "REVERSE_COWGIRL_SLOW", "animation": "animation.allie.reverse_cowgirl_slow1", "variants": ["animation.allie.reverse_cowgirl_slow1", "animation.allie.reverse_cowgirl_slow2", "animation.allie.reverse_cowgirl_slow3"], "loop": true, "shift": "fast_start", "finish": "cum"},
+    "fast_start": {"action": "REVERSE_COWGIRL_FAST_START", "animation": "animation.allie.reverse_cowgirl_fasts", "loop": true, "finish": "cum"},
+    "fast": {"action": "REVERSE_COWGIRL_FAST_CONTINUES", "animation": "animation.allie.reverse_cowgirl_fastc1", "variants": ["animation.allie.reverse_cowgirl_fastc1", "animation.allie.reverse_cowgirl_fastc2", "animation.allie.reverse_cowgirl_fastc3"], "loop": true, "finish": "cum"},
+    "cum": {"action": "REVERSE_COWGIRL_CUM", "animation": "animation.allie.reverse_cowgirl_cum", "last": true}
+  },
+  "markers": {
+    "giggle": [{"say": "reversecowgirltext1"}, {"sound": "goonercraft:girls.allie.giggle"}],
+    "pounding": [{"sound": "goonercraft:misc.pounding"}],
+    "moan": [{"sound": "goonercraft:girls.allie.moan"}],
+    "mmm": [{"say": "reversecowgirltext2"}, {"sound": "goonercraft:girls.allie.mmm"}],
+    "slide": [{"one_of": [{"sound": "goonercraft:misc.slide#0"}, {"sound": "goonercraft:misc.slide#1"}, {"sound": "goonercraft:misc.slide#4"}, {"sound": "goonercraft:misc.slide#6"}]}],
+    "openSexUi": [{"horny_meter": "show"}],
+    "slowMoan": [{"say": "reversecowgirltext3"}, {"sound": "goonercraft:girls.allie.ahh", "chance": 0.5}, {"horny": 0.02}],
+    "cowgirlSlowDone": [{"reroll": true}],
+    "fastMoan": [{"say": "reversecowgirltext4"}, {"horny": 0.04}, {"sound": "goonercraft:girls.allie.moan", "chance": 0.5}],
+    "fastSwitch": [
+      {"goto": "fast", "if_jumping": true, "in_step": "fast_start"},
+      {"restart_if_jumping": true, "reroll": true, "if_jumping": true, "in_step": "fast"}
+    ],
+    "cum": [{"say": "reversecowgirltext5"}, {"sound": "goonercraft:misc.inserts", "volume": 6.0}],
+    "aftermoan": [{"sound": "goonercraft:girls.allie.aftersessionmoan"}],
+    "blackscreen": [{"black_screen": true}],
+    "cowgirl_cumDone": [{"hook": "give_back_inventory", "partner_only": true}, {"end": true}]
+  }
+}

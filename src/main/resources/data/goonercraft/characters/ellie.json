@@ -1,0 +1,33 @@
+{
+  "name": "Ellie",
+  "animation_group": "ellie",
+  "index": {
+    "order": 1,
+    "description": "character.ellie.description",
+    "location": "character.ellie.location",
+    "chapter": 1
+  },
+  "babies": true,
+  "fertility": 0.2,
+  "deep": true,
+  "services": {
+    "goonercraft:ellie/carry": {
+      "price": {
+        "item": "minecraft:iron_ingot",
+        "count": 6
+      }
+    },
+    "goonercraft:ellie/cowgirl": {
+      "price": {
+        "item": "minecraft:diamond",
+        "count": 2
+      }
+    },
+    "goonercraft:ellie/missionary": {
+      "price": {
+        "item": "minecraft:diamond",
+        "count": 2
+      }
+    }
+  }
+}

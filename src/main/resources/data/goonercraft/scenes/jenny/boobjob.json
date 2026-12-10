@@ -1,0 +1,144 @@
+{
+  "menu": "action.names.boobjob",
+  "order": 1,
+  "start": "start",
+  "dialogue": "jenny.dialogue.",
+  "steps": {
+    "start": {
+      "action": "PAIZURI_START",
+      "animation": "animation.jenny.paizuri_start"
+    },
+    "slow": {
+      "action": "PAIZURI_SLOW",
+      "animation": "animation.jenny.paizuri_slow",
+      "loop": true,
+      "shift": "fast",
+      "finish": "cum"
+    },
+    "fast": {
+      "action": "PAIZURI_FAST",
+      "animation": "animation.jenny.paizuri_fast",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "PAIZURI_CUM",
+      "animation": "animation.jenny.paizuri_cum",
+      "last": true
+    }
+  },
+  "markers": {
+    "boobjob_camera": [
+      {
+        "hook": "boobjob_camera"
+      }
+    ],
+    "paizuri_startStep": [
+      {
+        "hook": "step_sound"
+      }
+    ],
+    "paizuriStartMSG1": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "horny": 0.02,
+        "say": "boobjobtext1"
+      }
+    ],
+    "paizuri_startDone": [
+      {
+        "goto": "slow",
+        "horny_meter": "reset"
+      },
+      {
+        "horny_meter": "show"
+      }
+    ],
+    "paizuriSlowMSG1": [{"say": "boobjobtext4"}, 
+      {
+        "sound": "goonercraft:misc.pounding",
+        "horny": 0.02
+      }
+    ],
+    "paizuriReady": [
+      {
+        "restart_if_jumping": true
+      }
+    ],
+    "paizuriFastMSG1": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "horny": 0.04,
+        "say": "boobjobtext2"
+      },
+      {
+        "one_of": [
+          {
+            "sound": "goonercraft:girls.jenny.mmm"
+          },
+          {
+            "sound": "goonercraft:girls.jenny.ahh"
+          }
+        ]
+      }
+    ],
+    "paizuri_fastDone": [
+      {
+        "goto": "slow",
+        "hook": "paizuri_camera"
+      }
+    ],
+    "paizuri_cumStart": [
+      {
+        "hook": "paizuri_cum_camera"
+      }
+    ],
+    "paizuri_cumDone": [
+      {
+        "end": true
+      }
+    ],
+    "bjcMSG1": [
+      {
+        "sound": "goonercraft:girls.jenny.bjmoan#1"
+      }
+    ],
+    "bjcMSG2": [
+      {
+        "sound": "goonercraft:girls.jenny.bjmoan#7",
+        "horny_meter": "hide"
+      }
+    ],
+    "bjcMSG3": [
+      {
+        "sound": "goonercraft:girls.jenny.aftersessionmoan#1",
+        "say": "boobjobtext3"
+      }
+    ],
+    "bjcMSG4": [
+      {
+        "sound": "goonercraft:girls.jenny.lightbreathing#0"
+      }
+    ],
+    "bjcMSG5": [
+      {
+        "sound": "goonercraft:girls.jenny.lightbreathing#1"
+      }
+    ],
+    "bjcMSG6": [
+      {
+        "sound": "goonercraft:girls.jenny.lightbreathing#2"
+      }
+    ],
+    "bjcBlackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "bjcDone": [
+      {
+        "end": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "vaginal": true,
+  "order": 0,
+  "start": "start",
+  "xray": {"position": "standing", "steps": {"start": "start", "slow": "slow", "fast": "fast", "cum": "finish"}, "thrust": ["sex_cumMSG1", "sex_fastMSG1", "sex_startMSG1"]},
+  "steps": {
+    "start": {"action": "CITIZEN_START", "animation": "animation.bee.sex_start"},
+    "slow": {"action": "CITIZEN_SLOW", "animation": "animation.bee.sex_slow", "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "CITIZEN_FAST", "animation": "animation.bee.sex_fast", "loop": true, "finish": "cum"},
+    "cum": {"action": "CITIZEN_CUM", "animation": "animation.bee.sex_cum", "last": true}
+  },
+  "markers": {
+    "resetCumPercentage": [{"horny_meter": "reset"}],
+    "sex_startMSG1": [{"sound": "goonercraft:misc.pounding", "horny": 0.02}],
+    "sex_startDone": [{"goto": "slow", "horny_meter": "show"}],
+    "sex_fastMSG1": [{"sound": "goonercraft:misc.pounding", "horny": 0.04}],
+    "sex_fastReady": [{"restart_if_jumping": true}],
+    "sex_fastDone": [{"goto": "slow", "horny_meter": "show", "unless_jumping": true}],
+    "sex_cumMSG1": [{"sound": "goonercraft:misc.cuminflation", "volume": 2.0}, {"sound": "goonercraft:misc.pounding"}],
+    "blackscreen": [{"black_screen": true}],
+    "sex_cumDone": [{"end": true}]
+  }
+}

@@ -1,0 +1,2 @@
+The dev source set (src/dev/java): in-game tests and the dev bridge. Never in the release jar.
+This file keeps build/resources/dev present (the dev runs list it as one of the mod's folders).

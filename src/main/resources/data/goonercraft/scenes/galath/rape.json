@@ -1,0 +1,30 @@
+{
+  "vaginal": true,
+  "order": 1,
+  "start": "intro",
+  "xray": {"position": "cowgirl", "steps": {"intro": "start", "on_going": "fast", "cum": "finish", "cum_idle": "finish"}, "thrust": ["pound", "poundRape"]},
+  "steps": {
+    "intro": {"action": "RAPE_INTRO", "animation": "animation.galath.rape_intro", "loop": true, "next": "on_going"},
+    "on_going": {"action": "RAPE_ON_GOING", "animation": "animation.galath.rape0", "variants": ["animation.galath.rape0", "animation.galath.rape1", "animation.galath.rape2"], "loop": true, "finish": "cum"},
+    "cum": {"action": "RAPE_CUM", "animation": "animation.galath.rape_cum", "loop": true, "last": true, "next": "cum_idle"},
+    "cum_idle": {"action": "RAPE_CUM_IDLE", "animation": "animation.galath.rape_cum_idle", "loop": true, "exit": true}
+  },
+  "markers": {
+    "reloadRenderer": [{"hook": "reload_renderer"}],
+    "dialog1": [{"sound": "goonercraft:girls.galath.dialog#1"}],
+    "rapeHurt": [{"hook": "rape_hurt"}],
+    "poundRape": [{"hook": "rape_pound"}],
+    "moan": [{"sound": "goonercraft:girls.galath.moan"}],
+    "switchmoan": [{"hook": "switch_moan"}],
+    "enableRapeUI": [{"hook": "rape_ui"}],
+    "rapeIntroDone": [{"goto": "on_going", "partner_only": true}],
+    "pound": [{"sound": "goonercraft:misc.pounding"}],
+    "rape_switch": [{"reroll": true}, {"hook": "rape_check"}],
+    "removeUI": [{"hook": "rape_ui_remove"}],
+    "creampieGalath": [{"hook": "creampie_galath"}],
+    "cum": [{"sound": "goonercraft:misc.smallinserts", "volume": 2.0}],
+    "blackScreenTamed": [{"hook": "black_screen_wild"}],
+    "clearcum": [{"hook": "clearcum"}],
+    "breath": [{"sound": "goonercraft:girls.galath.breathing"}]
+  }
+}

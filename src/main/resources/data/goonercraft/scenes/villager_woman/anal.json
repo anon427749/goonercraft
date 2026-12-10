@@ -1,0 +1,160 @@
+{
+  "anal": true,
+  "menu": "action.names.anal",
+  "order": 0,
+  "start": "prepare",
+  "undress": true,
+  "partner_pose": [
+    -0.3,
+    0.0,
+    -0.5,
+    0.0
+  ],
+  "dialogue": "villager_woman.dialogue.",
+  "xray": {
+    "position": "doggy",
+    "sync": "model",
+    "steps": {
+      "start": "start",
+      "slow": "slow",
+      "fast": "fast",
+      "cum": "finish"
+    },
+    "thrust": [
+      "anal_fastMSG1",
+      "anal_slowMSG1",
+      "anal_startMSG1",
+      "anal_startMSG2"
+    ]
+  },
+  "steps": {
+    "prepare": {
+      "action": "ANAL_PREPARE",
+      "animation": "animation.villager.on_floor.anal.anal_prepare"
+    },
+    "start": {
+      "action": "ANAL_START",
+      "animation": "animation.villager.on_floor.anal.anal_start"
+    },
+    "slow": {
+      "action": "ANAL_SLOW",
+      "animation": "animation.villager.anal_slow",
+      "loop": true,
+      "shift": "fast",
+      "finish": "cum"
+    },
+    "fast": {
+      "action": "ANAL_FAST",
+      "animation": "animation.villager.anal_fast",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "ANAL_CUM",
+      "animation": "animation.villager.anal_cum",
+      "last": true
+    }
+  },
+  "markers": {
+    "anal_prepareMSG1": [
+      {
+        "sound": "goonercraft:misc.plob#0"
+      }
+    ],
+    "anal_prepareMSG2": [
+      {
+        "sound": "goonercraft:voice.villager_woman.breath"
+      }
+    ],
+    "anal_prepareDone": [
+      {
+        "goto": "start",
+        "horny_meter": "reset"
+      }
+    ],
+    "anal_startMSG1": [
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm"
+      },
+      {
+        "sound": "goonercraft:misc.pounding#34"
+      }
+    ],
+    "anal_startMSG2": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.5,
+        "horny": 0.02
+      },
+      {
+        "sound": "goonercraft:voice.villager_woman.moan"
+      },
+      {
+        "sound": "goonercraft:sfx.plap_dry",
+        "volume": 0.6
+      }
+    ],
+    "anal_startDone": [
+      {
+        "goto": "slow",
+        "horny_meter": "show"
+      }
+    ],
+    "anal_slowMSG1": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.5,
+        "horny": 0.02
+      },
+      {
+        "sound": "goonercraft:voice.villager_woman.moan"
+      },
+      {
+        "sound": "goonercraft:sfx.plap_dry",
+        "volume": 0.6
+      }
+    ],
+    "anal_fastMSG1": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.5,
+        "horny": 0.04
+      },
+      {
+        "sound": "goonercraft:voice.villager_woman.moan"
+      },
+      {
+        "sound": "goonercraft:sfx.plap_dry",
+        "volume": 0.6
+      }
+    ],
+    "anal_fastDone": [
+      {
+        "goto": "slow",
+        "horny_meter": "show",
+        "unless_jumping": true
+      }
+    ],
+    "anal_cumMSG2": [
+      {
+        "sound": "goonercraft:voice.villager_woman.orgasm"
+      },
+      {
+        "sound": "goonercraft:sfx.cum_in"
+      }
+    ],
+    "anal_cumBlackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "anal_cumDone": [
+      {
+        "sound": "goonercraft:voice.villager_woman.aftersessionmoan"
+      },
+      {
+        "end": true
+      }
+    ]
+  }
+}

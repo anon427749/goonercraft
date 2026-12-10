@@ -1,0 +1,19 @@
+#!/bin/sh
+# Refuses every push that does not go to the anonymous account's remote over its own SSH key, and every commit in
+# the push that is not authored and committed by that account.
+expected="$(git rev-parse --git-common-dir)/expected-account"
+[ -f "$expected" ] || { echo "BLOCKED: no expected account set up (.git/expected-account)." >&2; exit 1; }
+want_name=$(sed -n 1p "$expected"); want_email=$(sed -n 2p "$expected"); want_remote=$(sed -n 3p "$expected")
+url="$2"
+if [ "$url" != "$want_remote" ]; then
+  echo "BLOCKED: push to '$url', allowed only: '$want_remote'." >&2; exit 1
+fi
+zero=0000000000000000000000000000000000000000
+while read local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue
+  if [ "$remote_sha" = "$zero" ]; then range="$local_sha"; else range="$remote_sha..$local_sha"; fi
+  bad=$(git log --format='%an <%ae>|%cn <%ce>' $range | grep -v -x -F "$want_name <$want_email>|$want_name <$want_email>")
+  if [ -n "$bad" ]; then
+    echo "BLOCKED: commits not made as $want_name <$want_email>:" >&2; echo "$bad" | sort -u >&2; exit 1
+  fi
+done

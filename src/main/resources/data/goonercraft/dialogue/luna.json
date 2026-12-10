@@ -1,0 +1,2132 @@
+{
+  "profile": {
+    "hook": "A lazy sea cat who naps on her dock all day, and still counts every sail on the horizon.",
+    "archetype": "drowsy, dry humored ship's cat",
+    "want": "For whoever sails away to come home the same as they left.",
+    "fear": "People coming back cold. She watched it happen to her whole crew.",
+    "contradiction": "Acts like nothing matters but naps and fish, yet keeps a lantern burning on the dock every single night.",
+    "quirks": "'Mrr' when she thinks; prices everything in fish (Bram paid her a cod a day for rat duty when she was a kitten); ship words (landlubber, ashore, aye, harbor); found in a fish barrel on the quay at Gullmouth; the Saltwhistle and its crew (Captain Oddny with one eye and two rules, Bram the cook who sang to the bread, the knot twins Ivo and Ines); ties and unties her thirty nine knots when nervous, never learned the fortieth (the heart's hitch); three warm planks on her dock; counts every sail; fishes with a line on her toe; a squid named Captain.",
+    "never_says": "Dashes or middle dots; 'I missed you' before friend; anything hurried; never jokes about the crew coming back cold.",
+    "pattern_break": "about_cold and the gate scenes: no 'mrr', no fish jokes, short plain sentences.",
+    "nicknames": "landlubber, his name, sailor (lover), my sailor (devoted)",
+    "memory": "Bram found her in a fish barrel and the Saltwhistle raised her. Her crew sailed to find the edge of the world (the End) to bring the warmth back, left her ashore with a hurt leg and came back cold: no taste, no songs, cold hands in summer; one by one they walked inland, Bram last. She still keeps the light burning. Memories: about_fish, about_crew, about_barrel, about_twins (acquaintance), about_cold, about_oddny (friend), about_bram, about_light (lover), about_hitch, about_us (devoted)."
+  },
+  "voice": {
+    "cps": 24,
+    "pitch": 1.12,
+    "nick": [
+      "landlubber",
+      "{player}",
+      "{player}",
+      "sailor",
+      "my sailor"
+    ]
+  },
+  "gates": {
+    "3": true,
+    "4": true
+  },
+  "lines": [
+    {
+      "id": "a_on_fire",
+      "ambient": true,
+      "once": false,
+      "priority": 95,
+      "when": {
+        "on_fire": true,
+        "kind": "any"
+      },
+      "text": "You're burning! The sea is RIGHT THERE, jump in!"
+    },
+    {
+      "id": "a_cold_shoulder",
+      "ambient": true,
+      "once": false,
+      "priority": 90,
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": "*Her ears go flat. She turns her back to you.*"
+    },
+    {
+      "id": "a_hurt",
+      "ambient": true,
+      "once": false,
+      "priority": 80,
+      "when": {
+        "health_below": 0.35,
+        "kind": "any"
+      },
+      "text": "You're bleeding all over my dock. Come here, slowly."
+    },
+    {
+      "id": "a_cod",
+      "ambient": true,
+      "once": false,
+      "priority": 50,
+      "when": {
+        "holding": "cod",
+        "kind": "any"
+      },
+      "text": "Is that a cod? Is that a cod for me? Mrr."
+    },
+    {
+      "id": "a_salmon",
+      "ambient": true,
+      "once": false,
+      "priority": 50,
+      "when": {
+        "holding": "salmon",
+        "kind": "any"
+      },
+      "text": "Salmon. Don't wave it around like that, it's rude to the salmon."
+    },
+    {
+      "id": "a_rod",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "holding": "fishing_rod",
+        "chance": 0.6,
+        "kind": "any"
+      },
+      "text": "You hold a rod like a landlubber holds a spoon."
+    },
+    {
+      "id": "a_wet",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "in_water": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Swimming? Bold. The squid are watching you."
+    },
+    {
+      "id": "a_snow",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "biome": "snowy",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Cold. Too cold. I'm tucking my tail in your coat."
+    },
+    {
+      "id": "a_night",
+      "ambient": true,
+      "once": false,
+      "priority": 20,
+      "when": {
+        "night": true,
+        "bond_min": 1,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "The stars are out on the water. Look, it's like there's two skies."
+    },
+    {
+      "id": "a_rain",
+      "ambient": true,
+      "once": false,
+      "priority": 15,
+      "when": {
+        "rain": true,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "Rain's good for fishing. Bad for fur. Mrr."
+    },
+    {
+      "id": "a_wave",
+      "ambient": true,
+      "once": false,
+      "priority": 5,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "*She lifts one hand off the dock to wave at you. Then puts it back down. Effort.*"
+    },
+    {
+      "id": "a_purr",
+      "ambient": true,
+      "once": false,
+      "priority": 5,
+      "when": {
+        "kind": "any"
+      },
+      "text": "Prrrr..."
+    },
+    {
+      "id": "villager_killed",
+      "priority": 95,
+      "once": false,
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        }
+      },
+      "text": [
+        "[face:angry]I saw that villager go down.",
+        "They don't even fish, {player}. They never did anything to anyone."
+      ],
+      "bond": -5,
+      "forget": "villager_killed",
+      "choices": [
+        {
+          "text": "It was an accident.",
+          "bond": 1,
+          "reply": "vk_accident"
+        },
+        {
+          "text": "So?",
+          "bond": -3,
+          "reply": "vk_so"
+        }
+      ]
+    },
+    {
+      "id": "vk_accident",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Mrr. Watch where you swing, then."
+    },
+    {
+      "id": "vk_so",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:angry]So no fish talk today. Go away."
+    },
+    {
+      "id": "hurt_me",
+      "priority": 90,
+      "once": false,
+      "when": {
+        "memory": {
+          "hurt": 1
+        }
+      },
+      "text": "[face:sad]You hit me. Cats remember that, you know.",
+      "forget": "hurt",
+      "choices": [
+        {
+          "text": "I'm sorry.",
+          "bond": 1,
+          "reply": "hm_sorry"
+        },
+        {
+          "text": "Say nothing.",
+          "reply": "hm_silent"
+        }
+      ]
+    },
+    {
+      "id": "hm_sorry",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]...Fine. You owe me a salmon. A big one."
+    },
+    {
+      "id": "hm_silent",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:angry]*She keeps her eyes on the water and doesn't look at you again.*"
+    },
+    {
+      "id": "hit_0",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "HSSS! Hands off, landlubber!"
+    },
+    {
+      "id": "hit_1",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Ow! {player}! What was that for?!"
+    },
+    {
+      "id": "hit_3",
+      "priority": 30,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "memory": {
+          "hurt": 3
+        },
+        "kind": "any"
+      },
+      "text": "Stop. Please. I thought you were one of the warm ones."
+    },
+    {
+      "id": "left_0",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "Mrr. Bye, then."
+    },
+    {
+      "id": "left_1",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "kind": "any"
+      },
+      "text": "Hey. I was mid sentence. Mid nap sentence, but still."
+    },
+    {
+      "id": "left_3",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": "Come back before the light goes out, sailor."
+    },
+    {
+      "id": "hurt_player",
+      "priority": 70,
+      "once": false,
+      "when": {
+        "health_below": 0.35
+      },
+      "text": "[face:surprised]{player}, you look like a shark chewed on you.",
+      "choices": [
+        {
+          "text": "I'm fine.",
+          "reply": "hp_fine"
+        },
+        {
+          "text": "Got anything to eat?",
+          "when": {
+            "bond_min": 2
+          },
+          "give": "minecraft:cooked_cod*2",
+          "reply": "hp_food"
+        }
+      ]
+    },
+    {
+      "id": "hp_fine",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Liar. Sit. The sea can wait for you a minute."
+    },
+    {
+      "id": "hp_food",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Here. Cooked cod. I caught it myself, so it's the good kind."
+    },
+    {
+      "id": "away_long",
+      "priority": 60,
+      "once": false,
+      "when": {
+        "away_days_min": 3,
+        "bond_min": 1
+      },
+      "text": [
+        "[face:surprised]Oh. You came back.",
+        "I watched the water for you. Not on purpose. My face was just pointed that way."
+      ],
+      "choices": [
+        {
+          "text": "I missed you.",
+          "bond": 3,
+          "reply": "al_missed"
+        },
+        {
+          "text": "Long trip.",
+          "reply": "al_trip"
+        }
+      ]
+    },
+    {
+      "id": "al_missed",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:blush]...Mrr. Sit down, then. Right here. No, closer."
+    },
+    {
+      "id": "al_trip",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]You still feel warm. Good. That's all I check for."
+    },
+    {
+      "id": "first_meeting",
+      "priority": 100,
+      "once": true,
+      "when": {
+        "first_meeting": true
+      },
+      "text": [
+        "*A cat girl lies on the end of the dock, one arm over the water, a fishing line tied to her toe.*",
+        "[face:surprised]Mrr? [w:6]Oh. A person.",
+        "[face:happy]Don't step on the line. It's the only thing I'm doing today."
+      ],
+      "choices": [
+        {
+          "text": "You fish with your toe?",
+          "set": {
+            "first_answer": 1
+          },
+          "reply": "fm_toe"
+        },
+        {
+          "text": "Caught anything?",
+          "set": {
+            "first_answer": 2
+          },
+          "reply": "fm_caught"
+        },
+        {
+          "text": "...",
+          "set": {
+            "first_answer": 3
+          },
+          "reply": "fm_quiet"
+        }
+      ]
+    },
+    {
+      "id": "fm_toe",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Hands are for naps.",
+        "You can't nap and fish with your hands. Think about it."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_caught",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Three cod, one boot, and a sunburn.",
+        "[face:tongue]The boot's yours if you want it. It's very wet."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Oh, you're a quiet one. Good. The fish like quiet.",
+        "Sit if you want. Just don't talk to them."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]I'm {name}. This is my dock. That's my house. That's my sea.",
+        "[w:6]Well. The sea isn't mine. But nobody else is using it.",
+        "[face:flirty]If you want anything from me, I take payment in fish. Everything costs fish. Remember that, landlubber.",
+        "*She closes her eyes again. Her tail flicks once, which might mean goodbye.*"
+      ]
+    },
+    {
+      "id": "second_visit",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "text": [
+        "[face:happy]You again. Mrr. I caught a boot after you left. A whole boot. Big day.",
+        "[face:tongue]I'm wearing it. Don't look."
+      ],
+      "next": "sv_ask"
+    },
+    {
+      "id": "sv_ask",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "So. Are you one who sails off, or one who stays ashore?",
+      "choices": [
+        {
+          "text": "I stay.",
+          "set": {
+            "ashore": 1
+          },
+          "bond": 1,
+          "reply": "sv_stay"
+        },
+        {
+          "text": "I go wherever the road goes.",
+          "set": {
+            "sails": 1
+          },
+          "reply": "sv_sail"
+        },
+        {
+          "text": "Why do you ask?",
+          "reply": "sv_why"
+        }
+      ]
+    },
+    {
+      "id": "sv_stay",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Good answer. Shore people are easy to keep track of."
+    },
+    {
+      "id": "sv_sail",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Mrr. [w:8]Everyone does.",
+        "[face:happy]Just come back the same, okay? That's the only rule of my dock."
+      ]
+    },
+    {
+      "id": "sv_why",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]No reason. [w:8]I just like knowing who to wait for.",
+        "*She looks out at the horizon and doesn't explain.*"
+      ]
+    },
+    {
+      "id": "sails_callback",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "flag": {
+          "sails": 1
+        },
+        "days_known_min": 4
+      },
+      "text": "[face:flirty]For a road person, you sure keep walking down the same road to my dock."
+    },
+    {
+      "id": "net_ask",
+      "priority": 50,
+      "when": {
+        "bond_max": 1,
+        "quest": {
+          "goonercraft:luna_net": "none"
+        }
+      },
+      "text": [
+        "[face:angry]A drowned swam through my net last night.",
+        "Straight through it. Didn't even say sorry. Now it's a hole with some net around it."
+      ],
+      "choices": [
+        {
+          "text": "I'll get you string.",
+          "quest": "goonercraft:luna_net=active",
+          "bond": 1,
+          "reply": "net_yes"
+        },
+        {
+          "text": "Can't you just fish with your toe?",
+          "reply": "net_toe"
+        }
+      ]
+    },
+    {
+      "id": "net_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Eight string. Spiders have plenty. Ask them nicely, then hit them."
+    },
+    {
+      "id": "net_toe",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:tongue]The toe catches one fish. The net catches dinner. Ask me again when you're smarter."
+    },
+    {
+      "id": "net_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:luna_net": "active"
+        },
+        "has": "minecraft:string*8"
+      },
+      "text": "[face:surprised]That's string. That's a lot of string. Is it for my net?",
+      "choices": [
+        {
+          "text": "All of it.",
+          "take": "minecraft:string*8",
+          "bond": 12,
+          "quest": "goonercraft:luna_net=done",
+          "reply": "net_thanks"
+        }
+      ]
+    },
+    {
+      "id": "net_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "*She sits cross legged and starts knotting, fast, without looking. Her hands know this better than she does.*",
+        "[face:happy]There. Good as new. Better. The drowned can go around now, like a gentleman.",
+        "[face:blush]...Thank you, {player}. I'll catch you something with it first."
+      ]
+    },
+    {
+      "id": "q_net",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:luna_net": "active"
+        },
+        "days_since": {
+          "q_net": 1
+        }
+      },
+      "text": "[face:sad]My net still has a drowned shaped hole in it. Eight string, {player}."
+    },
+    {
+      "id": "lantern_ask",
+      "priority": 58,
+      "when": {
+        "bond_min": 1,
+        "said": "about_crew",
+        "quest": {
+          "goonercraft:luna_lantern": "none"
+        }
+      },
+      "text": [
+        "[face:sad]The lantern at the end of my dock cracked in the storm.",
+        "It has to burn. Every night. I promised."
+      ],
+      "choices": [
+        {
+          "text": "I'll bring you new ones.",
+          "quest": "goonercraft:luna_lantern=active",
+          "bond": 1,
+          "reply": "lantern_yes"
+        },
+        {
+          "text": "Promised who?",
+          "quest": "goonercraft:luna_lantern=active",
+          "reply": "lantern_who"
+        }
+      ]
+    },
+    {
+      "id": "lantern_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Two lanterns. One to burn, one for when I break the first one. I will. I'm clumsy at night."
+    },
+    {
+      "id": "lantern_who",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:sad]The captain. [w:8]Later. Bring me two lanterns first, then ask me again.",
+        "[face:happy]Iron nuggets and a torch each. You'll manage."
+      ]
+    },
+    {
+      "id": "lantern_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:luna_lantern": "active"
+        },
+        "has": "minecraft:lantern*2"
+      },
+      "text": "[face:surprised]Lanterns! Real ones, with the little handle!",
+      "choices": [
+        {
+          "text": "Hang them up.",
+          "take": "minecraft:lantern*2",
+          "bond": 15,
+          "quest": "goonercraft:luna_lantern=done",
+          "reply": "lantern_thanks"
+        }
+      ]
+    },
+    {
+      "id": "lantern_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "*She hangs one at the very end of the dock and lights it. It throws a gold circle on the water.*",
+        "[face:happy]There. Now anyone out there can see the way home.",
+        "[face:blush][w:8]...You can too, you know. If you're ever out there."
+      ]
+    },
+    {
+      "id": "lantern_lit",
+      "priority": 9,
+      "once": true,
+      "when": {
+        "quest": {
+          "goonercraft:luna_lantern": "done"
+        },
+        "night": true
+      },
+      "text": "[face:happy]See it? Still burning. I check on it more than I check on me."
+    },
+    {
+      "id": "q_lantern",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:luna_lantern": "active"
+        },
+        "days_since": {
+          "q_lantern": 1
+        }
+      },
+      "text": "[face:sad]The end of the dock is dark again, {player}. Two lanterns. Please."
+    },
+    {
+      "id": "compass_ask",
+      "priority": 58,
+      "when": {
+        "bond_min": 2,
+        "said": "about_cold",
+        "quest": {
+          "goonercraft:luna_compass": "none"
+        }
+      },
+      "text": [
+        "[face:sad]When the Saltwhistle came back, the captain's compass was spinning. Round and round. It never stopped.",
+        "I want to see one that works. One that still knows where home is.",
+        "Bring me a compass?"
+      ],
+      "choices": [
+        {
+          "text": "I'll make you one.",
+          "quest": "goonercraft:luna_compass=active",
+          "bond": 2,
+          "reply": "compass_yes"
+        },
+        {
+          "text": "Not now.",
+          "reply": "compass_later"
+        }
+      ]
+    },
+    {
+      "id": "compass_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Iron and redstone. The red stuff that hums. Mrr, thank you."
+    },
+    {
+      "id": "compass_later",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Okay. I've waited for worse things than a compass."
+    },
+    {
+      "id": "compass_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:luna_compass": "active"
+        },
+        "has": "minecraft:compass"
+      },
+      "text": "[face:surprised]Is that... let me hold it. Let me hold it!",
+      "choices": [
+        {
+          "text": "Here.",
+          "take": "minecraft:compass",
+          "bond": 20,
+          "quest": "goonercraft:luna_compass=done",
+          "reply": "compass_thanks"
+        }
+      ]
+    },
+    {
+      "id": "compass_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "*She turns in a slow circle on the dock. The needle doesn't follow her. It points inland, steady.*",
+        "[face:happy]It points. [w:8]It just points. Like it's nothing.",
+        "[face:blush]I'm keeping it by the lantern. One to call you home, one to show you the way. Mrr. Don't laugh, it's a whole system."
+      ]
+    },
+    {
+      "id": "q_compass",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:luna_compass": "active"
+        },
+        "days_since": {
+          "q_compass": 1
+        }
+      },
+      "text": "[face:happy]A compass that works, {player}. Four iron, one redstone. I'll be here. I'm always here."
+    },
+    {
+      "id": "s_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 1,
+        "not_opened": "strip"
+      },
+      "text": [
+        "[face:flirty]You keep looking at me sunbathing.",
+        "Mrr. You know clothes are terrible for sunbathing, right? They get in the way of the sun."
+      ],
+      "choices": [
+        {
+          "text": "So take them off.",
+          "bond": 1,
+          "reply": "s_yes"
+        },
+        {
+          "text": "I wasn't looking.",
+          "reply": "s_liar"
+        }
+      ]
+    },
+    {
+      "id": "s_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:blush]Not with the gulls watching. Ask me when it's just us and I might let the sun win.",
+      "unlock": "strip",
+      "bond": 2
+    },
+    {
+      "id": "s_liar",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:tongue]Your eyes say otherwise. If you ever stop lying, just ask, landlubber.",
+      "unlock": "strip",
+      "bond": 1
+    },
+    {
+      "id": "tb_offer",
+      "priority": 62,
+      "when": {
+        "bond_min": 1,
+        "not_opened": "touchboobs",
+        "said": "about_fish"
+      },
+      "text": [
+        "[face:flirty]You know what I'd do for two salmon?",
+        "[w:6]Mrr. A lot. You can touch, if you want. Gently. I bite."
+      ],
+      "choices": [
+        {
+          "text": "I'll bring salmon.",
+          "bond": 1,
+          "reply": "tb_yes"
+        },
+        {
+          "text": "You'd sell yourself for fish?",
+          "reply": "tb_sell"
+        }
+      ]
+    },
+    {
+      "id": "tb_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:blush]Good. Two salmon and you can ask me in the menu. I'll pretend to be surprised.",
+      "unlock": "touchboobs"
+    },
+    {
+      "id": "tb_sell",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:tongue]Not to anyone. To you. For fish.",
+        "Those are two different things. Fish is how I say yes."
+      ],
+      "unlock": "touchboobs"
+    },
+    {
+      "id": "f_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 2,
+        "not_opened": "followme"
+      },
+      "text": [
+        "[face:happy]I'm tired of only hearing about your trips.",
+        "Take me along. I've got my rod, and I hook zombies by the nose. It's very funny."
+      ],
+      "choices": [
+        {
+          "text": "Come with me.",
+          "unlock": "followme",
+          "bond": 3,
+          "reply": "f_yes"
+        },
+        {
+          "text": "Who keeps the light?",
+          "remember": "light_worry",
+          "reply": "f_light"
+        }
+      ]
+    },
+    {
+      "id": "f_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Mrr! Lead the way. I'll be behind you. Napping, a little, while walking."
+    },
+    {
+      "id": "f_light",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:surprised]...You remembered the light.",
+        "[face:blush]It burns on its own for a while. Okay. Okay, I'm coming."
+      ],
+      "unlock": "followme",
+      "bond": 4
+    },
+    {
+      "id": "sex_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 3,
+        "opened": "touchboobs",
+        "not_opened": "sex"
+      },
+      "text": [
+        "[face:blush]{nick}. Come sit with me. No, closer than that.",
+        "I've been thinking about you all day. Not about fish. About you. That has never happened before.",
+        "[face:flirty]Three cod, and you can have all of me tonight."
+      ],
+      "choices": [
+        {
+          "text": "I'll bring the cod.",
+          "bond": 2,
+          "reply": "sex_yes"
+        },
+        {
+          "text": "Are you sure?",
+          "reply": "sex_sure"
+        }
+      ]
+    },
+    {
+      "id": "sex_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:tongue]Fresh ones. I can tell. Then ask me, and I'm yours.",
+      "unlock": "sex"
+    },
+    {
+      "id": "sex_sure",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:blush]I'm a cat. I'm never sure about anything.",
+        "[w:8]Except this. Ask me when you're ready."
+      ],
+      "unlock": "sex",
+      "bond": 2
+    },
+    {
+      "id": "h_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 3,
+        "not_opened": "setnewhome",
+        "said": "gate_lover"
+      },
+      "text": [
+        "[face:sad]I've slept on this dock every night since the Saltwhistle left the second time.",
+        "Waiting for a ship that isn't coming.",
+        "[face:blush]...What if I waited somewhere with you, instead?"
+      ],
+      "choices": [
+        {
+          "text": "Come live with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "reply": "h_yes"
+        },
+        {
+          "text": "Your dock is your home.",
+          "remember": "keep_dock",
+          "reply": "h_dock"
+        }
+      ]
+    },
+    {
+      "id": "h_yes",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:surprised]Mrr. [w:10]Okay.",
+        "[face:happy]Somewhere with a window that faces water, if you can. Show me where, and I'll curl up there."
+      ]
+    },
+    {
+      "id": "h_dock",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]It is. [w:6]It's just a very lonely one. Okay. Forget it."
+    },
+    {
+      "id": "h_again",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "memory": {
+          "keep_dock": 1
+        },
+        "not_opened": "setnewhome",
+        "chance": 0.5
+      },
+      "text": "[face:blush]I dreamed I slept curled up at the foot of your bed last night. It was nice. Can I do it for real?",
+      "choices": [
+        {
+          "text": "Yes. Come home with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "forget": "keep_dock",
+          "reply": "h_yes"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "h_wait"
+        }
+      ]
+    },
+    {
+      "id": "h_wait",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Mrr. I'm good at waiting. Too good."
+    },
+    {
+      "id": "g_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 4,
+        "not_opened": "garter",
+        "memory": {
+          "scenes": 3
+        }
+      },
+      "text": [
+        "[face:blush]Sailors used to tie knots on a rope for every voyage. One knot, one trip home.",
+        "I want to do that with us. With the condoms. On my thigh, tied on, one for every night.",
+        "[face:flirty]Don't look at me like that. It's tradition. Probably."
+      ],
+      "choices": [
+        {
+          "text": "Tie them on.",
+          "unlock": "garter",
+          "bond": 5,
+          "reply": "g_yes"
+        },
+        {
+          "text": "That's strange.",
+          "remember": "garter_no",
+          "reply": "g_no"
+        }
+      ]
+    },
+    {
+      "id": "g_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:tongue]Mrr. Then fill them, sailor. I've got a lot of thigh."
+    },
+    {
+      "id": "g_no",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Fine. Sailors are strange. I'm a sailor. Forget it."
+    },
+    {
+      "id": "g_again",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "memory": {
+          "garter_no": 1
+        },
+        "not_opened": "garter",
+        "chance": 0.5
+      },
+      "text": "[face:blush]I practiced the knot. On a rope. It's a very good knot. Can I tie them on now?",
+      "choices": [
+        {
+          "text": "Okay. Tie them on.",
+          "unlock": "garter",
+          "bond": 3,
+          "forget": "garter_no",
+          "reply": "g_yes"
+        },
+        {
+          "text": "Still no.",
+          "reply": "g_no"
+        }
+      ]
+    },
+    {
+      "id": "gate_lover",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "bond_max": 2,
+        "bond_points_min": 119,
+        "days_known_min": 4,
+        "time": "night",
+        "days_since": {
+          "gate_lover": 2
+        }
+      },
+      "text": [
+        "*She's sitting under the lantern with her knees pulled up. She moves over so there is room for you.*",
+        "[face:sad]Everyone I ever cared about sailed away from this dock.",
+        "They came back. But not really.",
+        "[w:10]I don't think I could watch it happen with you.",
+        "[face:blush]So I need to know. When you go out there, are you coming back to me? Warm?"
+      ],
+      "choices": [
+        {
+          "text": "Always. Warm and annoying.",
+          "gate": 3,
+          "bond": 6,
+          "set": {
+            "promised_warm": 1
+          },
+          "reply": "gl_yes"
+        },
+        {
+          "text": "I'll try my best.",
+          "gate": 3,
+          "bond": 3,
+          "reply": "gl_try"
+        },
+        {
+          "text": "I can't promise that.",
+          "inc": "unsure",
+          "reply": "gl_unsure"
+        }
+      ]
+    },
+    {
+      "id": "gl_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised][w:10]...",
+        "[face:blush]Annoying was the important part. Cold people aren't annoying.",
+        "*She leans her head on your shoulder and starts to purr, very quietly, like she doesn't know she's doing it.*"
+      ]
+    },
+    {
+      "id": "gl_try",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Mrr. The captain never said try. She said yes. [w:8]Try is more honest. I'll take it."
+    },
+    {
+      "id": "gl_unsure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Right. [w:8]Nobody can, I guess.",
+        "*She turns back to the water. Her tail stays curled around her feet.*"
+      ]
+    },
+    {
+      "id": "gate_devoted",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "bond_max": 3,
+        "bond_points_min": 199,
+        "days_known_min": 10,
+        "days_since": {
+          "gate_devoted": 2
+        }
+      },
+      "text": [
+        "[face:sad]I figured out where you're going. The others talk. The seal, the gates, the queen at the edge of the world.",
+        "That's where my crew went, {player}. That's what made them cold.",
+        "[w:10]I'm not going to ask you not to go. I know better.",
+        "[face:blush]So take something warm with you. Take me. All of me. And bring it back."
+      ],
+      "choices": [
+        {
+          "text": "I'll bring all of you back.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "gd_back"
+        },
+        {
+          "text": "You're the warmest thing I know.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "gd_warm"
+        },
+        {
+          "text": "Give me time.",
+          "reply": "gd_time"
+        }
+      ]
+    },
+    {
+      "id": "gd_back",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Good. [w:8]No take backs. Cats are very strict about take backs.",
+        "*She takes your hand and holds it against her chest. It's warm there. Very warm.*"
+      ]
+    },
+    {
+      "id": "gd_warm",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Mrr. That's because I've been lying in the sun all day.",
+        "[w:8]...And because of you. Mostly you."
+      ]
+    },
+    {
+      "id": "gd_time",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Take it. The sea's not going anywhere. Neither am I."
+    },
+    {
+      "id": "heart_given",
+      "priority": 75,
+      "once": true,
+      "when": {
+        "bond_min": 4,
+        "has": "goonercraft:lewd_heart_luna"
+      },
+      "text": [
+        "[face:blush]You have it. My heart. The little warm one.",
+        "I could feel it go. Like stepping out of the sun.",
+        "[face:happy]Don't drop it in the sea. And don't trade it for fish. [w:8]...Unless it's a really good fish. No. Not even then."
+      ]
+    },
+    {
+      "id": "heart_more",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "said": "heart_given"
+      },
+      "text": [
+        "Every time we're together, another one wakes up in me. Another little spark.",
+        "[face:flirty]I think I'm making them faster than you can use them. Mrr. Lucky you."
+      ]
+    },
+    {
+      "id": "about_fish",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "text": [
+        "Let me explain the fish system, since you keep looking confused.",
+        "Cod is money. Salmon is good money. Tropical fish are friends, you don't pay with friends.",
+        "[face:angry]And pufferfish are a crime."
+      ],
+      "choices": [
+        {
+          "text": "What's a cookie worth?",
+          "reply": "af_cookie"
+        },
+        {
+          "text": "What am I worth?",
+          "bond": 1,
+          "set": {
+            "worth_ask": 1
+          },
+          "reply": "af_worth"
+        },
+        {
+          "text": "Makes sense.",
+          "bond": 1,
+          "reply": "af_sense"
+        }
+      ]
+    },
+    {
+      "id": "af_cookie",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Half a cod. Don't insult me with cookies."
+    },
+    {
+      "id": "af_worth",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Mrr. Let me think.",
+        "[face:flirty][w:10]Two salmon. Maybe three on a good day."
+      ]
+    },
+    {
+      "id": "af_sense",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]See? You're learning. Soon you'll be almost as smart as a cat."
+    },
+    {
+      "id": "worth_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "worth_ask": 1
+        },
+        "bond_min": 3
+      },
+      "text": [
+        "Remember when you asked what you're worth?",
+        "[face:blush]I was wrong. You're worth a whole boat of salmon. Don't let it go to your head."
+      ]
+    },
+    {
+      "id": "about_crew",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "I wasn't always a dock cat. I sailed. On the Saltwhistle.",
+        "Captain Oddny, Bram the cook, the twins who never stopped arguing about knots. Six of us.",
+        "[face:happy]Bram made fish soup every night and sang the whole time. Badly. So badly.",
+        "[face:sad][w:8]I miss bad singing."
+      ],
+      "choices": [
+        {
+          "text": "Where are they now?",
+          "set": {
+            "asked_crew": 1
+          },
+          "reply": "ac_where"
+        },
+        {
+          "text": "Sing me one of his songs?",
+          "bond": 1,
+          "reply": "ac_sing"
+        },
+        {
+          "text": "You must have loved them.",
+          "bond": 1,
+          "reply": "ac_loved"
+        }
+      ]
+    },
+    {
+      "id": "ac_where",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]...Gone inland. One by one.",
+        "Ask me another day. Not today. Today is a nice day."
+      ]
+    },
+    {
+      "id": "ac_sing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Oh, a fish in a barrel, a cod in a hat, the captain ate both and then sat on the cat.",
+        "[face:blush]I was the cat. It's a true song."
+      ]
+    },
+    {
+      "id": "ac_loved",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]They were the whole world. A very small, very wet world."
+    },
+    {
+      "id": "about_cold",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_crew"
+      },
+      "text": [
+        "You asked where my crew went. I'll tell you now.",
+        "The captain heard the old tale. Warmth gone to the edge of the world, to a queen at the end of everything. She wanted to bring it back.",
+        "I hurt my leg that spring. She left me ashore. Keep the light burning, she said. So we find our way home.",
+        "[w:10]They came back a year later. The ship was fine. Not a scratch.",
+        "They weren't.",
+        "Bram cooked and never tasted anything. The twins stopped arguing. Nobody sang. Their hands were cold. All the time. In summer.",
+        "[w:12]The captain looked right at me and asked who was keeping the light.",
+        "[w:8]Then one by one they walked inland. And didn't come back."
+      ],
+      "choices": [
+        {
+          "text": "I'm so sorry, Luna.",
+          "bond": 2,
+          "reply": "aco_sorry"
+        },
+        {
+          "text": "Maybe the warmth can come back.",
+          "bond": 2,
+          "set": {
+            "hope": 1
+          },
+          "reply": "aco_hope"
+        },
+        {
+          "text": "*Hold her hand.*",
+          "bond": 3,
+          "reply": "aco_hand"
+        }
+      ]
+    },
+    {
+      "id": "aco_sorry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Me too.",
+        "[w:8]That's why I asked you if you sail or stay. That's the only reason."
+      ]
+    },
+    {
+      "id": "aco_hope",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...You sound like her. The captain.",
+        "[face:sad][w:8]Don't go looking for it alone. Promise me that much."
+      ]
+    },
+    {
+      "id": "aco_hand",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*Her hand is small and rough from rope. She holds on hard.*",
+        "[face:blush]Warm. [w:8]Okay. That helps more than words."
+      ]
+    },
+    {
+      "id": "hope_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "hope": 1
+        },
+        "days_since": {
+          "about_cold": 3
+        }
+      },
+      "text": [
+        "I've been thinking about what you said. That the warmth can come back.",
+        "[face:happy]I kept the lantern brighter last night. In case it's on its way."
+      ]
+    },
+    {
+      "id": "about_light",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3,
+        "quest": {
+          "goonercraft:luna_lantern": "done"
+        }
+      },
+      "text": [
+        "You know why I keep lighting it? Even now?",
+        "Not for them. They're not coming back. I know that.",
+        "[face:blush]For whoever comes next. So they know someone's waiting.",
+        "[w:10]...Turns out it was you. The light worked."
+      ],
+      "choices": [
+        {
+          "text": "I saw it from far away.",
+          "bond": 2,
+          "reply": "alt_saw"
+        },
+        {
+          "text": "Keep it burning.",
+          "bond": 1,
+          "reply": "alt_keep"
+        }
+      ]
+    },
+    {
+      "id": "alt_saw",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Mrr. Did you? [w:6]Good. That's what it's for."
+    },
+    {
+      "id": "alt_keep",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Every night. Aye aye."
+    },
+    {
+      "id": "about_us",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4
+      },
+      "text": [
+        "The captain had a word for the person you sail home to. Harbor.",
+        "[face:blush]You're my harbor now, {player}. Don't tell the gulls. They'll get ideas."
+      ]
+    },
+    {
+      "id": "other_girl",
+      "priority": 40,
+      "when": {
+        "girl_nearby": "true",
+        "bond_min": 2
+      },
+      "text": "[face:flirty]Who's {other}? Does she like fish? She can't have mine."
+    },
+    {
+      "id": "st_seal",
+      "priority": 70,
+      "once": true,
+      "when": {
+        "story": "seal_broken",
+        "bond_min": 1
+      },
+      "text": [
+        "[face:surprised]Something changed. The air smells different. Like a storm that's on our side.",
+        "You lit it, didn't you? The gate the captain was looking for.",
+        "[face:sad][w:8]Come back warm, {player}. You promised."
+      ]
+    },
+    {
+      "id": "st_galath",
+      "priority": 70,
+      "once": true,
+      "when": {
+        "story": "galath_bound",
+        "bond_min": 1
+      },
+      "text": [
+        "You beat the warden of the fire world. People are saying it at the harbor already.",
+        "[face:happy]Mrr. I told the gulls I know you. They didn't care. I did."
+      ]
+    },
+    {
+      "id": "st_eyes",
+      "priority": 70,
+      "once": true,
+      "when": {
+        "story": "eyes_awakened",
+        "bond_min": 1
+      },
+      "text": [
+        "[face:sad]Your eyes can see the way now. The way to the edge.",
+        "That's where the Saltwhistle went.",
+        "[w:10]Look at the compass before you go. It points here. Remember that."
+      ]
+    },
+    {
+      "id": "st_amalyth",
+      "priority": 71,
+      "once": true,
+      "when": {
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "*She runs down the dock before you reach it and grabs both your hands.*",
+        "[face:surprised]Warm. [w:8]You're warm. You went all the way to the end and came back warm.",
+        "[face:happy]The water feels different this morning, {player}. Warmer. Like someone left the door open.",
+        "[face:blush][w:10]...I think Bram would have sung about you. Badly."
+      ]
+    },
+    {
+      "id": "f_nap",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "first_meeting": false
+      },
+      "text": [
+        "Mrr? I was napping. I'm still napping. This is a nap conversation.",
+        "What do you want, {nick}?"
+      ],
+      "choices": [
+        {
+          "text": "Just saying hi.",
+          "reply": "fn_hi"
+        },
+        {
+          "text": "Can I nap too?",
+          "bond": 1,
+          "reply": "fn_nap"
+        }
+      ]
+    },
+    {
+      "id": "fn_hi",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Hi. [w:6]There. Big conversation. I'm exhausted."
+    },
+    {
+      "id": "fn_nap",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:surprised]...You get it. Lie down. The warm plank is mine though."
+    },
+    {
+      "id": "f_gull",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "A gull stole my cod this morning. Right out of my hand.",
+        "[face:angry]I chased it to the end of the dock. Then I remembered I can't fly."
+      ],
+      "choices": [
+        {
+          "text": "Want me to get it back?",
+          "bond": 1,
+          "reply": "fg_back"
+        },
+        {
+          "text": "The gull wins.",
+          "reply": "fg_wins"
+        }
+      ]
+    },
+    {
+      "id": "fg_back",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]My hero. It's the fat one. With the face."
+    },
+    {
+      "id": "fg_wins",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]The gull wins THIS time."
+    },
+    {
+      "id": "f_squid",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "There's a squid that lives under my dock. I named it Captain.",
+        "[face:happy]It doesn't do anything. It's very good at its job."
+      ]
+    },
+    {
+      "id": "f_close",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3
+      },
+      "text": [
+        "*She doesn't say anything. She just pulls you down onto the warm planks and puts her head on your lap.*",
+        "[face:blush]Mrr. Talk later. Pets now."
+      ]
+    },
+    {
+      "id": "f_stay",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4
+      },
+      "text": [
+        "The tide came in, the tide went out, and you were here for both.",
+        "[face:happy]That's a good day. That's the best kind of day."
+      ]
+    },
+    {
+      "id": "f_follow",
+      "priority": 3,
+      "once": false,
+      "when": {
+        "following": true
+      },
+      "text": [
+        "Where are we going? Is there water? Is there fish?",
+        "[face:tongue]If the answer is no and no, carry me."
+      ]
+    },
+    {
+      "id": "c_evening",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "time": "evening",
+        "bond_min": 1
+      },
+      "text": [
+        "Sun's going into the sea. Every night it does that. Every night I watch.",
+        "[face:blush]Watch with me?"
+      ]
+    },
+    {
+      "id": "c_nether",
+      "priority": 8,
+      "once": false,
+      "when": {
+        "dimension": "the_nether"
+      },
+      "text": [
+        "[face:angry]There is no water here. There is no water ANYWHERE here. The sea is made of FIRE.",
+        "[face:sad]Get me out of here before my tail catches."
+      ]
+    },
+    {
+      "id": "c_end",
+      "priority": 8,
+      "once": false,
+      "when": {
+        "dimension": "the_end"
+      },
+      "text": [
+        "[face:sad]So this is where they came.",
+        "[w:10]It's so quiet. Hold my hand, {player}. Don't let go of it here."
+      ]
+    },
+    {
+      "id": "out_1",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "talks_min": 6
+      },
+      "text": [
+        "I'm talked out, {nick}.",
+        "[face:happy]Sit with me anyway. We can just watch the line."
+      ]
+    },
+    {
+      "id": "a_boat",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "boat",
+        "kind": "any"
+      },
+      "text": "A boat! Mrr. Is it fish worthy? Is it me worthy?"
+    },
+    {
+      "id": "a_lantern",
+      "ambient": true,
+      "once": false,
+      "priority": 42,
+      "when": {
+        "holding": "lantern",
+        "chance": 0.6,
+        "kind": "any"
+      },
+      "text": "Lanterns. Third best thing people ever made. After fish. And boats."
+    },
+    {
+      "id": "a_compass",
+      "ambient": true,
+      "once": false,
+      "priority": 42,
+      "when": {
+        "holding": "compass",
+        "kind": "any"
+      },
+      "text": "Let me see the needle. [w:6]Still points home. Good."
+    },
+    {
+      "id": "a_ocean",
+      "ambient": true,
+      "once": false,
+      "priority": 18,
+      "when": {
+        "biome": "ocean",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Smell that? Salt. That's what home smells like."
+    },
+    {
+      "id": "about_barrel",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "said": "about_fish"
+      },
+      "choices": [
+        {
+          "text": "Were you any good at it?",
+          "reply": "abr_good"
+        },
+        {
+          "text": "Bram sounds kind.",
+          "bond": 1,
+          "reply": "abr_kind"
+        }
+      ],
+      "text": [
+        "Want to know where cats come from? Fish barrels.",
+        "Bram found me in one, on the quay at Gullmouth. Small, wet, furious, sitting on a herring like it owed me money.",
+        "He took me aboard and paid me one cod a day to keep the rats off the ship.",
+        "[face:tongue]That's where the fish system comes from. I've been a professional since I was the size of a boot."
+      ]
+    },
+    {
+      "id": "abr_good",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]The Saltwhistle had no rats. It also had no herring. Mrr. Both my fault."
+    },
+    {
+      "id": "abr_kind",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]He was.",
+        "[w:8]He sang to the bread so it would rise. It never listened. He kept singing."
+      ]
+    },
+    {
+      "id": "about_twins",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "said": "about_crew"
+      },
+      "text": [
+        "The knot twins were Ivo and Ines. Same face, same freckles. Never once agreed on anything.",
+        "[face:happy]One night they argued about a bowline so long the ship drifted onto a sandbar. Oddny made them sleep on it. On the sandbar.",
+        "[face:tongue]They agreed after that. For a whole day. Mrr. Best day of the voyage."
+      ]
+    },
+    {
+      "id": "f_knots",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "*She's tying and untying a knot without looking at it.*",
+        "Mrr? Oh. I do this when I'm thinking. Or nervous. Or awake.",
+        "[face:tongue]Thirty nine knots, all of them, then start over. It's cheaper than worrying."
+      ]
+    },
+    {
+      "id": "f_planks",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "There are three warm planks on this dock. Morning plank, noon plank, sunset plank.",
+        "[face:tongue]I move twice a day. It's exhausting. Very important work."
+      ]
+    },
+    {
+      "id": "about_oddny",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_crew"
+      },
+      "choices": [
+        {
+          "text": "Maybe I can help you find it.",
+          "bond": 1,
+          "reply": "aod_help"
+        },
+        {
+          "text": "She sounds like a good captain.",
+          "reply": "aod_good"
+        }
+      ],
+      "text": [
+        "Captain Oddny had one eye and two rules. Nobody sails angry. Nobody sails hungry.",
+        "She taught me knots. Forty of them. I remember thirty nine.",
+        "The last one she called the heart's hitch. I asked her to show me and she laughed. You'll learn that one when you need it, kitten.",
+        "[face:sad][w:8]She never showed me. I still don't know it."
+      ]
+    },
+    {
+      "id": "aod_help",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Mrr. You don't know any knots. You tie your boots like a seagull. [w:6]But okay. Thank you."
+    },
+    {
+      "id": "aod_good",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]The best. She'd have liked you. She'd have made you peel potatoes, but she'd have liked you."
+    },
+    {
+      "id": "f_sails",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "I counted four sails today. None of them were the Saltwhistle.",
+        "[face:happy]I still count. Old habit. One of them waved, though. That was nice."
+      ]
+    },
+    {
+      "id": "about_bram",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3,
+        "said": "about_cold"
+      },
+      "choices": [
+        {
+          "text": "*Sing the cat song. Badly.*",
+          "bond": 3,
+          "reply": "abm_sing"
+        },
+        {
+          "text": "*Hold her.*",
+          "bond": 2,
+          "reply": "abm_hold"
+        }
+      ],
+      "text": [
+        "Bram was the last one to walk inland.",
+        "He made fish soup the night before. He didn't taste it. He just stirred.",
+        "I asked him to sing the cat song. He looked at me for a long time. Like he was trying to remember a word.",
+        "[face:sad]He couldn't find the tune.",
+        "[w:10]I followed him to the dunes the next morning. He turned around once. He waved. Then he kept walking.",
+        "[w:8]I sang it for him. Badly. As loud as I could. He didn't turn around again."
+      ]
+    },
+    {
+      "id": "abm_sing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*You sing about the fish in a barrel and the cod in a hat. It is terrible.*",
+        "[face:surprised][w:10]...",
+        "[face:blush]That was so bad. [w:8]That was so bad, {player}. Do it again."
+      ]
+    },
+    {
+      "id": "abm_hold",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She lets you. Her tail wraps around your leg and stays there.*",
+        "[face:blush]...Warm. Okay. [w:8]Okay."
+      ]
+    },
+    {
+      "id": "f_fishsoup",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3
+      },
+      "text": [
+        "I made Bram's fish soup today. From memory.",
+        "[face:happy]It was awful. I sang to it the whole time. [w:8]It tasted exactly right."
+      ]
+    },
+    {
+      "id": "about_hitch",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "said": "about_oddny"
+      },
+      "text": [
+        "I figured out the fortieth knot.",
+        "The heart's hitch. It isn't a knot for rope. Oddny made it up. I was too little to get the joke.",
+        "It's when you tie yourself to someone, so whichever of you gets lost, the other one pulls them home.",
+        "[face:blush]I didn't need it before. [w:8]I need it now.",
+        "*She takes a short piece of rope from her pocket and ties one end around your wrist, the other around hers. The knot is terrible.*",
+        "[face:tongue]That's not the real one. The real one doesn't need rope. Mrr. But it's a good reminder."
+      ]
+    },
+    {
+      "id": "near_jenny",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "jenny"
+      },
+      "text": [
+        "You're the girl who loses to the same fish.",
+        "[face:tongue]It's not the same fish. It's a family. They tell each other about you."
+      ]
+    },
+    {
+      "id": "near_ellie",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "ellie"
+      },
+      "text": [
+        "Tall lady. You smell like candles and soup. Mrr.",
+        "[face:happy]Can I sit on your scarf? It looks warm. I won't shed. Much."
+      ]
+    },
+    {
+      "id": "near_allie",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "allie"
+      },
+      "text": "[face:happy]The genie who's scared of sand. I live on a beach. [w:6]Mrr. I'll carry you over it. Cats are strong when nobody's watching."
+    },
+    {
+      "id": "near_bia",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "bia"
+      },
+      "text": [
+        "Sheep. Soft. Can I nap on you?",
+        "[face:happy]...I'll ask about your day first. I heard that matters. How was your day?"
+      ]
+    },
+    {
+      "id": "near_kobold",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "kobold"
+      },
+      "text": "[face:angry]A kobold. Do you eat fish? [w:6]Wrong answer. I'm watching you."
+    },
+    {
+      "id": "near_blaze",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "blaze_girl"
+      },
+      "text": "[face:angry]Hot. Too hot. Stand downwind of my nets, please. They're made of string."
+    }
+  ]
+}

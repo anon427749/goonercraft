@@ -1,0 +1,72 @@
+{
+ "girl": "ellie",
+ "position": "missionarywarden",
+ "hole": "vaginal",
+ "frameW": 96,
+ "frameH": 166,
+ "actions": {
+  "start": {
+   "bare": {
+    "file": "ellie_missionarywarden_vaginal_start_bare.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  },
+  "slow": {
+   "bare": {
+    "file": "ellie_missionarywarden_vaginal_slow_bare.png",
+    "frames": 24,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "fast": {
+   "bare": {
+    "file": "ellie_missionarywarden_vaginal_fast_bare.png",
+    "frames": 24,
+    "fps": 57.1429,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "finish": {
+   "bare": {
+    "file": "ellie_missionarywarden_vaginal_finish_bare.png",
+    "frames": 123,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   }
+  },
+  "pullout": {
+   "bare": {
+    "file": "ellie_missionarywarden_vaginal_pullout_bare.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  }
+ },
+ "action_map": {
+  "MISSIONARY_START": "start",
+  "MISSIONARY_SLOW": "slow",
+  "MISSIONARY_FAST": "fast",
+  "MISSIONARY_CUM": "finish"
+ },
+ "after_finish": "pullout",
+ "warden": true
+}

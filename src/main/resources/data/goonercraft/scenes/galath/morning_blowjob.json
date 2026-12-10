@@ -1,0 +1,27 @@
+{
+  "dialogue": "galath.dialogue.",
+  "order": 3,
+  "start": "slow",
+  "steps": {
+    "slow": {"action": "MORNING_BLOWJOB_SLOW", "animation": "animation.shared.bed_slow", "intro": "animation.shared.bed_back", "intro_from": ["fast"], "loop": true, "finish_wait": true},
+    "fast": {"action": "MORNING_BLOWJOB_FAST", "animation": "animation.shared.bed_fast", "variants": ["animation.shared.bed_fast", "animation.shared.bed_fast1", "animation.shared.bed_fast2", "animation.shared.bed_fast3"], "intro": "animation.shared.bed_soft", "loop": true, "finish_wait": true},
+    "cum": {"action": "MORNING_BLOWJOB_CUM", "animation": "animation.shared.bed_cum", "loop": true, "last": true}
+  },
+  "markers": {
+    "lick": [{"sound": "goonercraft:girls.allie.lipsound"}],
+    "sexui": [{"say": "morningtext1"}, {"horny_meter": "show"}],
+    "addCum": [{"horny": 0.03}],
+    "pound": [{"say": "morningtext2"}, {"sound": "goonercraft:misc.pounding"}],
+    "cum": [{"say": "morningtext3"}, {"sound": "goonercraft:misc.smallinserts", "volume": 2.0}],
+    "giggle0": [{"say": "morningtext4"}, {"sound": "goonercraft:girls.galath.giggle#0"}],
+    "blackScreen": [{"black_screen": true}],
+    "bedSlowDone": [{"goto": "fast", "if_jumping": true}, {"goto": "fast", "if_finishing": true, "unless_jumping": true}],
+    "bedSoftDone": [{"goto": "cum", "if_finishing": true}],
+    "bedFastDone": [
+      {"reroll": true, "chance": 0.75},
+      {"goto": "cum", "if_finishing": true},
+      {"goto": "slow", "unless_jumping": true, "unless_finishing": true}
+    ],
+    "bedCumDone": [{"end": true}]
+  }
+}

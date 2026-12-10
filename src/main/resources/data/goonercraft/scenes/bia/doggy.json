@@ -1,0 +1,32 @@
+{
+  "vaginal": true,
+  "menu": "action.names.doggy",
+  "order": 1,
+  "start": "sit",
+  "dialogue": "bia.dialogue.",
+  "xray": {"position": "doggy", "steps": {"intro": "start", "insert": "start", "soft": "slow", "hard": "fast", "cum": "finish"}},
+  "steps": {
+    "sit": {"action": "SITDOWN", "animation": "animation.bia.sitdown"},
+    "sitidle": {"action": "SITDOWNIDLE", "animation": "animation.bia.sitdownidle", "loop": true, "next": "intro"},
+    "intro": {"action": "PRONE_DOGGY_INTRO", "animation": "animation.bia.prone_doggy_intro", "loop": true, "shift": "insert"},
+    "insert": {"action": "PRONE_DOGGY_INSERT", "animation": "animation.bia.prone_doggy_insert", "loop": true},
+    "soft": {"action": "PRONE_DOGGY_SOFT", "animation": "animation.bia.prone_doggy_soft", "loop": true, "finish": "cum"},
+    "hard": {"action": "PRONE_DOGGY_HARD", "animation": "animation.bia.prone_doggy_hard1", "variants": ["animation.bia.prone_doggy_hard1", "animation.bia.prone_doggy_hard2", "animation.bia.prone_doggy_hard3"], "loop": true, "finish": "cum"},
+    "cum": {"action": "PRONE_DOGGY_CUM", "animation": "animation.bia.prone_doggy_cum", "last": true}
+  },
+  "markers": {
+    "sitdownMSG1": [{"say": "comehere", "sound": "goonercraft:girls.bia.breath"}],
+    "sitdownDone": [{"goto": "sitidle"}],
+    "openSexUI": [{"horny_meter": "show"}],
+    "slide": [{"say": "doggytext1"}, {"sound": "goonercraft:misc.slide", "horny": 0.005}],
+    "pound": [{"say": "doggytext2"}, {"sound": "goonercraft:misc.pounding"}],
+    "doggyMoan": [{"horny": 0.04, "one_of": [{"sound": "goonercraft:girls.bia.ahh"}, {"sound": "goonercraft:girls.bia.mmm"}]}],
+    "doggySwitch": [{"goto": "hard", "if_jumping": true}],
+    "doggyReset": [{"say": "doggytext3"}, {"restart_if_jumping": true}, {"reroll": true, "if_jumping": true}],
+    "cum": [{"sound": "goonercraft:misc.inserts", "volume": 6.0}],
+    "orgasm1": [{"say": "doggytext4"}, {"sound": "goonercraft:girls.bia.mmm#6"}],
+    "orgasm2": [{"sound": "goonercraft:girls.bia.mmm#7"}],
+    "blackScreen": [{"black_screen": true}],
+    "doggy_cumDone": [{"end": true}]
+  }
+}

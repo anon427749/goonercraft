@@ -1,0 +1,32 @@
+{
+  "vaginal": true,
+  "menu": "action.names.missionary",
+  "order": 2,
+  "start": "start",
+  "dialogue": "ellie.dialogue.",
+  "xray": {"position": "missionary", "sync": "model", "steps": {"start": "start", "slow": "slow", "fast": "fast", "cum": "finish"}, "thrust": ["bedRustle", "missionary_fastMSG1", "missionary_slowMSG1"]},
+  "steps": {
+    "start": {"action": "MISSIONARY_START", "animation": "animation.ellie.missionary_start"},
+    "slow": {"action": "MISSIONARY_SLOW", "animation": "animation.ellie.missionary_slow", "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "MISSIONARY_FAST", "animation": "animation.ellie.missionary_fast", "loop": true, "finish": "cum"},
+    "cum": {"action": "MISSIONARY_CUM", "animation": "animation.ellie.missionary_cum", "last": true}
+  },
+  "markers": {
+    "openSexUi": [{"horny_meter": "show"}],
+    "missionary_slowMSG1": [{"say": "missionarytext2"}, 
+      {"sound": "goonercraft:misc.pounding", "horny": 0.02},
+      {"one_of": [{"sound": "goonercraft:girls.ellie.moan", "volume": 6.0, "weight": 1}, {"sound": "goonercraft:girls.ellie.ahh", "volume": 6.0, "weight": 3}]}
+    ],
+    "missionary_fastMSG1": [{"say": "missionarytext1"}, 
+      {"sound": "goonercraft:misc.pounding", "horny": 0.05},
+      {"one_of": [{"sound": "goonercraft:girls.ellie.ahh", "volume": 6.0, "weight": 1}, {"sound": "goonercraft:girls.ellie.moan", "volume": 6.0, "weight": 3}]}
+    ],
+    "missionary_startDone": [{"goto": "slow", "horny_meter": "show", "partner_only": true}],
+    "missionary_fastDone": [{"say": "missionarytext3"}, {"goto": "slow", "unless_jumping": true}],
+    "bedRustle": [{"sound": "goonercraft:misc.pounding"}, {"sound": "goonercraft:misc.bedrustle#0"}],
+    "missionary_cumMSG1": [{"say": "missionarytext4"}, {"sound": "goonercraft:girls.ellie.ahh", "volume": 6.0}],
+    "missionary_cumMSG2": [{"say": "missionarytext5", "sound": "goonercraft:girls.ellie.goodboy", "volume": 0.5}],
+    "cowgirlcumMSG6": [{"black_screen": true}],
+    "missionary_cumDone": [{"end": true}]
+  }
+}

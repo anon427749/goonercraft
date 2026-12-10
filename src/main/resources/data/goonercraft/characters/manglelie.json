@@ -1,0 +1,11 @@
+{
+  "name": "Manglelie",
+  "animation_group": "manglelie",
+  "index": {
+    "description": "character.manglelie.description",
+    "location": "character.manglelie.location",
+    "chapter": 2
+  },
+  "babies": false,
+  "fertility": 0.2
+}

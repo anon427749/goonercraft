@@ -1,0 +1,27 @@
+{
+  "name": "Allie",
+  "animation_group": "allie",
+  "index": {
+    "order": 3,
+    "description": "character.allie.description",
+    "location": "character.allie.location",
+    "chapter": 1
+  },
+  "babies": false,
+  "fertility": 0.15,
+  "deep": true,
+  "services": {
+    "goonercraft:allie/deepthroat": {
+      "price": {
+        "item": "minecraft:gold_ingot",
+        "count": 4
+      }
+    },
+    "goonercraft:allie/reverse_cowgirl": {
+      "price": {
+        "item": "minecraft:diamond",
+        "count": 2
+      }
+    }
+  }
+}

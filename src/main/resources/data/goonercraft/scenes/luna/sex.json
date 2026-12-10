@@ -1,0 +1,39 @@
+{
+  "vaginal": true,
+  "menu": "action.names.sex",
+  "order": 1,
+  "start": "wait",
+  "dialogue": "luna.dialogue.",
+  "xray": {"position": "cowgirl", "steps": {"intro": "start", "slow": "slow", "fast": "fast", "cum": "finish"}, "thrust": ["pounding"]},
+  "steps": {
+    "wait": {"action": "WAIT_CAT", "animation": "animation.cat.wait", "next": "intro"},
+    "intro": {"action": "COWGIRL_SITTING_INTRO", "animation": "animation.cat.sitting_intro"},
+    "slow": {"action": "COWGIRL_SITTING_SLOW", "animation": "animation.cat.sitting_slow", "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "COWGIRL_SITTING_FAST", "animation": "animation.cat.sitting_fast", "loop": true, "finish": "cum"},
+    "cum": {"action": "COWGIRL_SITTING_CUM", "animation": "animation.cat.sitting_cum", "last": true}
+  },
+  "markers": {
+    "call_playerMSG1": [{"say": "comehere", "sound": "goonercraft:girls.luna.giggle"}],
+    "jump": [{"sound": "goonercraft:misc.jump#0", "volume": 0.2}],
+    "pounding": [{"sound": "goonercraft:misc.pounding"}],
+    "horninya2": [{"say": "sextext1"}, {"sound": "goonercraft:girls.luna.horninya#1"}, {"sound": "goonercraft:misc.cuminflation#0", "volume": 5.0}],
+    "giggle": [{"sound": "goonercraft:girls.luna.giggle"}],
+    "moan": [{"sound": "goonercraft:girls.luna.moan"}],
+    "breath": [{"sound": "goonercraft:girls.luna.lightbreathing"}],
+    "sitting_introDone": [{"goto": "slow", "horny_meter": "reset", "partner_only": true}, {"horny_meter": "show"}],
+    "sitting_slowMSG1": [{"say": "sextext2"}, 
+      {"horny": 0.02},
+      {"one_of": [
+        {"sound": "goonercraft:girls.luna.horninya", "weight": 1},
+        {"sound": "goonercraft:girls.luna.moan", "weight": 1},
+        {"sound": "goonercraft:girls.luna.lightbreathing", "weight": 2}
+      ]}
+    ],
+    "sitting_fastMSG1": [{"say": "sextext3"}, {"horny": 0.04, "one_of": [{"sound": "goonercraft:girls.luna.horninya"}, {"sound": "goonercraft:girls.luna.moan"}]}],
+    "sitting_fastDone": [{"goto": "slow", "hook": "partner_to_slow", "unless_jumping": true}],
+    "sitting_fastTp": [{"hook": "partner_to_fast"}],
+    "sitting_cumMSG1": [{"say": "sextext4"}, {"sound": "goonercraft:girls.luna.horninya#1"}, {"sound": "goonercraft:misc.cuminflation#0", "volume": 5.0}],
+    "blackScreen": [{"black_screen": true}],
+    "touch_boobs_cumDone": [{"end": true}]
+  }
+}

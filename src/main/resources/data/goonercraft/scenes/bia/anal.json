@@ -1,0 +1,30 @@
+{
+  "anal": true,
+  "menu": "action.names.anal",
+  "order": 0,
+  "start": "prepare",
+  "dialogue": "bia.dialogue.",
+  "xray": {"position": "doggy", "steps": {"start": "start", "slow": "slow", "fast": "fast", "cum": "finish"}, "thrust": ["anal_fastMSG1", "anal_slowMSG1", "anal_startMSG1", "anal_startMSG2"]},
+  "steps": {
+    "prepare": {"action": "ANAL_PREPARE", "animation": "animation.bia.anal_prepare"},
+    "wait": {"action": "ANAL_WAIT", "animation": "animation.bia.anal_wait", "next": "start"},
+    "start": {"action": "ANAL_START", "animation": "animation.bia.anal_start"},
+    "slow": {"action": "ANAL_SLOW", "animation": "animation.bia.anal_slow", "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "ANAL_FAST", "animation": "animation.bia.anal_fast", "loop": true, "finish": "cum"},
+    "cum": {"action": "ANAL_CUM", "animation": "animation.bia.anal_cum", "last": true}
+  },
+  "markers": {
+    "anal_prepareMSG1": [{"sound": "goonercraft:misc.plob#0"}],
+    "anal_prepareMSG2": [{"say": "analtext1"}, {"sound": "goonercraft:misc.bedrustle#0"}],
+    "anal_prepareDone": [{"goto": "wait", "horny_meter": "reset"}],
+    "anal_startMSG1": [{"say": "analtext2"}, {"sound": "goonercraft:girls.bia.mmm#3"}, {"sound": "goonercraft:misc.pounding#34"}],
+    "anal_startMSG2": [{"sound": "goonercraft:misc.pounding", "volume": 0.5, "horny": 0.02}, {"sound": "goonercraft:girls.bia.ahh"}],
+    "anal_startDone": [{"goto": "slow", "horny_meter": "show"}],
+    "anal_slowMSG1": [{"say": "analtext3"}, {"sound": "goonercraft:misc.pounding", "volume": 0.5, "horny": 0.02}, {"sound": "goonercraft:girls.bia.ahh"}],
+    "anal_fastMSG1": [{"sound": "goonercraft:misc.pounding", "volume": 0.5, "horny": 0.04}, {"sound": "goonercraft:girls.bia.ahh"}],
+    "anal_fastDone": [{"say": "analtext4"}, {"goto": "slow", "horny_meter": "show", "unless_jumping": true}],
+    "anal_cumMSG2": [{"say": "analtext5"}, {"sound": "goonercraft:girls.bia.ahh"}],
+    "anal_cumBlackScreen": [{"black_screen": true}],
+    "anal_cumDone": [{"end": true}]
+  }
+}

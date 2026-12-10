@@ -1,0 +1,174 @@
+{
+  "vaginal": true,
+  "order": 1,
+  "start": "lie",
+  "xray": {"position": "doggy", "steps": {"start": "start", "slow": "slow", "fast": "fast", "cum": "finish"}, "thrust": ["doggycumMSG1", "doggyfastMSG1", "doggyslowMSG1", "doggystartMSG5"]},
+  "steps": {
+    "lie": {
+      "action": "STARTDOGGY",
+      "animation": "animation.slime.doggygoonbed"
+    },
+    "wait": {
+      "action": "WAITDOGGY",
+      "animation": "animation.slime.doggywait",
+      "loop": true,
+      "next": "start"
+    },
+    "start": {
+      "action": "DOGGYSTART",
+      "animation": "animation.slime.doggystart"
+    },
+    "slow": {
+      "action": "DOGGYSLOW",
+      "animation": "animation.slime.doggyslow",
+      "loop": true,
+      "shift": "fast",
+      "finish": "cum"
+    },
+    "fast": {
+      "action": "DOGGYFAST",
+      "animation": "animation.slime.doggyfast",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "DOGGYCUM",
+      "animation": "animation.slime.doggycum",
+      "last": true
+    }
+  },
+  "markers": {
+    "sexUiOn": [
+      {
+        "horny_meter": "show"
+      }
+    ],
+    "doggyGoOnBedMSG1": [
+      {
+        "sound": "minecraft:entity.slime.squish",
+        "camera": "girl"
+      }
+    ],
+    "doggyGoOnBedDone": [
+      {
+        "goto": "wait"
+      }
+    ],
+    "doggystartMSG1": [
+      {
+        "sound": "goonercraft:misc.touch#0"
+      }
+    ],
+    "doggystartMSG2": [
+      {
+        "sound": "goonercraft:misc.touch#1"
+      }
+    ],
+    "doggystartMSG3": [
+      {
+        "sound": "minecraft:entity.slime.squish",
+        "volume": 0.25
+      }
+    ],
+    "doggystartMSG4": [
+      {
+        "sound": "goonercraft:misc.smallinserts",
+        "volume": 1.5
+      }
+    ],
+    "doggystartMSG5": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.33
+      },
+      {
+        "sound": "minecraft:block.slime_block.hit"
+      }
+    ],
+    "doggystartDone": [
+      {
+        "goto": "slow",
+        "horny_meter": "show"
+      }
+    ],
+    "doggyslowMSG1": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.33,
+        "horny": 0.02
+      },
+      {
+        "one_of": [
+          {
+            "sound": "minecraft:entity.slime.jump",
+            "weight": 1
+          },
+          {
+            "sound": "minecraft:entity.slime.squish",
+            "weight": 1
+          },
+          {
+            "sound": "minecraft:block.slime_block.hit",
+            "weight": 6
+          }
+        ]
+      }
+    ],
+    "doggyfastReady": [
+      {
+        "restart_if_jumping": true
+      }
+    ],
+    "doggyfastMSG1": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.75,
+        "horny": 0.04
+      },
+      {
+        "one_of": [
+          {
+            "sound": "minecraft:entity.slime.jump",
+            "weight": 1
+          },
+          {
+            "sound": "minecraft:entity.slime.squish",
+            "weight": 1
+          },
+          {
+            "sound": "minecraft:block.slime_block.hit",
+            "weight": 2
+          }
+        ]
+      }
+    ],
+    "doggyfastDone": [
+      {
+        "goto": "slow"
+      }
+    ],
+    "doggycumMSG1": [
+      {
+        "sound": "goonercraft:misc.cuminflation#0",
+        "volume": 4.0
+      },
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 2.0
+      },
+      {
+        "sound": "minecraft:entity.slime.death"
+      }
+    ],
+    "doggyCumDone": [
+      {
+        "end": true
+      }
+    ],
+    "bjcBlackScreen": [
+      {
+        "black_screen": true
+      }
+    ]
+  }
+}

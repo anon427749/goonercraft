@@ -1,0 +1,32 @@
+{
+  "vaginal": true,
+  "order": 0,
+  "start": "slow",
+  "partner": "galath",
+  "xray": {"position": "standing", "steps": {"slow": "slow", "fast": "fast", "cum": "finish"}},
+  "steps": {
+    "slow": {"action": "THREESOME_SLOW", "animation": "animation.shared.double_holding_slow", "variants": ["animation.shared.double_holding_slow", "animation.shared.double_holding_slow1", "animation.shared.double_holding_slow2", "animation.shared.double_holding_slow3"], "intro": "animation.shared.double_holding_back", "intro_from": ["fast"], "loop": true, "finish_wait": true},
+    "fast": {"action": "THREESOME_FAST", "animation": "animation.shared.double_holding_hard", "variants": ["animation.shared.double_holding_hard", "animation.shared.double_holding_hard1", "animation.shared.double_holding_hard2"], "intro": "animation.shared.double_holding_soft", "loop": true, "finish_wait": true},
+    "cum": {"action": "THREESOME_CUM", "animation": "animation.shared.double_holding_cum", "loop": true, "last": true}
+  },
+  "markers": {
+    "sexui": [{"horny_meter": "show"}],
+    "pound": [{"sound": "goonercraft:misc.pounding", "horny": 0.02}],
+    "blackScreen": [{"black_screen": true}],
+    "gonne": [
+      {"reroll": true, "chance": 0.33},
+      {"goto": "fast", "partner_goto": "threesome/sit", "if_jumping": true},
+      {"goto": "fast", "partner_goto": "threesome/sit", "if_finishing": true, "unless_jumping": true}
+    ],
+    "softDone": [
+      {"goto": "cum", "partner_goto": "threesome/sit_cum", "if_finishing": true},
+      {"goto": "slow", "partner_goto": "threesome/lick", "unless_jumping": true, "unless_finishing": true}
+    ],
+    "hardDone": [
+      {"reroll": true, "chance": 0.33},
+      {"goto": "cum", "partner_goto": "threesome/sit_cum", "if_finishing": true},
+      {"goto": "slow", "partner_goto": "threesome/lick", "unless_jumping": true, "unless_finishing": true}
+    ],
+    "cumDone": [{"hook": "threesome_over"}, {"end": true}]
+  }
+}

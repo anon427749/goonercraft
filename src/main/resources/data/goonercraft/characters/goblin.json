@@ -1,0 +1,11 @@
+{
+  "name": "Goblin",
+  "animation_group": "goblin",
+  "index": {"order": 9, 
+    "description": "character.goblin.description",
+    "location": "character.goblin.location",
+    "chapter": 1
+  },
+  "babies": true,
+  "fertility": 1.0
+}

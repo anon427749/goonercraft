@@ -1,0 +1,72 @@
+{
+ "girl": "galath",
+ "position": "doggywarden",
+ "hole": "anal",
+ "frameW": 96,
+ "frameH": 166,
+ "actions": {
+  "start": {
+   "bare": {
+    "file": "galath_doggywarden_anal_start_bare.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  },
+  "slow": {
+   "bare": {
+    "file": "galath_doggywarden_anal_slow_bare.png",
+    "frames": 24,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "fast": {
+   "bare": {
+    "file": "galath_doggywarden_anal_fast_bare.png",
+    "frames": 24,
+    "fps": 57.1429,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "finish": {
+   "bare": {
+    "file": "galath_doggywarden_anal_finish_bare.png",
+    "frames": 123,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   }
+  },
+  "pullout": {
+   "bare": {
+    "file": "galath_doggywarden_anal_pullout_bare.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  }
+ },
+ "action_map": {
+  "CORRUPT_INTRO": "start",
+  "CORRUPT_SLOW": "slow",
+  "CORRUPT_FAST": "fast",
+  "CORRUPT_CUM": "finish"
+ },
+ "after_finish": "pullout",
+ "warden": true
+}

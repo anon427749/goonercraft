@@ -1,0 +1,196 @@
+{
+  "menu": "action.names.blowjob",
+  "order": 0,
+  "start": "intro",
+  "dialogue": "jenny.dialogue.",
+  "steps": {
+    "intro": {
+      "action": "STARTBLOWJOB",
+      "animation": "animation.jenny.blowjobintro"
+    },
+    "suck": {
+      "action": "SUCKBLOWJOB",
+      "animation": "animation.jenny.blowjobsuck",
+      "loop": true,
+      "shift": "thrust",
+      "finish": "cum"
+    },
+    "thrust": {
+      "action": "THRUSTBLOWJOB",
+      "animation": "animation.jenny.blowjobthrust",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "CUMBLOWJOB",
+      "animation": "animation.jenny.blowjobcum",
+      "last": true
+    }
+  },
+  "markers": {
+    "bjiMSG1": [
+      {
+        "say": "blowjobtext1",
+        "sound": "goonercraft:girls.jenny.mmm#8",
+        "camera": "girl_back",
+        "horny_meter": "reset"
+      }
+    ],
+    "bjiMSG2": [
+      {
+        "say": "blowjobtext2",
+        "sound": "goonercraft:girls.jenny.lightbreathing#8"
+      }
+    ],
+    "bjiMSG3": [
+      {
+        "say": "blowjobtext3",
+        "sound": "goonercraft:girls.jenny.aftersessionmoan#0"
+      }
+    ],
+    "bjiMSG4": [
+      {
+        "sound": "goonercraft:misc.belljingle#0"
+      }
+    ],
+    "bjiMSG5": [
+      {
+        "say": "blowjobtext4",
+        "sound": "goonercraft:girls.jenny.hmph#1",
+        "volume": 0.5,
+        "horny_meter": "reset"
+      }
+    ],
+    "bjiMSG6": [
+      {
+        "say": "blowjobtext5",
+        "sound": "goonercraft:girls.jenny.lightbreathing#8"
+      }
+    ],
+    "bjiMSG7": [
+      {
+        "say": "blowjobtext6",
+        "sound": "goonercraft:girls.jenny.giggle#4"
+      }
+    ],
+    "bjiMSG8": [
+      {
+        "player_say": "blowjobtext7",
+        "sound": "goonercraft:misc.plob#0",
+        "volume": 0.5
+      }
+    ],
+    "bjiMSG9": [
+      {
+        "say": "blowjobtext8",
+        "sound": "goonercraft:girls.jenny.giggle#2"
+      }
+    ],
+    "bjiMSG10": [
+      {
+        "place_partner": [
+          -0.65,
+          -0.8,
+          -0.25,
+          60.0,
+          -3.0
+        ]
+      }
+    ],
+    "bjiMSG11": [
+      {
+        "restart_if_jumping": true,
+        "sound": "goonercraft:girls.jenny.lipsound",
+        "horny": 0.02
+      }
+    ],
+    "bjiMSG12": [
+      {
+        "sound": "goonercraft:girls.jenny.bjmoan",
+        "chance": 0.2
+      },
+      {
+        "sound": "goonercraft:girls.jenny.lipsound",
+        "horny": 0.02
+      }
+    ],
+    "bjiDone": [
+      {
+        "goto": "suck",
+        "horny_meter": "show"
+      }
+    ],
+    "bjtMSG1": [
+      {
+        "sound": "goonercraft:girls.jenny.mmm",
+        "say": "blowjobtext9"
+      },
+      {
+        "sound": "goonercraft:girls.jenny.lipsound",
+        "horny": 0.04
+      }
+    ],
+    "bjtReady": [
+      {
+        "restart_if_jumping": true
+      }
+    ],
+    "bjtDone": [
+      {
+        "goto": "suck"
+      }
+    ],
+    "bjcMSG1": [
+      {
+        "sound": "goonercraft:girls.jenny.bjmoan#1"
+      }
+    ],
+    "bjcMSG2": [
+      {
+        "sound": "goonercraft:girls.jenny.bjmoan#7",
+        "horny_meter": "hide"
+      }
+    ],
+    "bjcMSG3": [
+      {
+        "sound": "goonercraft:girls.jenny.aftersessionmoan#1",
+        "say": "blowjobtext10"
+      }
+    ],
+    "bjcMSG4": [
+      {
+        "sound": "goonercraft:girls.jenny.lightbreathing#0"
+      }
+    ],
+    "bjcMSG5": [
+      {
+        "sound": "goonercraft:girls.jenny.lightbreathing#1"
+      }
+    ],
+    "bjcMSG6": [
+      {
+        "sound": "goonercraft:girls.jenny.lightbreathing#2"
+      }
+    ],
+    "bjcMSG7": [
+      {
+        "sound": "goonercraft:girls.jenny.lightbreathing#3"
+      }
+    ],
+    "bjcBlackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "bjcDone": [
+      {
+        "end": true
+      }
+    ],
+    "sexUiOn": [
+      {
+        "horny_meter": "show"
+      }
+    ]
+  }
+}

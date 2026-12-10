@@ -1,0 +1,296 @@
+{
+  "vaginal": true,
+  "menu": "action.names.pack.missionary_bed",
+  "order": 22,
+  "start": "pay",
+  "undress": true,
+  "partner_pose": [
+    0.0,
+    0.0,
+    -0.95,
+    0.0,
+    55.0
+  ],
+  "dialogue": "villager_woman.dialogue.",
+  "xray": {
+    "position": "missionary",
+    "sync": "model",
+    "steps": {
+      "intro": "start",
+      "insert": "start",
+      "soft": "slow",
+      "hard": "fast",
+      "cum": "finish",
+      "lay": "start"
+    }
+  },
+  "steps": {
+    "pay": {
+      "action": "PAYMENT",
+      "animation": "animation.villager.service_pay"
+    },
+    "strip": {
+      "action": "STRIP",
+      "animation": "animation.villager.service_strip"
+    },
+    "walk": {
+      "action": "DASH",
+      "animation": "animation.villager.walk",
+      "loop": true,
+      "next": "sit"
+    },
+    "sit": {
+      "action": "SITDOWN",
+      "animation": "animation.villager.thighjob_bed_sit"
+    },
+    "wait": {
+      "action": "SITDOWNIDLE",
+      "animation": "animation.villager.thighjob_bed_wait",
+      "loop": true
+    },
+    "approach": {
+      "action": "WAITDOGGY",
+      "animation": "animation.villager.missionary_bed_v2_approach",
+      "loop": true,
+      "next": "lay"
+    },
+    "lay": {
+      "action": "TOUCH_BOOBS_INTRO",
+      "animation": "animation.villager.missionary_bed_v2_lay"
+    },
+    "intro": {
+      "action": "PRONE_DOGGY_INTRO",
+      "animation": "animation.villager.missionary_bed_v2_intro",
+      "loop": true,
+      "shift": "insert"
+    },
+    "insert": {
+      "action": "PRONE_DOGGY_INSERT",
+      "animation": "animation.villager.missionary_bed_v2_insert",
+      "loop": true
+    },
+    "soft": {
+      "action": "PRONE_DOGGY_SOFT",
+      "animation": "animation.villager.missionary_bed_v2_soft",
+      "loop": true,
+      "finish": "cum"
+    },
+    "hard": {
+      "action": "PRONE_DOGGY_HARD",
+      "animation": "animation.villager.missionary_bed_v2_hard1",
+      "loop": true,
+      "finish": "cum",
+      "variants": [
+        "animation.villager.missionary_bed_v2_hard1",
+        "animation.villager.missionary_bed_v2_hard2",
+        "animation.villager.missionary_bed_v2_hard3"
+      ]
+    },
+    "cum": {
+      "action": "PRONE_DOGGY_CUM",
+      "animation": "animation.villager.missionary_bed_v2_cum",
+      "last": true
+    }
+  },
+  "markers": {
+    "bedJump": [
+      {
+        "sound": "goonercraft:misc.jump#0",
+        "volume": 0.6
+      },
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm",
+        "volume": 0.7
+      }
+    ],
+    "bedLand": [
+      {
+        "sound": "goonercraft:misc.bedrustle#0"
+      }
+    ],
+    "sitdownMSG1": [
+      {
+        "sound": "goonercraft:misc.bedrustle#1",
+        "volume": 0.4
+      }
+    ],
+    "sitdownDone": [
+      {
+        "goto": "wait"
+      }
+    ],
+    "openSexUI": [
+      {
+        "horny_meter": "show"
+      }
+    ],
+    "slide": [
+      {
+        "sound": "goonercraft:misc.slide",
+        "horny": 0.005
+      },
+      {
+        "sound": "goonercraft:sfx.plap_wet",
+        "volume": 0.6
+      },
+      {
+        "sound": "goonercraft:misc.bedrustle",
+        "volume": 0.25
+      }
+    ],
+    "pound": [
+      {
+        "sound": "goonercraft:misc.pounding"
+      },
+      {
+        "sound": "goonercraft:sfx.plap_wet",
+        "volume": 0.6
+      },
+      {
+        "sound": "goonercraft:misc.bedrustle",
+        "volume": 0.4
+      }
+    ],
+    "doggyMoan": [
+      {
+        "horny": 0.04,
+        "one_of": [
+          {
+            "sound": "goonercraft:voice.villager_woman.moan"
+          },
+          {
+            "sound": "goonercraft:voice.villager_woman.mmm"
+          }
+        ]
+      },
+      {
+        "goto": "soft",
+        "in_step": "insert"
+      }
+    ],
+    "doggySwitch": [
+      {
+        "goto": "hard",
+        "if_jumping": true
+      }
+    ],
+    "doggyReset": [
+      {
+        "restart_if_jumping": true
+      },
+      {
+        "reroll": true,
+        "if_jumping": true
+      }
+    ],
+    "cum": [
+      {
+        "sound": "goonercraft:sfx.cum_in"
+      }
+    ],
+    "orgasm1": [
+      {
+        "sound": "goonercraft:voice.villager_woman.orgasm"
+      }
+    ],
+    "orgasm2": [
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm"
+      }
+    ],
+    "blackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "doggy_cumDone": [
+      {
+        "sound": "goonercraft:voice.villager_woman.aftersessionmoan"
+      },
+      {
+        "end": true
+      }
+    ],
+    "payTake": [
+      {
+        "sound": "minecraft:entity.item.pickup",
+        "volume": 0.5
+      }
+    ],
+    "payCount": [
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm",
+        "volume": 0.6
+      }
+    ],
+    "payTuck": [
+      {
+        "sound": "minecraft:item.armor.equip_leather",
+        "volume": 0.4
+      }
+    ],
+    "payDone": [
+      {
+        "goto": "strip"
+      }
+    ],
+    "startStrip": [
+      {
+        "sound": "minecraft:item.armor.equip_leather",
+        "volume": 0.5
+      }
+    ],
+    "stripDone": [
+      {
+        "goto": "walk"
+      }
+    ],
+    "waitMSG": [
+      {
+        "say": "comehere",
+        "sound": "goonercraft:voice.villager_woman.breath",
+        "chance": 0.35
+      }
+    ],
+    "layDown": [
+      {
+        "sound": "goonercraft:misc.bedrustle#0",
+        "volume": 0.6
+      }
+    ],
+    "layLegs": [
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm",
+        "volume": 0.7
+      },
+      {
+        "sound": "goonercraft:misc.bedrustle#1",
+        "volume": 0.4
+      }
+    ],
+    "layDone": [
+      {
+        "goto": "intro"
+      }
+    ]
+  },
+  "base": "doggy",
+  "bed": true,
+  "bed_walk": "walk",
+  "undress_at": {
+    "step": "strip",
+    "seconds": 3.0
+  },
+  "partner_walks": {
+    "wait": "wait",
+    "then": "approach",
+    "distance": 2.6,
+    "glide": [
+      0.0,
+      0.0,
+      -0.95,
+      0.0
+    ],
+    "glide_ticks": 22
+  }
+}

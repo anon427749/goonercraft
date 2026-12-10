@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:lingering_potion",
+    "potion_contents": {
+      "potions": "minecraft:mundane"
+    }
+  },
+  "reagent": {
+    "item": {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "goonercraft:condom",
+      "components": {
+        "goonercraft:condom_fills": 2
+      }
+    }
+  },
+  "output": {
+    "id": "minecraft:lingering_potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "goonercraft:horny_potion"
+      }
+    }
+  }
+}

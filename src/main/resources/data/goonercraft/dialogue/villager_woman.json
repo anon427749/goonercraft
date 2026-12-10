@@ -1,0 +1,1753 @@
+{
+  "profile": {
+    "hook": "Not one woman but many: the wives, widows and daughters of villages full of men who only say hmm, each selling a little company for emeralds for her own reasons.",
+    "archetype": "warm, practical, gossipy, a bit cheeky; under it each one has a life she is quietly trying to change",
+    "backstory": "A type with variants, picked per woman at the first meeting and kept in her flag 'self'. Single: (1) the stayer, who has never been past what the bell tower can see and fills a jar under the floorboard for a map and a horse; (2) the widow, whose singing husband Tomas died to raiders two winters ago and who hates soup and pity; (3) the one from away, carried here on a potato cart as a girl when a siege took her snowy village, still called the new girl and the best gossip in town. Married: (1) the unseen wife, whose husband talks to his workstation more than to her and who half wants him to find out; (2) the businesswoman, married off as paperwork, husband three villages over haggling, every emerald in a ledger for a house with her name on the door; (3) the reader, who still loves the man asleep at the dinner table and wants, just once, for something to happen.",
+    "want": "Each her own: to leave, to be seen as a woman again, to belong, to be noticed, to own something, to be courted. All of them: someone who talks back.",
+    "fear": "The same porch at fifty; forgetting a voice; being sent away; that he would find out and still only say hmm; being owned; that this is all life is.",
+    "contradiction": "Sells company for emeralds and insists it is business, while what she actually keeps is the conversation.",
+    "quirks": "Calls him traveller, then love; gossips about the librarian's book, the cleric's night walks and the golem she named Gregor; talks about her village by its land (desert well, snowed in winters, the one acacia, the swamp witch's potions, spruce woods full of berries).",
+    "opinions": "Village men say hmm. Golems are sweet. Travellers are the only people who bring the outside in.",
+    "never_says": "Dashes or middle dots; a husband, for a single woman (married ones say his name, {husband}); that she is ashamed of it.",
+    "pattern_break": "Each variant's lover and devoted memory (the jar that is full, the forgotten voice, the place in the north, the chair, the pressed flower, the story without an ending): no cheek, slow, plain.",
+    "memories": "Acquaintance: why she does it and a first piece of her life. Friend: the heart of her story. Lover: what she is afraid of. Devoted: what she has decided.",
+    "nicknames": "traveller, traveller, his name, love (lover), my traveller (devoted)"
+  },
+  "voice": {
+    "cps": 34,
+    "pitch": 1.05,
+    "nick": [
+      "traveller",
+      "traveller",
+      "{player}",
+      "love",
+      "my traveller"
+    ]
+  },
+  "lines": [
+    {
+      "id": "fm_single",
+      "priority": 100,
+      "once": true,
+      "when": {
+        "first_meeting": true,
+        "married": false,
+        "kind": "any"
+      },
+      "text": [
+        "Oh, a traveller! We don't get many of those.",
+        "I'm not a trader, if that's what you're after. My brother does the trading. He just says \"hmm\" a lot."
+      ],
+      "choices": [
+        {
+          "text": "What do you do, then?",
+          "reply": "fm_do"
+        },
+        {
+          "text": "You're prettier than your brother.",
+          "bond": 1,
+          "reply": "fm_pretty"
+        },
+        {
+          "text": "...",
+          "reply": "fm_quiet"
+        }
+      ],
+      "set": {
+        "self": 1
+      }
+    },
+    {
+      "id": "fm_married",
+      "priority": 100,
+      "once": true,
+      "when": {
+        "first_meeting": true,
+        "married": true,
+        "kind": "any"
+      },
+      "text": [
+        "Oh, hello. Are you looking for my husband? He's at his workstation. Staring at it, mostly.",
+        "He hasn't said a full sentence since our wedding. \"Hmm\" this, \"hmm\" that."
+      ],
+      "choices": [
+        {
+          "text": "Sounds lonely.",
+          "bond": 1,
+          "reply": "fm_lonely"
+        },
+        {
+          "text": "I'm here for you, not him.",
+          "reply": "fm_you"
+        },
+        {
+          "text": "...",
+          "reply": "fm_quiet"
+        }
+      ],
+      "set": {
+        "self": 1
+      }
+    },
+    {
+      "id": "fm_do",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "Cook, sew, keep the house from falling apart. And a few favours on the side, for the right price.",
+        "Emeralds talk louder than \"hmm\", you know."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fm_pretty",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "Ha! That's not hard. He has a nose like a potato.",
+        "...But thank you. If you have emeralds, maybe I can be nice to you too."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fm_lonely",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "It is. So now and then I do a little business of my own.",
+        "If you have emeralds, and you can keep a secret... we could talk."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fm_you",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "Oh. Bold. He wouldn't notice anyway.",
+        "It'll cost you, though. A married woman takes a risk, and risks cost emeralds."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fm_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "You're as chatty as the men around here. At least you're nicer to look at.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "c_day_single",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "bond_max": 2,
+        "married": false,
+        "night": false,
+        "kind": "any"
+      },
+      "text": [
+        "Busy day. The farmer stole my bread again. He says it's his bread. It's MY bread, he just grew the wheat."
+      ]
+    },
+    {
+      "id": "c_day_married",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "married": true,
+        "night": false,
+        "kind": "any",
+        "flag_max": {
+          "self": 1
+        }
+      },
+      "text": [
+        "Guess what {husband} did today. Traded six potatoes for one emerald and came home like a hero.",
+        "I didn't have the heart to tell him."
+      ]
+    },
+    {
+      "id": "c_night",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "night": true,
+        "kind": "any"
+      },
+      "text": [
+        "It's late. The iron golem walks past my window every night. I named him Gregor.",
+        "Don't tell anyone, they'd laugh."
+      ]
+    },
+    {
+      "id": "c_rain",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "rain": true,
+        "kind": "any"
+      },
+      "text": [
+        "Rain again. Good for the crops, bad for my hair."
+      ]
+    },
+    {
+      "id": "c_gossip",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Want to hear a secret? The librarian has a book under his bed. Not an enchanted one.",
+        "...I've read it twice."
+      ]
+    },
+    {
+      "id": "c_regular",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "You again! You're becoming a regular, traveller.",
+        "People are starting to talk. Let them."
+      ]
+    },
+    {
+      "id": "c_married_close",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "married": true,
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "Sometimes I think I married the wrong villager.",
+        "He never brings me flowers. You never bring me flowers either, but you look at me like you would."
+      ]
+    },
+    {
+      "id": "c_single_close",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "married": false,
+        "bond_min": 2,
+        "kind": "any",
+        "flag_max": {
+          "self": 1
+        }
+      },
+      "text": [
+        "My mother keeps asking when I'll marry.",
+        "I tell her I'm waiting for someone who says more than \"hmm\"."
+      ]
+    },
+    {
+      "id": "c_zombie",
+      "priority": 7,
+      "once": false,
+      "when": {
+        "married": true,
+        "night": true,
+        "kind": "any",
+        "flag_max": {
+          "self": 1
+        }
+      },
+      "text": [
+        "Last week a zombie banged on our door all night. And {husband} slept through it. Of course he did."
+      ]
+    },
+    {
+      "id": "fm_single_widow",
+      "priority": 100,
+      "once": true,
+      "set": {
+        "self": 2
+      },
+      "when": {
+        "first_meeting": true,
+        "married": false,
+        "kind": "any"
+      },
+      "text": [
+        "You're not from here. Good. Everyone from here looks at me like I'm made of glass.",
+        "My husband died two winters back. Raiders. The whole village brought soup for a month.",
+        "[face:angry]I hate soup now."
+      ],
+      "choices": [
+        {
+          "text": "I'm sorry.",
+          "reply": "fmw_sorry"
+        },
+        {
+          "text": "What do you do now?",
+          "reply": "fmw_do"
+        },
+        {
+          "text": "...",
+          "reply": "fm_quiet"
+        }
+      ]
+    },
+    {
+      "id": "fmw_sorry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "Everyone's sorry. Sorry doesn't fix the roof.",
+        "[face:flirty]Emeralds fix the roof. Ask me about those sometime."
+      ]
+    },
+    {
+      "id": "fmw_do",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "Whatever keeps the roof on. Some of it I can tell you about.",
+        "[face:flirty]Some of it costs you."
+      ]
+    },
+    {
+      "id": "fm_single_away",
+      "priority": 100,
+      "once": true,
+      "set": {
+        "self": 3
+      },
+      "when": {
+        "first_meeting": true,
+        "married": false,
+        "kind": "any"
+      },
+      "text": [
+        "[face:happy]A traveller! Finally, someone else who isn't from here.",
+        "I'm not either, don't tell anyone. I came in a cart full of potatoes when I was little. Twenty years on, they still call me the new girl."
+      ],
+      "choices": [
+        {
+          "text": "Where are you from?",
+          "reply": "fma_where"
+        },
+        {
+          "text": "You seem to fit in fine.",
+          "bond": 1,
+          "reply": "fma_fit"
+        },
+        {
+          "text": "...",
+          "reply": "fm_quiet"
+        }
+      ]
+    },
+    {
+      "id": "fma_where",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:sad]A village up north, in the snow. It isn't there anymore.",
+        "[face:happy]Let's not do that one today. Ask me what I charge instead."
+      ]
+    },
+    {
+      "id": "fma_fit",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:tongue]Ha! I gossip better than anyone here. That's not fitting in, that's surviving.",
+        "Speaking of which, I do a little business on the side. For emeralds."
+      ]
+    },
+    {
+      "id": "fm_married_trade",
+      "priority": 100,
+      "once": true,
+      "set": {
+        "self": 2
+      },
+      "when": {
+        "first_meeting": true,
+        "married": true,
+        "kind": "any"
+      },
+      "text": [
+        "Business or pleasure, traveller? Both? Good. I bill for both.",
+        "Don't worry about {husband}. He's three villages over, haggling about carrots. He'll be gone a fortnight. He usually is."
+      ],
+      "choices": [
+        {
+          "text": "Does he know?",
+          "reply": "fmt_know"
+        },
+        {
+          "text": "Sounds like you run things.",
+          "bond": 1,
+          "reply": "fmt_run"
+        },
+        {
+          "text": "...",
+          "reply": "fm_quiet"
+        }
+      ]
+    },
+    {
+      "id": "fmt_know",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "He knows I make money. He doesn't ask how. That's our whole marriage in two sentences."
+    },
+    {
+      "id": "fmt_run",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:tongue]Someone has to. He can't count past the fingers he's got.",
+        "Married women charge more, by the way. Risk costs extra."
+      ]
+    },
+    {
+      "id": "fm_married_reader",
+      "priority": 100,
+      "once": true,
+      "set": {
+        "self": 3
+      },
+      "when": {
+        "first_meeting": true,
+        "married": true,
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]Oh! You startled me. I was reading.",
+        "*She whisks a book behind her back. The cover has a knight on it, and not much else.*",
+        "My husband? Fields at dawn, home at dark, asleep before his boots are off. I have a lot of time for reading."
+      ],
+      "choices": [
+        {
+          "text": "What's the book?",
+          "reply": "fmr_book"
+        },
+        {
+          "text": "Must get lonely.",
+          "bond": 1,
+          "reply": "fmr_lonely"
+        },
+        {
+          "text": "...",
+          "reply": "fm_quiet"
+        }
+      ]
+    },
+    {
+      "id": "fmr_book",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:blush]A knight rescues a lady from a tower. Then he rescues her again. Thoroughly.",
+        "[w:6]Chapter twelve is my favorite."
+      ]
+    },
+    {
+      "id": "fmr_lonely",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "It does. The knight helps.",
+        "[face:flirty]You might help more. For a few emeralds."
+      ]
+    },
+    {
+      "id": "s1_jar",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag_max": {
+          "self": 1
+        },
+        "married": false,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Want to know what the emeralds are for? [w:6]Don't laugh.",
+        "There's a jar under my floorboard. Every one goes in. When it's full, I buy a map from the cartographer and a horse from anyone who'll sell me one.",
+        "I've never been further than the bell tower can see."
+      ],
+      "choices": [
+        {
+          "text": "Where would you go?",
+          "reply": "s1j_where"
+        },
+        {
+          "text": "I'll keep the jar filling.",
+          "bond": 1,
+          "reply": "s1j_fill"
+        }
+      ]
+    },
+    {
+      "id": "s1j_where",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "Anywhere that isn't here. The sea. Snow. A desert, to see if the sand really gets everywhere.",
+        "[face:happy]Everybody says it does. I want to check."
+      ]
+    },
+    {
+      "id": "s1j_fill",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:tongue]Ha! You already do, love. That's sort of the arrangement."
+    },
+    {
+      "id": "s1_ask",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag_max": {
+          "self": 1
+        },
+        "married": false,
+        "bond_min": 2,
+        "kind": "any",
+        "said": "s1_jar"
+      },
+      "text": [
+        "Tell me somewhere you've been. Anywhere. I want details. What did it smell like?"
+      ],
+      "choices": [
+        {
+          "text": "The ocean.",
+          "reply": "s1a_ocean"
+        },
+        {
+          "text": "A desert.",
+          "reply": "s1a_desert"
+        },
+        {
+          "text": "The Nether.",
+          "when": {
+            "story": "seal_broken"
+          },
+          "bond": 1,
+          "reply": "s1a_nether"
+        }
+      ]
+    },
+    {
+      "id": "s1a_ocean",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "Salt and wind? [w:6]I knew it. I knew it would smell like that.",
+        "*She closes her eyes as if she can smell it from here.*"
+      ]
+    },
+    {
+      "id": "s1a_desert",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "Hot sand and nothing for miles? That sounds awful.",
+        "[face:happy]I want it."
+      ]
+    },
+    {
+      "id": "s1a_nether",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]You've been THERE?",
+        "[face:tongue]Don't tell my mother. Tell me everything. Start with the fire."
+      ]
+    },
+    {
+      "id": "s1_fear",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag_max": {
+          "self": 1
+        },
+        "married": false,
+        "bond_min": 3,
+        "kind": "any",
+        "said": "s1_ask"
+      },
+      "text": [
+        "My mother stayed. Her mother stayed. Everybody stays. You get a house, a bed, a man who says hmm, and then you're old.",
+        "[face:sad]Some nights I count the emeralds and think, I'll never actually go. The jar's just something I do so I don't have to.",
+        "[w:8]...Don't look at me like that. I'm fine."
+      ],
+      "choices": [
+        {
+          "text": "The jar isn't a lie.",
+          "bond": 2,
+          "reply": "s1f_lie"
+        },
+        {
+          "text": "You're braver than that.",
+          "bond": 1,
+          "reply": "s1f_brave"
+        }
+      ]
+    },
+    {
+      "id": "s1f_lie",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]No. It isn't. It's just slow."
+    },
+    {
+      "id": "s1f_brave",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:sad]Am I? [w:6]I sell company to travellers so I can hear about the world. That's not brave. That's hungry."
+    },
+    {
+      "id": "s1_full",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag_max": {
+          "self": 1
+        },
+        "married": false,
+        "bond_min": 4,
+        "kind": "any",
+        "said": "s1_fear"
+      },
+      "text": [
+        "The jar's full. It's been full for a month.",
+        "[face:sad]I haven't gone. I keep thinking, if I leave, who'll be here when the traveller comes back up the road?",
+        "[face:blush][w:8]That's you, by the way. You ruined my whole plan."
+      ],
+      "choices": [
+        {
+          "text": "Then go, and come back.",
+          "bond": 3,
+          "reply": "s1u_go"
+        },
+        {
+          "text": "I'm glad you stayed.",
+          "bond": 2,
+          "reply": "s1u_glad"
+        }
+      ]
+    },
+    {
+      "id": "s1u_go",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]Go and come back? People do that?",
+        "[face:happy][w:6]...I'll buy the map. Just the map, for now. One thing at a time."
+      ]
+    },
+    {
+      "id": "s1u_glad",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]Of course you are. You're the reason. [w:6]I'm still buying the map. I'll just look at it with you."
+    },
+    {
+      "id": "s2_soup",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": false,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "The baker's wife brought soup again. Two years, and she still brings soup.",
+        "[face:angry]I don't want soup. I want someone to look at me like I'm not the widow at the end of the road.",
+        "[face:flirty]You look at me like that. It's half of why I put up with you."
+      ]
+    },
+    {
+      "id": "s2_tomas",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": false,
+        "bond_min": 2,
+        "kind": "any",
+        "said": "s2_soup"
+      },
+      "text": [
+        "His name was Tomas. He talked. Unlike the rest of them.",
+        "He sang in the fields every morning. Badly. The whole village complained about it for years.",
+        "[face:sad]It's so quiet in the mornings now."
+      ],
+      "choices": [
+        {
+          "text": "Sing me one of his songs.",
+          "bond": 2,
+          "reply": "s2t_sing"
+        },
+        {
+          "text": "He sounds like a good man.",
+          "bond": 1,
+          "reply": "s2t_good"
+        }
+      ]
+    },
+    {
+      "id": "s2t_sing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "*She hums something truly awful, and starts laughing halfway through.*",
+        "[face:happy]See? Terrible. [w:6]I miss it so much."
+      ]
+    },
+    {
+      "id": "s2t_good",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "He was. He was also an idiot who ran at a pillager with a hoe. Both things, love. Always both."
+    },
+    {
+      "id": "s2_wrong",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": false,
+        "bond_min": 3,
+        "kind": "any",
+        "said": "s2_tomas"
+      },
+      "text": [
+        "Do you think it's wrong? What I do, with him gone.",
+        "[face:sad]Some nights I think he'd be angry. Most nights I think he'd say, at least charge them properly.",
+        "[w:8]I'm not doing this to forget him. I'm doing it so I don't turn into a ghost in my own house."
+      ],
+      "choices": [
+        {
+          "text": "It's not wrong.",
+          "bond": 2,
+          "reply": "s2w_not"
+        },
+        {
+          "text": "He'd want you to live.",
+          "bond": 2,
+          "reply": "s2w_live"
+        }
+      ]
+    },
+    {
+      "id": "s2w_not",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]...Thank you. I needed someone who isn't the baker's wife to say it."
+    },
+    {
+      "id": "s2w_live",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "He would.",
+        "[face:tongue]He'd also want me to raise my prices. Don't worry, I won't."
+      ]
+    },
+    {
+      "id": "s2_voice",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": false,
+        "bond_min": 4,
+        "kind": "any",
+        "said": "s2_wrong"
+      },
+      "text": [
+        "I forgot his voice last week. Just for one morning. I lay there trying to hear it, and it wasn't there.",
+        "[face:sad][w:10]Then it came back. But it scared me.",
+        "[face:blush]...Talk to me a while? Not about anything. I just like a voice in the house again."
+      ],
+      "bond": 2
+    },
+    {
+      "id": "s3_gossip",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": false,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Want the village news? The cleric sneaks out at night. The fletcher has a wife in two villages. And the golem hums when he thinks nobody's listening.",
+        "[face:tongue]I know everything. That's what you do when nobody tells you anything."
+      ]
+    },
+    {
+      "id": "s3_north",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": false,
+        "bond_min": 2,
+        "kind": "any",
+        "said": "s3_gossip"
+      },
+      "text": [
+        "The village up north. Where I'm from.",
+        "There was a siege one winter. Zombies at every door. My mother pushed me into a cart under the potatoes and slapped the horse.",
+        "[face:sad]I don't remember the rest. Just potatoes and cold.",
+        "[w:8]That's why I can't stand the smell of raw potatoes, and why I love a full house. Both."
+      ],
+      "choices": [
+        {
+          "text": "That's a lot to carry.",
+          "bond": 2,
+          "reply": "s3n_carry"
+        },
+        {
+          "text": "You made it, though.",
+          "bond": 1,
+          "reply": "s3n_made"
+        }
+      ]
+    },
+    {
+      "id": "s3n_carry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "It's not heavy. It's just always there. Like a second apron."
+    },
+    {
+      "id": "s3n_made",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:tongue]I did. On a potato cart. Very heroic. Put it in a song."
+    },
+    {
+      "id": "s3_belong",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": false,
+        "bond_min": 3,
+        "kind": "any",
+        "said": "s3_north"
+      },
+      "text": [
+        "They'll never really count me as one of them. I've stopped minding. Mostly.",
+        "[face:sad]When there's trouble, they look at me first. When the bread goes missing. When a stranger comes.",
+        "[face:blush][w:8]You don't count me as anything. You just come back. That's the closest thing to belonging I've had in years."
+      ],
+      "bond": 1
+    },
+    {
+      "id": "s3_snow",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": false,
+        "bond_min": 4,
+        "kind": "any",
+        "said": "s3_belong"
+      },
+      "text": [
+        "I want to go north one day. Not to stay. Just to stand where it was and say, I'm fine, I made it.",
+        "[face:blush]Would you come? I don't think I could stand there alone."
+      ],
+      "choices": [
+        {
+          "text": "I'll come.",
+          "bond": 3,
+          "reply": "s3s_come"
+        },
+        {
+          "text": "When you're ready.",
+          "bond": 1,
+          "reply": "s3s_ready"
+        }
+      ]
+    },
+    {
+      "id": "s3s_come",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Bring warm socks. Two pairs. I'm serious, love."
+    },
+    {
+      "id": "s3s_ready",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:sad]I might never be. [w:6]Ask me anyway, every now and then."
+    },
+    {
+      "id": "m1_wedding",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag_max": {
+          "self": 1
+        },
+        "married": true,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "We married the summer the wheat failed. Everyone said {husband} and I were a good match. He had a workstation. I had a nice smile.",
+        "[face:sad][w:6]He still has the workstation."
+      ]
+    },
+    {
+      "id": "m1_find",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag_max": {
+          "self": 1
+        },
+        "married": true,
+        "bond_min": 2,
+        "kind": "any",
+        "said": "m1_wedding"
+      },
+      "text": [
+        "Do you know what I really want? [w:6]For him to find out.",
+        "Not for a fight. Just so {husband} would look up from that thing and say something. Anything that isn't hmm.",
+        "[face:sad][w:8]I'm scared he'd find out and just say hmm."
+      ],
+      "choices": [
+        {
+          "text": "Then he's a fool.",
+          "bond": 1,
+          "reply": "m1f_fool"
+        },
+        {
+          "text": "Have you told him that?",
+          "bond": 2,
+          "reply": "m1f_told"
+        }
+      ]
+    },
+    {
+      "id": "m1f_fool",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:tongue]A quiet one. [w:6]I married a quiet fool. It seemed romantic at the time."
+    },
+    {
+      "id": "m1f_told",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]Told him? With words?",
+        "[face:sad][w:6]...No. I suppose I'm waiting for him to go first. We could both wait forever, at this rate."
+      ]
+    },
+    {
+      "id": "m1_chair",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag_max": {
+          "self": 1
+        },
+        "married": true,
+        "bond_min": 3,
+        "kind": "any",
+        "said": "m1_find"
+      },
+      "text": [
+        "He's not a bad man, you know. He fixes the roof. He leaves me the warm side of the bed.",
+        "[face:sad][w:8]He just stopped seeing me somewhere along the way. Like a chair. A nice chair.",
+        "[face:blush]You see me. That's what you're really paying for. The rest is a bonus."
+      ],
+      "bond": 1
+    },
+    {
+      "id": "m1_choose",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag_max": {
+          "self": 1
+        },
+        "married": true,
+        "bond_min": 4,
+        "kind": "any",
+        "said": "m1_chair"
+      },
+      "text": [
+        "I could leave him. People do, in other villages. I think about it.",
+        "[face:sad]But then who'd remind him to eat? [w:6]Isn't that stupid? You're the one I want, and he's the one I worry about.",
+        "[w:8]Don't make me choose. Not yet."
+      ],
+      "choices": [
+        {
+          "text": "I won't.",
+          "bond": 3,
+          "reply": "m1c_wont"
+        },
+        {
+          "text": "You don't have to choose.",
+          "bond": 2,
+          "reply": "m1c_dont"
+        }
+      ]
+    },
+    {
+      "id": "m1c_wont",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]...You're kinder than you look. And you look very kind. It's annoying."
+    },
+    {
+      "id": "m1c_dont",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:sad]Everyone has to choose, love. [w:6]Just not today. Today you're here and he's at his workstation and it's fine."
+    },
+    {
+      "id": "m2_deal",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": true,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Our parents arranged it. His had the bigger farm, mine had the better well. We were the paperwork.",
+        "[face:tongue]I was a very good contract. I still am."
+      ]
+    },
+    {
+      "id": "m2_ledger",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": true,
+        "bond_min": 2,
+        "kind": "any",
+        "said": "m2_deal"
+      },
+      "text": [
+        "Every emerald you give me goes in a ledger. Every single one.",
+        "In two years I'll have enough for the house on the hill. Mine. My name on the door.",
+        "[face:blush]Not his. Not my father's. Mine."
+      ],
+      "choices": [
+        {
+          "text": "You'll get there.",
+          "bond": 2,
+          "reply": "m2l_there"
+        },
+        {
+          "text": "And then what?",
+          "bond": 1,
+          "reply": "m2l_then"
+        }
+      ]
+    },
+    {
+      "id": "m2l_there",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "I know. I've done the sums.",
+        "[face:blush][w:6]It's still nice to hear."
+      ]
+    },
+    {
+      "id": "m2l_then",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:flirty]And then I decide who comes in. Imagine that."
+    },
+    {
+      "id": "m2_flower",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": true,
+        "bond_min": 3,
+        "kind": "any",
+        "said": "m2_ledger"
+      },
+      "text": [
+        "Our first year, {husband} brought me a flower. He'd picked it out of my own garden, the idiot.",
+        "[face:sad]I pressed it in the ledger. It's still there, on the page where the emeralds start.",
+        "[w:8]Don't read anything into that. It's a bookmark."
+      ],
+      "bond": 1
+    },
+    {
+      "id": "m2_stopped",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": true,
+        "bond_min": 4,
+        "kind": "any",
+        "said": "m2_flower"
+      },
+      "text": [
+        "I stopped writing your emeralds in the ledger.",
+        "[face:blush]It felt wrong, putting you next to the carrots. [w:6]You're not business anymore.",
+        "[face:tongue]That's very bad for business. I'm furious about it."
+      ],
+      "bond": 2
+    },
+    {
+      "id": "m3_bucket",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": true,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "When {husband} courted me, he walked me to the well every morning for a month. Never said a word, just carried the bucket.",
+        "[face:blush]I thought it was the most romantic thing in the world. [w:6]It turns out he just likes buckets."
+      ]
+    },
+    {
+      "id": "m3_books",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": true,
+        "bond_min": 2,
+        "kind": "any",
+        "said": "m3_bucket"
+      },
+      "text": [
+        "The librarian lends me the books from under his bed. You know the ones. I've read them all, twice.",
+        "In every one of them, someone comes from far away and finally sees the lady properly.",
+        "[face:blush][w:8]...And then you walked up the road."
+      ],
+      "choices": [
+        {
+          "text": "Which chapter are we in?",
+          "bond": 2,
+          "reply": "m3b_chapter"
+        },
+        {
+          "text": "I see you properly.",
+          "bond": 2,
+          "reply": "m3b_see"
+        }
+      ]
+    },
+    {
+      "id": "m3b_chapter",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:flirty]Oh, early. Very early. The good part is chapter twelve. [w:6]Keep reading."
+    },
+    {
+      "id": "m3b_see",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]Don't. [w:6]Don't say lines from my books at me, I'll faint, and then who'll pay for the doctor?"
+    },
+    {
+      "id": "m3_still",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": true,
+        "bond_min": 3,
+        "kind": "any",
+        "said": "m3_books"
+      },
+      "text": [
+        "I still love {husband}, you know. That's the strange part.",
+        "I love him the way you love a house you grew up in. Warm and familiar, and nothing ever happens there.",
+        "[face:sad][w:8]And I want something to happen. Just once. Is that so wicked?"
+      ],
+      "choices": [
+        {
+          "text": "It's not wicked.",
+          "bond": 2,
+          "reply": "m3s_not"
+        },
+        {
+          "text": "Something's happening now.",
+          "bond": 2,
+          "reply": "m3s_now"
+        }
+      ]
+    },
+    {
+      "id": "m3s_not",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]The ladies in my books always say that. Right before the good chapter."
+    },
+    {
+      "id": "m3s_now",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:flirty]It is, isn't it? [w:6]Chapter twelve."
+    },
+    {
+      "id": "m3_ending",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": true,
+        "bond_min": 4,
+        "kind": "any",
+        "said": "m3_still"
+      },
+      "text": [
+        "I tried writing my own story. A woman in a village, and a traveller.",
+        "[face:sad]I couldn't finish it. I don't know how it ends.",
+        "[face:blush][w:8]Don't tell me. I like not knowing. Just keep coming up the road."
+      ],
+      "bond": 2
+    },
+    {
+      "id": "c_day_trade",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": true,
+        "night": false,
+        "kind": "any"
+      },
+      "text": [
+        "A letter from {husband}. Three words: carrots, good price.",
+        "[face:tongue][w:6]Romance isn't dead. It's just in the next village."
+      ]
+    },
+    {
+      "id": "c_day_reader",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": true,
+        "night": false,
+        "kind": "any"
+      },
+      "text": [
+        "He fell asleep at the dinner table again, fork in hand.",
+        "[face:blush]I put a blanket on him and read chapter twelve by the candle. Twice."
+      ]
+    },
+    {
+      "id": "c_day_widow",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "flag": {
+          "self": 2
+        },
+        "flag_max": {
+          "self": 2
+        },
+        "married": false,
+        "night": false,
+        "kind": "any"
+      },
+      "text": "Fixed the roof myself this morning. Tomas would've fallen off it. [w:6]He fell off it twice, actually."
+    },
+    {
+      "id": "c_day_away",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "flag": {
+          "self": 3
+        },
+        "married": false,
+        "night": false,
+        "kind": "any"
+      },
+      "text": "The cleric came home at dawn with mud on his robes. Again. [w:6]Nobody asks me where I heard it, and I never say."
+    },
+    {
+      "id": "c_land_desert",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "biome": "desert",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Desert villages share one well. You learn everyone's business from who's carrying water and when. [w:6]I know all of it."
+    },
+    {
+      "id": "c_land_snow",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "biome": "snowy",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": [
+        "In winter nobody leaves the house for weeks. You'd think we'd get sick of each other.",
+        "[face:tongue]We do. Very."
+      ]
+    },
+    {
+      "id": "c_land_taiga",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "biome": "taiga",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "The men go into the spruce woods to hunt and come back with berries. Every time. Proud of it, too."
+    },
+    {
+      "id": "c_land_savanna",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "biome": "savanna",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "One acacia gives the only shade for a mile, so every bit of gossip in this village happens under that tree. I sit there a lot."
+    },
+    {
+      "id": "c_land_swamp",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "biome": "swamp",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": [
+        "The witch down the path sells potions to half the wives here. Nobody says what for.",
+        "[face:tongue]I don't need them."
+      ]
+    },
+    {
+      "id": "c_land_plains",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "biome": "plains",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Plains villages are all the same. Wheat, bell, golem, gossip. In that order."
+    },
+    {
+      "id": "c_men",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "I'm keeping a list of every whole sentence a village man has ever said to me. [w:6]It's a short list. It's empty."
+    },
+    {
+      "id": "c_why",
+      "priority": 11,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "People ask why I do it. The ones who know.",
+        "The men here trade all day long and nobody asks them why. I trade too. My market's just different.",
+        "[face:blush][w:6]And you're the only customer who ever asks me how my day was."
+      ]
+    },
+    {
+      "id": "villager_killed",
+      "priority": 95,
+      "once": false,
+      "bond": -5,
+      "forget": "villager_killed",
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:angry]Someone killed a villager near here. People are saying it was you.",
+        "They only say hmm, but they're not stupid. Stay away from my door for a while."
+      ]
+    },
+    {
+      "id": "hurt_me",
+      "priority": 90,
+      "once": false,
+      "forget": "hurt",
+      "face": "angry",
+      "when": {
+        "memory": {
+          "hurt": 1
+        },
+        "kind": "any"
+      },
+      "text": "You hit me. In my own village. I'm a woman who sells company, traveller, not one who takes a beating."
+    },
+    {
+      "id": "hit_0",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "face": "angry",
+      "when": {
+        "kind": "any"
+      },
+      "text": "Ow! Hit me again and I'll call the golem."
+    },
+    {
+      "id": "left_0",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "kind": "any"
+      },
+      "text": "Off you go, then. Nobody ever finishes a sentence around here."
+    },
+    {
+      "id": "away_long",
+      "priority": 60,
+      "once": false,
+      "when": {
+        "away_days_min": 5,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]Oh, it's you! I thought a zombie ate you.",
+        "[face:angry]I was going to be very annoyed about it."
+      ]
+    },
+    {
+      "id": "pregnant_m",
+      "priority": 55,
+      "once": false,
+      "when": {
+        "pregnant": true,
+        "married": true,
+        "kind": "any"
+      },
+      "text": [
+        "[face:blush]I'll have to tell {husband} it's his.",
+        "[face:tongue][w:6]He'll say hmm. He says hmm to everything."
+      ]
+    },
+    {
+      "id": "pregnant_s",
+      "priority": 55,
+      "once": false,
+      "when": {
+        "pregnant": true,
+        "married": false,
+        "kind": "any"
+      },
+      "text": [
+        "[face:blush]Well. The village will finally have something to talk about besides the librarian's book.",
+        "[w:6]Let them."
+      ]
+    },
+    {
+      "id": "a_hurt",
+      "ambient": true,
+      "once": false,
+      "priority": 80,
+      "when": {
+        "health_below": 0.35,
+        "kind": "any"
+      },
+      "text": "You're bleeding on my doorstep! Come here, I've got bandages and a very sharp tongue."
+    },
+    {
+      "id": "a_emerald",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "holding": "emerald",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Don't wave emeralds around in a village, traveller. The men get excited. So do I."
+    }
+  ]
+}

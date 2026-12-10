@@ -1,0 +1,19 @@
+#!/bin/sh
+# Refuses every commit that is not made as the project's anonymous GitHub account (.git/expected-account:
+# line 1 = name, line 2 = noreply email). Global identities never count.
+expected="$(git rev-parse --git-common-dir)/expected-account"
+if [ ! -f "$expected" ]; then
+  echo "BLOCKED: no expected account set up for this repo (.git/expected-account)." >&2
+  exit 1
+fi
+want_name=$(sed -n 1p "$expected"); want_email=$(sed -n 2p "$expected")
+name=$(git config --local user.name); email=$(git config --local user.email)
+author=$(git var GIT_AUTHOR_IDENT | sed 's/ [0-9]* [-+][0-9]*$//')
+committer=$(git var GIT_COMMITTER_IDENT | sed 's/ [0-9]* [-+][0-9]*$//')
+if [ "$name" != "$want_name" ] || [ "$email" != "$want_email" ] || \
+   [ "$author" != "$want_name <$want_email>" ] || [ "$committer" != "$want_name <$want_email>" ]; then
+  echo "BLOCKED: this commit would not be made as $want_name <$want_email>." >&2
+  echo "  author:    $author" >&2
+  echo "  committer: $committer" >&2
+  exit 1
+fi

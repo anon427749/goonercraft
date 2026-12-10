@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "goonercraft:condom",
+    "minecraft:echo_shard"
+  ],
+  "result": {
+    "id": "goonercraft:warden_condom",
+    "count": 1
+  }
+}

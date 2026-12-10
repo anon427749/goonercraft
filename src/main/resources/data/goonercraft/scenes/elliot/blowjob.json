@@ -1,0 +1,140 @@
+{
+	"menu": "action.names.blowjob",
+	"order": 0,
+	"start": "intro",
+	"dialogue": "elliot.dialogue.",
+	"steps": {
+		"intro": {
+			"action": "STARTBLOWJOB",
+			"animation": "animation.elliot.blowjobintro"
+		},
+		"suck": {
+			"action": "SUCKBLOWJOB",
+			"animation": "animation.elliot.blowjobsuck",
+			"loop": true,
+			"shift": "thrust",
+			"finish": "cum"
+		},
+		"thrust": {
+			"action": "THRUSTBLOWJOB",
+			"animation": "animation.elliot.blowjobthrust",
+			"loop": true,
+			"finish": "cum"
+		},
+		"cum": {
+			"action": "CUMBLOWJOB",
+			"animation": "animation.elliot.blowjobcum",
+			"last": true
+		}
+	},
+	"markers": {
+		"bjiMSG7": [
+			{
+				"say": "blowjobtext6",
+				"sound": "goonercraft:girls.elliot.giggle#4"
+			}
+		],
+		"bjiMSG9": [
+			{
+				"say": "blowjobtext8",
+				"sound": "goonercraft:girls.elliot.giggle#2"
+			}
+		],
+		"bjiMSG11": [
+			{
+				"restart_if_jumping": true,
+				"sound": "goonercraft:girls.elliot.lipsound",
+				"horny": 0.02
+			}
+		],
+		"bjiMSG12": [{"say": "blowjobtext7"}, 
+			{
+				"sound": "goonercraft:girls.elliot.bjmoan",
+				"chance": 0.2
+			},
+			{
+				"sound": "goonercraft:girls.elliot.lipsound",
+				"horny": 0.02
+			}
+		],
+		"bjiDone": [
+			{
+				"goto": "suck",
+				"horny_meter": "show"
+			}
+		],
+		"bjtMSG1": [
+			{
+				"sound": "goonercraft:girls.elliot.mmm",
+				"say": "blowjobtext9"
+			},
+			{
+				"sound": "goonercraft:girls.elliot.lipsound",
+				"horny": 0.04
+			}
+		],
+		"bjtReady": [
+			{
+				"restart_if_jumping": true
+			}
+		],
+		"bjtDone": [
+			{
+				"goto": "suck"
+			}
+		],
+		"bjcMSG1": [{"say": "blowjobtext5"}, 
+			{
+				"sound": "goonercraft:girls.elliot.bjmoan#1"
+			}
+		],
+		"bjcMSG2": [
+			{
+				"sound": "goonercraft:girls.elliot.bjmoan#7",
+				"horny_meter": "hide"
+			}
+		],
+		"bjcMSG3": [
+			{
+				"sound": "goonercraft:girls.elliot.aftersessionmoan#1",
+				"say": "blowjobtext10"
+			}
+		],
+		"bjcMSG4": [
+			{
+				"sound": "goonercraft:girls.elliot.lightbreathing#0"
+			}
+		],
+		"bjcMSG5": [
+			{
+				"sound": "goonercraft:girls.elliot.lightbreathing#1"
+			}
+		],
+		"bjcMSG6": [
+			{
+				"sound": "goonercraft:girls.elliot.lightbreathing#2"
+			}
+		],
+		"bjcMSG7": [
+			{
+				"sound": "goonercraft:girls.elliot.lightbreathing#3"
+			}
+		],
+		"bjcBlackScreen": [
+			{
+				"black_screen": true
+			}
+		],
+		"bjcDone": [
+			{
+				"end": true
+			}
+		],
+		"sexUiOn": [
+			{
+				"horny_meter": "show"
+			}
+		]
+	},
+	"undress": true
+}

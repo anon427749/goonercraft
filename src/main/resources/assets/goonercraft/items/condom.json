@@ -1,0 +1,408 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "goonercraft:condom_kind",
+    "cases": [
+      {
+        "when": "fire",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "goonercraft:condom_fills",
+          "cases": [
+            {
+              "when": 1,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_fire_1",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1555156
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  }
+                ]
+              }
+            },
+            {
+              "when": 2,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_fire_2",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1555156
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  }
+                ]
+              }
+            },
+            {
+              "when": 3,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_fire_3",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1555156
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  }
+                ]
+              }
+            },
+            {
+              "when": 4,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_fire_4",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1555156
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  }
+                ]
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "goonercraft:item/condom_fire",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": -1555156
+              },
+              {
+                "type": "minecraft:constant",
+                "value": -1
+              },
+              {
+                "type": "minecraft:constant",
+                "value": -1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "when": "ice",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "goonercraft:condom_fills",
+          "cases": [
+            {
+              "when": 1,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_ice_1",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -6298369
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  }
+                ]
+              }
+            },
+            {
+              "when": 2,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_ice_2",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -6298369
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  }
+                ]
+              }
+            },
+            {
+              "when": 3,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_ice_3",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -6298369
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  }
+                ]
+              }
+            },
+            {
+              "when": 4,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_ice_4",
+                "tints": [
+                  {
+                    "type": "minecraft:constant",
+                    "value": -6298369
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  },
+                  {
+                    "type": "minecraft:constant",
+                    "value": -1
+                  }
+                ]
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "goonercraft:item/condom_ice",
+            "tints": [
+              {
+                "type": "minecraft:constant",
+                "value": -6298369
+              },
+              {
+                "type": "minecraft:constant",
+                "value": -1
+              },
+              {
+                "type": "minecraft:constant",
+                "value": -1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "when": "rainbow",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "goonercraft:condom_fills",
+          "cases": [
+            {
+              "when": 1,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_rainbow_1"
+              }
+            },
+            {
+              "when": 2,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_rainbow_2"
+              }
+            },
+            {
+              "when": 3,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_rainbow_3"
+              }
+            },
+            {
+              "when": 4,
+              "model": {
+                "type": "minecraft:model",
+                "model": "goonercraft:item/condom_rainbow_4"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "goonercraft:item/condom_rainbow"
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:has_component",
+      "component": "minecraft:dyed_color",
+      "on_true": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "goonercraft:condom_fills",
+        "cases": [
+          {
+            "when": 1,
+            "model": {
+              "type": "minecraft:model",
+              "model": "goonercraft:item/condom_tinted_1",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -1
+                },
+                {
+                  "type": "minecraft:constant",
+                  "value": -1
+                }
+              ]
+            }
+          },
+          {
+            "when": 2,
+            "model": {
+              "type": "minecraft:model",
+              "model": "goonercraft:item/condom_tinted_2",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -1
+                },
+                {
+                  "type": "minecraft:constant",
+                  "value": -1
+                }
+              ]
+            }
+          },
+          {
+            "when": 3,
+            "model": {
+              "type": "minecraft:model",
+              "model": "goonercraft:item/condom_tinted_3",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -1
+                },
+                {
+                  "type": "minecraft:constant",
+                  "value": -1
+                }
+              ]
+            }
+          },
+          {
+            "when": 4,
+            "model": {
+              "type": "minecraft:model",
+              "model": "goonercraft:item/condom_tinted_4",
+              "tints": [
+                {
+                  "type": "minecraft:dye",
+                  "default": -1
+                },
+                {
+                  "type": "minecraft:constant",
+                  "value": -1
+                }
+              ]
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "goonercraft:item/condom_tinted",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -1
+            },
+            {
+              "type": "minecraft:constant",
+              "value": -1
+            }
+          ]
+        }
+      },
+      "on_false": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "goonercraft:condom_fills",
+        "cases": [
+          {
+            "when": 1,
+            "model": {
+              "type": "minecraft:model",
+              "model": "goonercraft:item/condom_1"
+            }
+          },
+          {
+            "when": 2,
+            "model": {
+              "type": "minecraft:model",
+              "model": "goonercraft:item/condom_2"
+            }
+          },
+          {
+            "when": 3,
+            "model": {
+              "type": "minecraft:model",
+              "model": "goonercraft:item/condom_3"
+            }
+          },
+          {
+            "when": 4,
+            "model": {
+              "type": "minecraft:model",
+              "model": "goonercraft:item/condom_4"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "goonercraft:item/condom"
+        }
+      }
+    }
+  }
+}

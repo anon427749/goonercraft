@@ -1,0 +1,33 @@
+{
+  "name": "character.elliot.name",
+  "scale": -0.2,
+  "animation_group": "elliot",
+  "index": {
+    "order": 0,
+    "description": "character.elliot.description",
+    "location": "character.elliot.location",
+    "chapter": 1
+  },
+  "services": {
+    "goonercraft:elliot/blowjob": {
+      "price": {
+        "item": "minecraft:sweet_berries",
+        "count": 8
+      }
+    },
+    "goonercraft:elliot/hardcore_anal": {
+      "price": {
+        "item": "minecraft:diamond",
+        "count": 2
+      }
+    },
+    "goonercraft:elliot/doggy": {
+      "price": {
+        "item": "minecraft:emerald",
+        "count": 6
+      }
+    }
+  },
+  "babies": false,
+  "fertility": 0.0
+}

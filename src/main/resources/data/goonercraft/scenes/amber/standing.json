@@ -1,0 +1,156 @@
+{
+	"menu": "action.names.standing",
+	"order": 1,
+	"start": "start",
+	"dialogue": "amber.dialogue.",
+	"steps": {
+		"start": {
+			"action": "CITIZEN_START",
+			"animation": "animation.amber.standing_start"
+		},
+		"slow": {
+			"action": "CITIZEN_SLOW",
+			"animation": "animation.amber.standing_slow",
+			"loop": true,
+			"shift": "fast",
+			"finish": "cum"
+		},
+		"fast": {
+			"action": "CITIZEN_FAST",
+			"animation": "animation.amber.standing_fast",
+			"loop": true,
+			"finish": "cum"
+		},
+		"cum": {
+			"action": "CITIZEN_CUM",
+			"animation": "animation.amber.standing_cum",
+			"last": true
+		}
+	},
+	"markers": {
+		"paizuri_startStep": [
+			{
+				"hook": "step_sound"
+			}
+		],
+		"paizuriStartMSG1": [
+			{
+				"sound": "goonercraft:misc.pounding",
+				"horny": 0.02,
+				"say": "standingtext1"
+			}
+		],
+		"paizuri_startDone": [
+			{
+				"goto": "slow",
+				"horny_meter": "reset"
+			},
+			{
+				"horny_meter": "show"
+			}
+		],
+		"paizuriSlowMSG1": [
+			{
+				"sound": "goonercraft:misc.pounding",
+				"horny": 0.02
+			},
+			{
+				"horny_meter": "show"
+			}
+		],
+		"paizuriReady": [
+			{
+				"restart_if_jumping": true
+			}
+		],
+		"paizuriFastMSG1": [
+			{
+				"sound": "goonercraft:misc.pounding",
+				"horny": 0.04,
+				"say": "standingtext2"
+			},
+			{
+				"one_of": [
+					{
+						"sound": "goonercraft:girls.jenny.mmm"
+					},
+					{
+						"sound": "goonercraft:girls.jenny.ahh"
+					}
+				]
+			}
+		],
+		"paizuri_fastDone": [
+			{
+				"goto": "slow"
+			}
+		],
+		"paizuri_cumDone": [
+			{
+				"end": true
+			}
+		],
+		"bjcMSG1": [
+			{
+				"sound": "goonercraft:girls.jenny.bjmoan#1"
+			}
+		],
+		"bjcMSG2": [
+			{
+				"sound": "goonercraft:girls.jenny.bjmoan#7",
+				"horny_meter": "hide"
+			}
+		],
+		"bjcMSG3": [
+			{
+				"sound": "goonercraft:girls.jenny.aftersessionmoan#1",
+				"say": "standingtext3"
+			}
+		],
+		"bjcMSG4": [
+			{
+				"sound": "goonercraft:girls.jenny.lightbreathing#0"
+			}
+		],
+		"bjcMSG5": [
+			{
+				"sound": "goonercraft:girls.jenny.lightbreathing#1"
+			}
+		],
+		"bjcMSG6": [
+			{
+				"sound": "goonercraft:girls.jenny.lightbreathing#2"
+			}
+		],
+		"bjcBlackScreen": [
+			{
+				"black_screen": true
+			}
+		],
+		"bjcDone": [
+			{
+				"end": true
+			}
+		]
+	},
+	"xray": {
+		"position": "standing",
+		"sync": "model",
+		"steps": {
+			"start": "start",
+			"slow": "slow",
+			"fast": "fast",
+			"cum": "finish"
+		},
+		"thrust": []
+	},
+	"undress": true,
+	"partner_pose": [
+		0.7,
+		-0.6,
+		0.8,
+		240.0,
+		-3.0
+	],
+	"vaginal": true
+}

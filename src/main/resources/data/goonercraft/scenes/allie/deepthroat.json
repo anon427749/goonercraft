@@ -1,0 +1,24 @@
+{
+  "menu": "action.names.deepthroat",
+  "order": 0,
+  "start": "start",
+  "dialogue": "allie.dialogue.",
+  "steps": {
+    "start": {"action": "DEEPTHROAT_START", "animation": "animation.allie.deepthroat_start"},
+    "slow": {"action": "DEEPTHROAT_SLOW", "animation": "animation.allie.deepthroat_slow", "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "DEEPTHROAT_FAST", "animation": "animation.allie.deepthroat_fast", "loop": true, "finish": "cum"},
+    "cum": {"action": "DEEPTHROAT_CUM", "animation": "animation.allie.deepthroat_cum", "last": true}
+  },
+  "markers": {
+    "deepthroat_slowMSG1": [{"say": "deepthroattext1"}, 
+      {"horny_meter": "show", "horny": 0.02},
+      {"one_of": [{"sound": "goonercraft:girls.allie.lipsound", "weight": 2}, {"sound": "goonercraft:girls.allie.bjmoan", "weight": 1}]}
+    ],
+    "deepthroat_startDone": [{"goto": "slow"}],
+    "deepthroat_fastMSG1": [{"say": "deepthroattext2"}, {"sound": "goonercraft:girls.allie.bjmoan", "horny_meter": "show", "horny": 0.04}],
+    "deepthroat_fastDone": [{"goto": "slow", "unless_jumping": true}],
+    "deepthroat_cumMSG1": [{"say": "deepthroattext3"}, {"sound": "goonercraft:girls.allie.moan"}, {"sound": "goonercraft:girls.allie.lipsound"}, {"sound": "goonercraft:misc.cuminflation", "volume": 1.5}],
+    "blackscreen": [{"say": "deepthroattext4"}, {"black_screen": true}],
+    "deepthroat_cumDone": [{"hook": "give_back_inventory", "partner_only": true}, {"end": true}]
+  }
+}

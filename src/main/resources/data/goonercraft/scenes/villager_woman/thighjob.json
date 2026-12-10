@@ -1,0 +1,245 @@
+{
+  "menu": "action.names.pack.thighjob",
+  "order": 20,
+  "start": "pay",
+  "undress": true,
+  "partner_pose": [
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    50.0
+  ],
+  "dialogue": "villager_woman.dialogue.",
+  "steps": {
+    "pay": {
+      "action": "PAYMENT",
+      "animation": "animation.villager.service_pay"
+    },
+    "strip": {
+      "action": "STRIP",
+      "animation": "animation.villager.service_strip"
+    },
+    "walk": {
+      "action": "DASH",
+      "animation": "animation.villager.walk",
+      "loop": true,
+      "next": "sit"
+    },
+    "sit": {
+      "action": "SITDOWN",
+      "animation": "animation.villager.thighjob_bed_sit"
+    },
+    "wait": {
+      "action": "SITDOWNIDLE",
+      "animation": "animation.villager.thighjob_bed_wait",
+      "loop": true
+    },
+    "fade": {
+      "action": "WAITDOGGY",
+      "animation": "animation.villager.thighjob_bed_fade",
+      "loop": true,
+      "next": "intro"
+    },
+    "intro": {
+      "action": "PRONE_DOGGY_INTRO",
+      "animation": "animation.villager.thighjob_bed_intro",
+      "loop": true,
+      "shift": "insert"
+    },
+    "insert": {
+      "action": "PRONE_DOGGY_INSERT",
+      "animation": "animation.villager.thighjob_bed_insert",
+      "loop": true
+    },
+    "soft": {
+      "action": "PRONE_DOGGY_SOFT",
+      "animation": "animation.villager.thighjob_bed_soft",
+      "loop": true,
+      "finish": "cum"
+    },
+    "hard": {
+      "action": "PRONE_DOGGY_HARD",
+      "animation": "animation.villager.thighjob_bed_hard1",
+      "loop": true,
+      "finish": "cum",
+      "variants": [
+        "animation.villager.thighjob_bed_hard1",
+        "animation.villager.thighjob_bed_hard2",
+        "animation.villager.thighjob_bed_hard3"
+      ]
+    },
+    "cum": {
+      "action": "PRONE_DOGGY_CUM",
+      "animation": "animation.villager.thighjob_bed_cum",
+      "last": true
+    }
+  },
+  "markers": {
+    "sitdownMSG1": [
+      {
+        "sound": "goonercraft:misc.bedrustle#1",
+        "volume": 0.4
+      }
+    ],
+    "sitdownDone": [
+      {
+        "goto": "wait"
+      }
+    ],
+    "openSexUI": [
+      {
+        "horny_meter": "show"
+      }
+    ],
+    "slide": [
+      {
+        "sound": "goonercraft:sfx.stroke",
+        "horny": 0.005
+      }
+    ],
+    "pound": [
+      {
+        "sound": "goonercraft:sfx.stroke"
+      },
+      {
+        "sound": "goonercraft:misc.bedrustle",
+        "volume": 0.35
+      }
+    ],
+    "doggyMoan": [
+      {
+        "horny": 0.04,
+        "one_of": [
+          {
+            "sound": "goonercraft:voice.villager_woman.moan"
+          },
+          {
+            "sound": "goonercraft:voice.villager_woman.mmm"
+          }
+        ]
+      },
+      {
+        "goto": "soft",
+        "in_step": "insert"
+      }
+    ],
+    "doggySwitch": [
+      {
+        "goto": "hard",
+        "if_jumping": true
+      }
+    ],
+    "doggyReset": [
+      {
+        "restart_if_jumping": true
+      },
+      {
+        "reroll": true,
+        "if_jumping": true
+      }
+    ],
+    "cum": [
+      {
+        "sound": "goonercraft:sfx.splurt"
+      }
+    ],
+    "orgasm1": [
+      {
+        "sound": "goonercraft:voice.villager_woman.orgasm"
+      }
+    ],
+    "orgasm2": [
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm"
+      }
+    ],
+    "blackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "doggy_cumDone": [
+      {
+        "sound": "goonercraft:voice.villager_woman.aftersessionmoan"
+      },
+      {
+        "end": true
+      }
+    ],
+    "bedJump": [
+      {
+        "sound": "goonercraft:misc.jump#0",
+        "volume": 0.6
+      },
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm",
+        "volume": 0.7
+      }
+    ],
+    "bedLand": [
+      {
+        "sound": "goonercraft:misc.bedrustle#0"
+      }
+    ],
+    "waitMSG": [
+      {
+        "say": "comehere",
+        "sound": "goonercraft:voice.villager_woman.breath",
+        "chance": 0.35
+      }
+    ],
+    "fadeOut": [
+      {
+        "black_screen": true,
+        "partner_only": true
+      }
+    ],
+    "payTake": [
+      {
+        "sound": "minecraft:entity.item.pickup",
+        "volume": 0.5
+      }
+    ],
+    "payCount": [
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm",
+        "volume": 0.6
+      }
+    ],
+    "payTuck": [
+      {
+        "sound": "minecraft:item.armor.equip_leather",
+        "volume": 0.4
+      }
+    ],
+    "payDone": [
+      {
+        "goto": "strip"
+      }
+    ],
+    "startStrip": [
+      {
+        "sound": "minecraft:item.armor.equip_leather",
+        "volume": 0.5
+      }
+    ],
+    "stripDone": [
+      {
+        "goto": "walk"
+      }
+    ]
+  },
+  "base": "doggy",
+  "bed": true,
+  "partner_walks": {
+    "wait": "wait",
+    "then": "fade",
+    "distance": 1.8
+  },
+  "bed_walk": "walk",
+  "undress_at": {
+    "step": "strip",
+    "seconds": 3.0
+  }
+}

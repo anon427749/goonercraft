@@ -1,0 +1,1708 @@
+{
+  "profile": {
+    "hook": "Blaze Girl, the last blaze, who outlived all the others out of pure stubbornness and pretends that isn't lonely.",
+    "archetype": "hot tempered, competitive, prickly, quick mouthed, secretly soft",
+    "backstory": "Youngest and fastest of a fortress full of blazes, raced the others round the bridges every day, mostly against Flicker. When the queen pulled the warmth the blazes dimmed one by one; Flicker went out mid race behind her, and Blaze Girl dove into the lava sea for a year hoping it couldn't find her. When she came up the halls were dark, and she named the dead herself, after, because blazes never had names. She survived because her fire was never shared, it's just her, and she is afraid that makes her the stingiest of them. She burned Galath's wings when the warden tried to make her kneel.",
+    "want": "Someone who touches her on purpose, and stays warm doing it; to find out giving her fire away doesn't make it smaller.",
+    "fear": "Burning out alone, like everyone she raced with; that she lived because she was selfish.",
+    "contradiction": "Warns everyone away, then sulks when they go. Says she always wins the race she lost.",
+    "quirks": "Counts lava bubbles; races alone on the bridges; never felt cold and is obsessed with snow; shakes rods loose from her ring as gifts; owns nothing because everything burns, except rods, grudges and now him; calls blue fire fake fire.",
+    "opinions": "Galath: a bad mood with wings, slowly forgiven. Amalyth: the one who pulled, smaller than she thought. Kobolds: she likes being stared at like a sunrise. Ghasts aren't sad, just loud. Piglins like gold for the right reasons.",
+    "never_says": "Dashes or middle dots; anything kind about Galath before she is bound; that she is lonely, in those words; that she was scared, until she says it once (bz_mem_hiding).",
+    "pattern_break": "The others burning out (about_last, bz_mem_hiding, bz_mem_flicker, ashes_built) and her gate scenes: quiet, slow, no jokes.",
+    "memories": "Stranger: rods, potions, the blind eyes. Acquaintance: naming the dead, owning nothing. Friend: the fortress, hiding in the lava. Lover: Flicker's last race. Devoted: why she didn't dim.",
+    "nicknames": "kindling, his name, spark (lover), my ember (devoted)",
+    "story": "Her fire was never warmth to steal, it is just her. Gives 2 rods and the Fire Resistance recipe at first meeting, explains pearls and the blind eyes, points him at Galath."
+  },
+  "voice": {
+    "cps": 36,
+    "pitch": 1.12,
+    "nick": [
+      "kindling",
+      "{player}",
+      "{player}",
+      "spark",
+      "my ember"
+    ]
+  },
+  "gates": {
+    "3": true,
+    "4": true
+  },
+  "lines": [
+    {
+      "id": "a_on_fire",
+      "ambient": true,
+      "once": false,
+      "priority": 95,
+      "when": {
+        "on_fire": true
+      },
+      "text": "Ha! Now you know how it feels. Roll in something, {nick}."
+    },
+    {
+      "id": "a_hurt",
+      "ambient": true,
+      "once": false,
+      "priority": 80,
+      "when": {
+        "health_below": 0.35
+      },
+      "text": "You're bleeding. Sit down before you fall in the lava, idiot."
+    },
+    {
+      "id": "a_water",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "in_water": true,
+        "chance": 0.5
+      },
+      "text": "Ugh. Get out of that. Just watching you makes me hiss."
+    },
+    {
+      "id": "a_rain",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "rain": true,
+        "dimension": "overworld"
+      },
+      "text": "WATER IS FALLING ON ME. Why does your world do this?!"
+    },
+    {
+      "id": "a_snow",
+      "ambient": true,
+      "once": false,
+      "priority": 50,
+      "when": {
+        "holding": "snowball",
+        "chance": 0.5
+      },
+      "text": "Is that from up there? Is it cold? Don't you dare throw it at me."
+    },
+    {
+      "id": "a_rods",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "holding": "blaze_rod",
+        "chance": 0.4
+      },
+      "text": "Careful with that. It used to be part of me."
+    },
+    {
+      "id": "a_pearl",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "ender_pearl",
+        "chance": 0.5
+      },
+      "text": "Warmth made solid enough to throw. Don't drop it in the lava."
+    },
+    {
+      "id": "a_eye_blind",
+      "ambient": true,
+      "once": false,
+      "priority": 50,
+      "when": {
+        "holding": "ender_eye",
+        "not_story": "eyes_awakened"
+      },
+      "text": "That eye's still blind, you know. Galath has her hand over it."
+    },
+    {
+      "id": "a_eye_awake",
+      "ambient": true,
+      "once": false,
+      "priority": 50,
+      "when": {
+        "holding": "ender_eye",
+        "story": "eyes_awakened",
+        "chance": 0.5
+      },
+      "text": "That eye's looking at something now. Creepy. Good, but creepy."
+    },
+    {
+      "id": "a_coin",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "galath_coin",
+        "story": "galath_bound",
+        "chance": 0.5
+      },
+      "text": "Is that her horn? Keep it in your pocket. Away from me."
+    },
+    {
+      "id": "a_lover",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "bond_min": 3,
+        "chance": 0.3
+      },
+      "text": "Stop standing over there. Come here and be warm with me."
+    },
+    {
+      "id": "a_overworld",
+      "ambient": true,
+      "once": false,
+      "priority": 20,
+      "when": {
+        "dimension": "overworld",
+        "following": true,
+        "chance": 0.4
+      },
+      "text": "Everything up here is wet. The ground, the air. How do you live like this?"
+    },
+    {
+      "id": "a_galath_near",
+      "ambient": true,
+      "once": false,
+      "priority": 35,
+      "when": {
+        "girl_nearby": "galath",
+        "story": "galath_bound",
+        "chance": 0.5
+      },
+      "text": "Tell your demon to stop smirking at me. I can see it from here."
+    },
+    {
+      "id": "hit_0",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_max": 0
+      },
+      "text": "Hit me again and I'll melt your sword. Then your face.",
+      "face": "angry"
+    },
+    {
+      "id": "hit_1",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_min": 1
+      },
+      "text": "Ow! What was that for, {player}?!",
+      "face": "angry"
+    },
+    {
+      "id": "hit_3",
+      "priority": 30,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "memory": {
+          "hurt": 3
+        }
+      },
+      "text": "...Fine. I get it. I'm just something to hit.",
+      "face": "sad"
+    },
+    {
+      "id": "left_0",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_max": 0
+      },
+      "text": "Good. Go. I wasn't talking to you anyway."
+    },
+    {
+      "id": "left_1",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2
+      },
+      "text": "Hey! I wasn't done!"
+    },
+    {
+      "id": "left_3",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 3
+      },
+      "text": "...Come back soon, okay? It's quiet when you go."
+    },
+    {
+      "id": "first_meeting",
+      "priority": 100,
+      "once": true,
+      "when": {
+        "first_meeting": true
+      },
+      "text": [
+        "[face:surprised]...You're alive. And you walked in here. On purpose?",
+        "[face:angry]Stop! Don't come any closer!",
+        "Not because I'll hurt you. Because I'll burn you. Anything that touches me catches fire. That's just what I am."
+      ],
+      "choices": [
+        {
+          "text": "Then I'll keep my distance.",
+          "set": {
+            "first_answer": 1
+          },
+          "reply": "fm_distance"
+        },
+        {
+          "text": "I don't mind a little heat.",
+          "bond": 1,
+          "set": {
+            "first_answer": 2
+          },
+          "reply": "fm_heat"
+        },
+        {
+          "text": "What are you?",
+          "set": {
+            "first_answer": 3
+          },
+          "reply": "fm_what"
+        }
+      ]
+    },
+    {
+      "id": "fm_distance",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Yeah. Everyone does.",
+      "next": "fm_rods"
+    },
+    {
+      "id": "fm_heat",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:flirty]A little? [w:6]You'd be ash before you finished the sentence.",
+        "[face:blush]...But I like that you said it."
+      ],
+      "next": "fm_rods"
+    },
+    {
+      "id": "fm_what",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "I'm a blaze. The last one.",
+        "[face:sad]There used to be hundreds of us in these halls. [w:8]Now there's me."
+      ],
+      "next": "fm_rods"
+    },
+    {
+      "id": "fm_rods",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Okay. Listen, because I'm only explaining this once.",
+        "*Two rods break away from the ring circling her. She tosses them at your feet.*",
+        "One rod makes a brewing stand. Grind the other into blaze powder, that's what the stand burns.",
+        "Bottle of water, nether wart, then magma cream. The cubes bouncing around the lava drop it. That's Fire Resistance.",
+        "[face:flirty]Drink it and you can touch me all you want. [w:6]I mean, if you want to. Whatever."
+      ],
+      "give": "minecraft:blaze_rod*2",
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "Name's {name}. Don't wear it out.",
+        "[face:tongue]And don't drink it all at once. The potion wears off. I don't."
+      ]
+    },
+    {
+      "id": "about_pearls",
+      "priority": 90,
+      "once": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "text": [
+        "[face:surprised]Wait. Hold still. You smell like... people.",
+        "*She leans in, careful not to touch you.*",
+        "Other people's warmth. Lewd Hearts, right? Somebody up there trusted you with a piece of themselves.",
+        "Crush a little blaze powder into one and it turns into an ender pearl. Warmth made solid enough to throw."
+      ],
+      "choices": [
+        {
+          "text": "And pearls make eyes of ender.",
+          "reply": "ap_eyes"
+        },
+        {
+          "text": "They gave them to me.",
+          "bond": 1,
+          "reply": "ap_someone"
+        }
+      ]
+    },
+    {
+      "id": "ap_someone",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Must be nice.",
+        "[face:happy]Anyway. Heart and powder, there's your pearl. You're welcome."
+      ],
+      "next": "ap_eyes"
+    },
+    {
+      "id": "ap_eyes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "Pearl and powder makes an eye of ender, yeah. Except yours won't see.",
+        "[face:angry]Every eye anyone crafts now is blind. Throw one and it just drops.",
+        "Galath holds the queen's seal on them. As long as she sits on her throne, nothing finds the way to the End."
+      ],
+      "choices": [
+        {
+          "text": "Who's Galath?",
+          "reply": "ae_who"
+        },
+        {
+          "text": "Then I'll take it from her.",
+          "bond": 2,
+          "reply": "ae_take"
+        }
+      ]
+    },
+    {
+      "id": "ae_who",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "The queen's warden. A succubus with wings like a bad mood.",
+        "[face:angry]She came in when the gates closed and decided the Nether was hers. [w:6]Nobody asked me.",
+        "She sits on a throne beside a fortress, like she owns the place. Walk into one and you'll see it. Everything gets quieter near it."
+      ]
+    },
+    {
+      "id": "ae_take",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]Ha! [w:6]You?",
+        "[face:flirty]...Okay. I'd pay to watch that. Go knock her off her throne for me."
+      ]
+    },
+    {
+      "id": "about_last",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "about_pearls"
+      },
+      "text": [
+        "You want to know what happened to the others? [w:6]Fine.",
+        "[face:sad]When the queen pulled the warmth out of the worlds, it came out of us too. Blazes were made of it.",
+        "They dimmed. One by one. Like torches somebody forgot to feed.",
+        "[w:10]I kept waiting for my turn. It never came."
+      ],
+      "choices": [
+        {
+          "text": "Why not you?",
+          "reply": "al_why"
+        },
+        {
+          "text": "I'm sorry.",
+          "bond": 2,
+          "reply": "al_sorry"
+        },
+        {
+          "text": "...",
+          "bond": 1,
+          "reply": "al_quiet"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "al_why",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]I asked myself that for a hundred years.",
+        "[face:happy]Then I figured it out. My fire was never warmth she could steal. It isn't borrowed. It's just me.",
+        "[face:tongue]Turns out being stubborn is a whole element."
+      ]
+    },
+    {
+      "id": "al_sorry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Don't. [w:6]...Okay, a little. Thanks.",
+        "My fire was never warmth she could steal. It's just me. That's why I'm still here."
+      ]
+    },
+    {
+      "id": "al_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She nods. For a while neither of you says anything. The lava pops.*",
+        "[face:sad]...Yeah. That's about right."
+      ]
+    },
+    {
+      "id": "about_galath",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "ap_eyes",
+        "not_story": "galath_bound"
+      },
+      "text": [
+        "Want to know the worst part about Galath?",
+        "[face:angry]She's good at it. Ruling, I mean. Everything down here does what she says.",
+        "She tried to make me kneel once. [w:6]I set her wings on fire.",
+        "[face:tongue]She doesn't come to the fortresses anymore."
+      ],
+      "choices": [
+        {
+          "text": "You burned her wings?",
+          "bond": 1,
+          "reply": "ag_wings"
+        },
+        {
+          "text": "Will you help me fight her?",
+          "reply": "ag_help"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "ag_wings",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Just the tips. She had them fixed. I hear she's still angry."
+    },
+    {
+      "id": "ag_help",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]I can't leave the fortress for long. It's the last warm place I know.",
+        "[face:flirty]But I'll be here when you come back half cooked."
+      ]
+    },
+    {
+      "id": "about_heat",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "You keep drinking that stuff just to sit next to me.",
+        "[face:blush]Nobody's ever done that. Usually they run. Or throw snowballs."
+      ],
+      "choices": [
+        {
+          "text": "It's worth it.",
+          "bond": 2,
+          "reply": "ah_worth"
+        },
+        {
+          "text": "It tastes awful.",
+          "bond": 1,
+          "reply": "ah_awful"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "ah_worth",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Shut up. [w:6]Sit closer, then."
+    },
+    {
+      "id": "ah_awful",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Good. Suffer a little. It's the most romantic thing anyone's ever done for me."
+    },
+    {
+      "id": "about_fortress",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "about_last"
+      },
+      "text": [
+        "This fortress used to be loud. Spawners humming, blazes everywhere, the whole hall glowing.",
+        "[face:happy]I used to race the others around the bridges. I always won.",
+        "[face:sad]Now I race alone. [w:6]I still always win. It's less fun."
+      ],
+      "choices": [
+        {
+          "text": "Race me.",
+          "bond": 2,
+          "reply": "af_race"
+        },
+        {
+          "text": "I'll keep you company.",
+          "bond": 1,
+          "reply": "af_company"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "af_race",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]You? On foot?",
+        "[face:tongue]...Okay, you're on. Loser carries the rods."
+      ]
+    },
+    {
+      "id": "af_company",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Yeah? [w:6]Okay. I'd like that."
+    },
+    {
+      "id": "about_hearts",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "Those hearts you carry. The girls up there gave them to you, right?",
+        "[face:sad]I don't have one to give. Mine isn't a piece I can break off. It's the whole fire.",
+        "[face:blush]So you'll just have to keep all of me. [w:6]And rods. Rods are the best I can do."
+      ],
+      "fresh": true,
+      "bond": 1
+    },
+    {
+      "id": "cold_ask",
+      "priority": 62,
+      "when": {
+        "said": "first_meeting",
+        "bond_max": 1,
+        "quest": {
+          "goonercraft:blaze_cold": "none"
+        }
+      },
+      "text": [
+        "Hey. Up there, where you come from. It gets cold, right?",
+        "[face:blush]I've never felt cold. Not once. Bring me something cold? Snow. Eight snowballs."
+      ],
+      "choices": [
+        {
+          "text": "Snow, coming up.",
+          "quest": "goonercraft:blaze_cold=active",
+          "bond": 1,
+          "reply": "cold_yes"
+        },
+        {
+          "text": "Won't it just melt?",
+          "quest": "goonercraft:blaze_cold=active",
+          "reply": "cold_melt"
+        }
+      ]
+    },
+    {
+      "id": "cold_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Really? Hurry before I change my mind about wanting it."
+    },
+    {
+      "id": "cold_melt",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Then I'll hold it fast.",
+        "Eight snowballs. Please?"
+      ]
+    },
+    {
+      "id": "cold_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:blaze_cold": "active"
+        },
+        "has": "minecraft:snowball*8"
+      },
+      "text": "[face:surprised]Is that... is that SNOW?!",
+      "choices": [
+        {
+          "text": "Hold out your hands.",
+          "take": "minecraft:snowball*8",
+          "bond": 12,
+          "quest": "goonercraft:blaze_cold=done",
+          "give": "minecraft:blaze_rod*2",
+          "reply": "cold_thanks"
+        }
+      ]
+    },
+    {
+      "id": "cold_thanks",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She cups a snowball in both hands. It hisses, steams and is gone in a breath.*",
+        "[face:surprised]It bit me! [w:6]It was cold and it bit me!",
+        "[face:happy]Again. Give me another one!",
+        "*All eight vanish the same way. By the last one she is laughing.*",
+        "[face:blush]...Thanks, {player}. Here, rods. Fair trade."
+      ]
+    },
+    {
+      "id": "cold_wait",
+      "priority": 55,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:blaze_cold": "active"
+        },
+        "chance": 0.4
+      },
+      "text": "Still no snow? I've been imagining it. I think it's blue.",
+      "face": "sad"
+    },
+    {
+      "id": "q_cold",
+      "priority": 10,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:blaze_cold": "active"
+        },
+        "days_since": {
+          "q_cold": 1
+        }
+      },
+      "text": "Eight snowballs, {nick}. Dig some snow up top. I want to feel cold once."
+    },
+    {
+      "id": "ashes_ask",
+      "priority": 62,
+      "when": {
+        "bond_min": 2,
+        "said": "about_last",
+        "quest": {
+          "goonercraft:blaze_ashes": "none"
+        }
+      },
+      "text": [
+        "I want to do something for them. The others.",
+        "[face:sad]A marker. Something that shines, in the hall where they burned out.",
+        "Bring me two gilded blackstone and eight polished blackstone bricks. Bastions have both."
+      ],
+      "choices": [
+        {
+          "text": "I'll bring them.",
+          "quest": "goonercraft:blaze_ashes=active",
+          "bond": 1,
+          "reply": "ashes_yes"
+        },
+        {
+          "text": "A bastion? With the piglins?",
+          "quest": "goonercraft:blaze_ashes=active",
+          "reply": "ashes_piglins"
+        }
+      ]
+    },
+    {
+      "id": "ashes_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Thank you. Don't die doing it. That would ruin the whole point."
+    },
+    {
+      "id": "ashes_piglins",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Wear something gold and they'll mostly leave you alone. Mostly. Two gilded, eight bricks."
+    },
+    {
+      "id": "ashes_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:blaze_ashes": "active"
+        },
+        "has": "minecraft:gilded_blackstone*2,minecraft:polished_blackstone_bricks*8"
+      },
+      "text": "You got them. You actually went into a bastion for me.",
+      "choices": [
+        {
+          "text": "Show me where.",
+          "take": "minecraft:gilded_blackstone*2,minecraft:polished_blackstone_bricks*8",
+          "bond": 15,
+          "quest": "goonercraft:blaze_ashes=done",
+          "give": "minecraft:blaze_rod*3",
+          "reply": "ashes_built"
+        }
+      ],
+      "face": "surprised"
+    },
+    {
+      "id": "ashes_built",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She sets the bricks in a small ring in the empty hall and puts the gilded stone at its heart. She touches it, and the gold glows.*",
+        "[face:sad][w:8]There. Now somebody remembers you.",
+        "[w:10]...",
+        "[face:happy]Okay. I'm done being sad. Take these before I cry lava on you."
+      ]
+    },
+    {
+      "id": "q_ashes",
+      "priority": 10,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:blaze_ashes": "active"
+        },
+        "days_since": {
+          "q_ashes": 1
+        }
+      },
+      "text": "Two gilded blackstone, eight polished bricks. For them, {nick}."
+    },
+    {
+      "id": "mi_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 1,
+        "said": "about_heat",
+        "not_opened": "rod_play"
+      },
+      "text": [
+        "You've been drinking that potion a lot lately.",
+        "[face:blush]If you're going to spend it on me anyway... I could show you what else I do with my rods."
+      ],
+      "choices": [
+        {
+          "text": "What did you have in mind?",
+          "reply": "mi_yes"
+        },
+        {
+          "text": "Only if you want to.",
+          "bond": 1,
+          "reply": "mi_want"
+        }
+      ],
+      "face": "blush"
+    },
+    {
+      "id": "mi_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:flirty]Stand still and find out. I'll be on my knees, the rod won't. Bring gold, though. Fire isn't free.",
+        "Four gold ingots. And drink first, my mouth is the hottest thing in the Nether."
+      ],
+      "unlock": "rod_play",
+      "bond": 2
+    },
+    {
+      "id": "mi_want",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]I want to. I've wanted to since you didn't run. Bring gold, and drink first.",
+        "Four gold ingots. I'll do the rest. Both ends of me."
+      ],
+      "unlock": "rod_play",
+      "bond": 3
+    },
+    {
+      "id": "cg_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 2,
+        "opened": "spooning",
+        "not_opened": "cowgirl"
+      },
+      "text": [
+        "I like being on top of things. Bridges. Towers. You.",
+        "[face:tongue]...Did that sound as good out loud?"
+      ],
+      "choices": [
+        {
+          "text": "It did.",
+          "unlock": "cowgirl",
+          "bond": 2,
+          "reply": "cg_yes"
+        },
+        {
+          "text": "Say it again.",
+          "unlock": "cowgirl",
+          "bond": 2,
+          "reply": "cg_again"
+        }
+      ]
+    },
+    {
+      "id": "cg_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:flirty]Good. Next time you're the floor and I'm the fire.",
+        "Four gold this time. On top costs extra~"
+      ]
+    },
+    {
+      "id": "cg_again",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]No!",
+        "[w:6]...On top. Of you. There, happy? Bring gold.",
+        "On top of you. Four gold ingots. Happy?"
+      ]
+    },
+    {
+      "id": "fo_offer",
+      "priority": 63,
+      "when": {
+        "bond_min": 2,
+        "not_opened": "followme"
+      },
+      "text": [
+        "I've been in this fortress for a hundred years.",
+        "[face:sad]Take me with you? Just to see something that isn't lava."
+      ],
+      "choices": [
+        {
+          "text": "Come with me.",
+          "unlock": "followme",
+          "bond": 3,
+          "reply": "fo_yes"
+        },
+        {
+          "text": "Can you even leave?",
+          "unlock": "followme",
+          "bond": 1,
+          "reply": "fo_leave"
+        }
+      ]
+    },
+    {
+      "id": "fo_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Really? [w:6]Okay. Okay! Walk fast, I'm not waiting."
+    },
+    {
+      "id": "fo_leave",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]I'm fire. I go wherever I want. I just never had a reason."
+    },
+    {
+      "id": "ho_offer",
+      "priority": 63,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "not_opened": "setnewhome",
+        "days_since": {
+          "ho_offer": 2
+        }
+      },
+      "text": [
+        "This hall is cold now. Not to touch. Just... empty.",
+        "[face:blush]Make me a place near you? Somewhere I can watch you come home."
+      ],
+      "choices": [
+        {
+          "text": "Live with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "reply": "ho_yes"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "ho_wait"
+        }
+      ]
+    },
+    {
+      "id": "ho_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Somewhere with stone floors. I'm not burning your house down on the first day."
+    },
+    {
+      "id": "ho_wait",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]...Yeah. Sure. Ask me again sometime."
+    },
+    {
+      "id": "sv_price",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "bond_min": 1,
+        "said": "fm_rods"
+      },
+      "text": [
+        "Gold for me, rods for you. That's the deal.",
+        "[face:flirty]Every time we're done I'll shake a few rods loose from the ring. More, the better you treat me."
+      ]
+    },
+    {
+      "id": "sv_squat",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "chance": 0.5,
+        "days_since": {
+          "sv_squat": 2
+        }
+      },
+      "text": "[face:tongue]Drink your potion and bring gold. I've got a new idea, and it involves you not moving at all."
+    },
+    {
+      "id": "sv_close",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "chance": 0.5,
+        "days_since": {
+          "sv_close": 2
+        }
+      },
+      "text": [
+        "Come here. Closer. Closer than that.",
+        "[face:blush][w:6]I want to see your face this time. All of it."
+      ]
+    },
+    {
+      "id": "r_galath_bound",
+      "priority": 85,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "story": "galath_bound"
+      },
+      "text": [
+        "[face:surprised]You did it. You actually beat her.",
+        "And she snapped off her own horn and handed it to you? [w:6]Ha!",
+        "[face:tongue]Tell her the blaze says hi. No, wait. Tell her the blaze laughed."
+      ],
+      "choices": [
+        {
+          "text": "She's not so bad.",
+          "reply": "rg_notbad"
+        },
+        {
+          "text": "She's on our side now.",
+          "bond": 1,
+          "reply": "rg_side"
+        }
+      ]
+    },
+    {
+      "id": "rg_notbad",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]She sat on my Nether for a hundred years.",
+        "[face:sad]...But fine. If you trust her, I'll stop setting things on fire near her. Probably."
+      ]
+    },
+    {
+      "id": "rg_side",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Our side. [w:6]I like that you said our."
+    },
+    {
+      "id": "r_eyes",
+      "priority": 84,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "story": "eyes_awakened",
+        "not_story": "amalyth_bound"
+      },
+      "text": [
+        "Your pack is looking at me. No, really. The eyes. They're awake.",
+        "[face:happy]They'll fly to the stronghold now. Up there, somewhere. Follow them until they dive into the ground.",
+        "[face:sad]...And then you go fight a queen. Come back, okay? I'll have rods ready."
+      ],
+      "bond": 1
+    },
+    {
+      "id": "r_amalyth",
+      "priority": 86,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:surprised]{player}. Do you feel that?",
+        "The fortress is warm again. Not my warm. The old warm, coming back up through the stone.",
+        "[w:10]...",
+        "[face:sad]The others won't come back. I know that.",
+        "[face:happy]But somewhere, something new is going to light. I'm going to be here when it does."
+      ],
+      "choices": [
+        {
+          "text": "We both will.",
+          "bond": 3,
+          "reply": "ra_both"
+        },
+        {
+          "text": "You did it too.",
+          "bond": 2,
+          "reply": "ra_too"
+        }
+      ]
+    },
+    {
+      "id": "ra_both",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Yeah. Both of us. Don't make me say it twice."
+    },
+    {
+      "id": "ra_too",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Obviously. I kept the last fire lit. You just walked a long way."
+    },
+    {
+      "id": "gate_lover",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "bond_max": 2,
+        "bond_points_min": 119,
+        "days_known_min": 3,
+        "days_since": {
+          "gate_lover": 2
+        }
+      },
+      "text": [
+        "Can I tell you something? Don't laugh.",
+        "[face:sad]For a hundred years nothing touched me. Not without screaming.",
+        "Then you came along and drank that awful potion, just to sit next to me.",
+        "[face:blush][w:8]You're the first warm thing I ever met that wasn't fire.",
+        "So. [w:6]Are you staying?"
+      ],
+      "choices": [
+        {
+          "text": "I'm staying.",
+          "gate": 3,
+          "bond": 6,
+          "reply": "gl_stay"
+        },
+        {
+          "text": "Every day, if you'll let me.",
+          "gate": 3,
+          "bond": 6,
+          "reply": "gl_every"
+        },
+        {
+          "text": "I need time.",
+          "reply": "gl_time"
+        }
+      ]
+    },
+    {
+      "id": "gl_stay",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[w:10]...",
+        "[face:blush]Okay. Good. [w:6]Then come here, you idiot."
+      ]
+    },
+    {
+      "id": "gl_every",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]Every day? [w:6]That's a lot of potion.",
+        "[face:blush]...I'll brew it myself."
+      ]
+    },
+    {
+      "id": "gl_time",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]...Fire doesn't really get time. It just burns. [w:6]But okay. I'll wait."
+    },
+    {
+      "id": "gate_devoted",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "bond_max": 3,
+        "bond_points_min": 199,
+        "days_known_min": 8,
+        "days_since": {
+          "gate_devoted": 2
+        }
+      },
+      "text": [
+        "You know what the queen got wrong?",
+        "She thought warmth was something you hold on to. Grab it, hoard it, lock the door.",
+        "[face:sad]That's not how fire works. You hold on to it, it goes out.",
+        "[face:blush][w:10]You give it away and it just... gets bigger.",
+        "So I'm giving it to you. All of it. Every rod, every spark. [w:6]Take it?"
+      ],
+      "choices": [
+        {
+          "text": "I'll take all of it.",
+          "gate": 4,
+          "bond": 8,
+          "reply": "gd_all"
+        },
+        {
+          "text": "And I'll give it back.",
+          "gate": 4,
+          "bond": 8,
+          "reply": "gd_back"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "gd_not"
+        }
+      ]
+    },
+    {
+      "id": "gd_all",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Good. No refunds. You're stuck with the last blaze now."
+    },
+    {
+      "id": "gd_back",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...",
+        "[face:blush]That's the right answer. [w:6]That's exactly the right answer."
+      ]
+    },
+    {
+      "id": "gd_not",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]...Okay. It'll still be burning when you're ready."
+    },
+    {
+      "id": "g0a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 0,
+        "bond_max": 0
+      },
+      "text": "You again. Still not on fire? Impressive."
+    },
+    {
+      "id": "g0b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 0,
+        "bond_max": 0
+      },
+      "text": [
+        "[face:angry]What?",
+        "[face:flirty]...Fine. You can stay. Over there. Further."
+      ]
+    },
+    {
+      "id": "g1a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 1,
+        "bond_max": 1
+      },
+      "text": "Hey, {player}. Drink your potion yet? I'm not putting you out if you didn't."
+    },
+    {
+      "id": "g1b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 1,
+        "bond_max": 1
+      },
+      "text": "Oh good, it's you. This fortress is boring without someone to bother."
+    },
+    {
+      "id": "g2a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 2,
+        "bond_max": 2
+      },
+      "text": "[face:happy]{player}! I saved you a spot. It's the one that's only a little bit on fire."
+    },
+    {
+      "id": "g2b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 2,
+        "bond_max": 2
+      },
+      "text": "You're late. I was counting lava bubbles. I got to four thousand."
+    },
+    {
+      "id": "g3a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 3,
+        "bond_max": 3
+      },
+      "text": "[face:blush]Hi, {nick}. Come closer. No, closer."
+    },
+    {
+      "id": "g3b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 3,
+        "bond_max": 3
+      },
+      "text": "[face:flirty]There you are. I was getting cold. [w:6]That's a joke. Mostly."
+    },
+    {
+      "id": "g4a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 4
+      },
+      "text": "[face:happy]My ember's back. Sit. Stay. Burn with me a while."
+    },
+    {
+      "id": "g4b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "first_meeting": false,
+        "bond_min": 4
+      },
+      "text": "[face:blush]Every time you leave I think it's the last time. Every time you come back I'm wrong. I like being wrong."
+    },
+    {
+      "id": "c_overworld",
+      "priority": 8,
+      "once": false,
+      "when": {
+        "dimension": "overworld"
+      },
+      "text": [
+        "Everything up here is so wet. The ground, the air, even the sky drips!",
+        "[face:blush]...The flowers are nice, though. Don't let me touch them."
+      ]
+    },
+    {
+      "id": "bz_mem_names",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_last",
+        "bond_min": 1
+      },
+      "text": [
+        "Blazes didn't have names. We didn't need them. You knew who was who by how they burned.",
+        "[face:sad]Then they went out, and I couldn't even think about them properly. You can't miss somebody called the one who burned a bit green at the edges.",
+        "So I gave them names. After. Cinder. Old Smoke. Pip. Flicker.",
+        "[w:8]Somebody had to.",
+        "[face:angry]Don't laugh at Pip. Pip was tiny and furious and I loved her."
+      ],
+      "choices": [
+        {
+          "text": "Tell me about them.",
+          "bond": 2,
+          "reply": "bzn_tell"
+        },
+        {
+          "text": "Those are good names.",
+          "bond": 1,
+          "reply": "bzn_good"
+        }
+      ]
+    },
+    {
+      "id": "bzn_tell",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Old Smoke never moved. Just hovered over the spawner like it was his chair. Cinder threw fireballs at ghasts for fun. Pip bit things. Rocks. Me.",
+        "[face:sad][w:6]And Flicker raced me. [w:6]Another time, okay?"
+      ]
+    },
+    {
+      "id": "bzn_good",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Yeah. They'd hate them. That's how I know they're good."
+    },
+    {
+      "id": "bz_mem_owns",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_heat",
+        "bond_min": 1
+      },
+      "bond": 1,
+      "text": [
+        "You know what I've never had? Stuff.",
+        "Everything I touch burns. Books. Flowers. That one piglin's hat. I can't keep anything.",
+        "[face:tongue]Except rods. And grudges. I keep those great.",
+        "[face:blush][w:6]And now I've got you, I guess. Don't catch fire. I'm not starting over."
+      ]
+    },
+    {
+      "id": "bz_mem_hiding",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "bz_mem_names",
+        "bond_min": 2
+      },
+      "text": [
+        "When the dimming started, I did something stupid.",
+        "One of them went out right behind me, in the middle of a race. Just smoke. And I ran.",
+        "I dove into the lava sea under the fortress and stayed down there. A whole year. I thought if I was hot enough and deep enough, it couldn't find me.",
+        "[face:sad]When I came up, the halls were dark. All of them. I didn't get to say anything to anyone.",
+        "[w:10]I was so busy not burning out that I missed them burning out."
+      ],
+      "choices": [
+        {
+          "text": "You were scared.",
+          "bond": 2,
+          "reply": "bzh_scared"
+        },
+        {
+          "text": "You couldn't have saved them.",
+          "bond": 2,
+          "reply": "bzh_saved"
+        }
+      ]
+    },
+    {
+      "id": "bzh_scared",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]I'm fire. Fire doesn't get scared.",
+        "[face:sad][w:8]...Yeah. I was really scared."
+      ]
+    },
+    {
+      "id": "bzh_saved",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]I know. [w:6]I'd still have liked to be there.",
+        "Holding nobody. Just there."
+      ]
+    },
+    {
+      "id": "bz_mem_flicker",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "bz_mem_hiding",
+        "bond_min": 3
+      },
+      "text": [
+        "Flicker. I said I'd tell you.",
+        "She was the fastest thing in the Nether except me. Bridge to tower and back, every day. I won about half. I say I won all of them.",
+        "The last time we raced, she was already dim. I didn't notice. I just wanted to win.",
+        "[face:sad][w:8]I hit the tower and turned around to laugh at her, and she wasn't there. A little smoke over the bridge. That's all.",
+        "[w:10]That's the race I always tell you I win."
+      ],
+      "choices": [
+        {
+          "text": "You don't have to win anymore.",
+          "bond": 3,
+          "reply": "bzf_win"
+        },
+        {
+          "text": "Sit closer.",
+          "bond": 3,
+          "reply": "bzf_close"
+        }
+      ]
+    },
+    {
+      "id": "bzf_win",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]...No.",
+        "[face:blush][w:6]Race me anyway, sometime. I'll let you watch me lose."
+      ]
+    },
+    {
+      "id": "bzf_close",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "*She leans into you. She is hot enough to sting through the potion. She doesn't move away, and neither do you.*"
+    },
+    {
+      "id": "bz_mem_selfish",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "bz_mem_flicker",
+        "bond_min": 4
+      },
+      "text": [
+        "I figured out why I didn't dim. I always said it's because my fire is just mine.",
+        "[face:sad]The others gave theirs away. To the halls, the spawners, each other. That's what blaze warmth was for.",
+        "I never did. I kept every spark. I was the stingy one.",
+        "[w:10]So when the queen pulled, there was nothing of mine out there for her to take.",
+        "[face:blush]I used to think that made me the worst of us. [w:8]Then I started giving it to you, and it didn't run out. It got bigger."
+      ],
+      "choices": [
+        {
+          "text": "You're not the worst of them.",
+          "bond": 3,
+          "reply": "bzs_worst"
+        },
+        {
+          "text": "Then keep giving it.",
+          "bond": 3,
+          "reply": "bzs_give"
+        }
+      ]
+    },
+    {
+      "id": "bzs_worst",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]I'm the last of them. [w:6]Maybe I get to be the best of them now. With practice."
+    },
+    {
+      "id": "bzs_give",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]To you? Only you. I'm still a little stingy."
+    },
+    {
+      "id": "bz_galath_after",
+      "priority": 40,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "story": "galath_bound",
+        "said": "r_galath_bound",
+        "days_since": {
+          "r_galath_bound": 1
+        }
+      },
+      "text": [
+        "Your demon came by the fortress. Alone. No throne, no army, one horn.",
+        "[face:angry]She stood in the doorway and said she was sorry. About the wings. About the hundred years.",
+        "[face:tongue]So I set her tail on fire. Just a little.",
+        "[face:blush][w:6]Then I let her sit by the lava with me. Don't make it a thing."
+      ]
+    },
+    {
+      "id": "bz_amalyth_near",
+      "priority": 31,
+      "once": true,
+      "when": {
+        "girl_nearby": "amalyth",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:angry]That's her. The queen. The one who pulled.",
+        "[w:8]She's smaller than I thought.",
+        "[face:sad]...She said sorry. Really badly, like she'd never done it before. Maybe she hasn't.",
+        "[face:angry]I'm still mad. [w:6]I'm allowed to be mad and let her stay. Both. I checked."
+      ]
+    },
+    {
+      "id": "bz_kobold",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "kobold"
+      },
+      "text": [
+        "You brought a little dragon. She keeps staring at me like I'm a sunrise.",
+        "[face:blush]...She said I'm the first warm fire she's ever seen. Okay. She can stay."
+      ]
+    },
+    {
+      "id": "bz_snow",
+      "priority": 40,
+      "once": true,
+      "when": {
+        "said": "cold_thanks",
+        "biome": "snowy",
+        "dimension": "overworld"
+      },
+      "text": [
+        "[face:surprised]This is SNOW? All of it? The whole ground?",
+        "*Everywhere she steps, the snow hisses and turns to steam.*",
+        "[face:happy]It's biting me everywhere. I love it. [w:6]Don't let me lie down in it. I'm going to lie down in it."
+      ]
+    },
+    {
+      "id": "bz_c_blue",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "chance": 0.4
+      },
+      "text": "Blue fire is fake fire, by the way. Soul fire, those little kobold camps up top, all of it. That's what fire looks like when somebody took the warm out."
+    },
+    {
+      "id": "bz_c_ghasts",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "dimension": "the_nether",
+        "chance": 0.4
+      },
+      "text": "Ghasts aren't sad, you know. Everyone thinks they're crying. They're just loud and they like the echo."
+    },
+    {
+      "id": "bz_c_piglins",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "chance": 0.4
+      },
+      "text": "Piglins only like gold because it's shiny and it doesn't burn. [w:6]Honestly? Same."
+    },
+    {
+      "id": "bz_c_count",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "away_days_min": 2
+      },
+      "text": [
+        "Eleven thousand and six. [w:6]Lava bubbles. Since you left.",
+        "[face:angry]Don't look at me like that, it's a hobby."
+      ]
+    },
+    {
+      "id": "a_flicker",
+      "ambient": true,
+      "once": false,
+      "priority": 20,
+      "when": {
+        "said": "bz_mem_flicker",
+        "dimension": "the_nether",
+        "chance": 0.25
+      },
+      "text": "Bridge to tower and back. Go! [w:6]...Ha. Still the fastest."
+    }
+  ]
+}

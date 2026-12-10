@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "goonercraft:item/lewd_heart_jenny"
+  }
+}

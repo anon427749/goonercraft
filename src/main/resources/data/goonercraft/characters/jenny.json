@@ -1,0 +1,37 @@
+{
+  "name": "Jenny",
+  "animation_group": "jenny",
+  "index": {
+    "order": 0,
+    "description": "character.jenny.description",
+    "location": "character.jenny.location",
+    "chapter": 1
+  },
+  "bond_gates": {
+    "action.names.blowjob": 2,
+    "action.names.boobjob": 3,
+    "action.names.doggy": 4
+  },
+  "services": {
+    "goonercraft:jenny/blowjob": {
+      "price": {
+        "item": "minecraft:emerald",
+        "count": 3
+      }
+    },
+    "goonercraft:jenny/boobjob": {
+      "price": {
+        "item": "minecraft:emerald",
+        "count": 5
+      }
+    },
+    "goonercraft:jenny/doggy": {
+      "price": {
+        "item": "minecraft:diamond",
+        "count": 2
+      }
+    }
+  },
+  "babies": true,
+  "fertility": 0.25
+}

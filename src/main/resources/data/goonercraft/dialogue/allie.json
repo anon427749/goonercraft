@@ -1,0 +1,2140 @@
+{
+  "profile": {
+    "hook": "A grand, giggling genie who grants wishes like party tricks, and has carried the one wish she couldn't grant for a thousand years.",
+    "archetype": "playful, ancient, a little smug",
+    "want": "A wish of her own that comes true. Someone who rubs the lamp for her, not for the wishes.",
+    "fear": "Being wanted only for what she can do; going back in the dark; sand.",
+    "contradiction": "All powerful showmanship, but the thing she wants most is the one thing magic can't do.",
+    "quirks": "Calls him mortal; counts in centuries; dramatic entrances; 'hihi'; rates everything out of ten (thirty one masters graded, the goat herder got ten, a king got two, the raccoon doesn't count); sand phobia (buried for centuries in a desert temple, a thousand years in the lamp); the lamp is 'my apartment'; danced in the market square of Merrowan before the lamp; drinks tea from the little blue cup Seret painted for her; amazed by every mortal invention since (clocks, lanterns, bread with seeds in it).",
+    "never_says": "Dashes or middle dots; 'I can't' outside the cold wish story; anything about wishing someone to love her.",
+    "pattern_break": "about_cold_wish, about_lewd_heart and the gate scenes: no 'mortal', no giggles, no sparkle.",
+    "nicknames": "mortal, mortal, his name, darling (lover), my heart (devoted)",
+    "memory": "She was Alinor of Merrowan, a lampmaker's daughter, who at twenty wished on an old lamp to be wanted by everyone, forever; the genie inside granted it, stepped out and left her in the lamp. Thirty one masters wanted her wishes, never her. Seret, a potter and her only friend, asked her to wish the warmth back the winter the gates closed; it wasn't lost but taken by a lonely heart: a wish can't undo what a heart did, only another heart can. Seret buried the lamp in a desert temple. Allie explains Lewd Hearts and the Lewd Lighter recipe (story flag heard_lighter). Memories: about_lamp, about_wishes, about_masters (acquaintance), about_cold_wish, about_lewd_heart, about_lighter, about_seret (friend), about_origin (lover), about_name, about_us (devoted)."
+  },
+  "voice": {
+    "cps": 36,
+    "pitch": 1.08,
+    "nick": [
+      "mortal",
+      "mortal",
+      "{player}",
+      "darling",
+      "my heart"
+    ]
+  },
+  "gates": {
+    "3": true,
+    "4": true
+  },
+  "lines": [
+    {
+      "id": "a_on_fire",
+      "ambient": true,
+      "once": false,
+      "priority": 95,
+      "when": {
+        "on_fire": true,
+        "kind": "any"
+      },
+      "text": "Mortal, you're on FIRE. I could wish it out, but it's funnier if you roll."
+    },
+    {
+      "id": "a_cold_shoulder",
+      "ambient": true,
+      "once": false,
+      "priority": 90,
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": "*She floats with her back to you and pretends to examine her nails.*"
+    },
+    {
+      "id": "a_hurt",
+      "ambient": true,
+      "once": false,
+      "priority": 80,
+      "when": {
+        "health_below": 0.35,
+        "kind": "any"
+      },
+      "text": "You look terrible. Ancient opinion. Come here."
+    },
+    {
+      "id": "a_sand",
+      "ambient": true,
+      "once": false,
+      "priority": 92,
+      "when": {
+        "holding": "sand",
+        "kind": "any"
+      },
+      "text": "PUT THAT DOWN. Put it down, put it down, put it DOWN."
+    },
+    {
+      "id": "a_desert",
+      "ambient": true,
+      "once": false,
+      "priority": 60,
+      "when": {
+        "biome": "desert",
+        "kind": "any"
+      },
+      "text": "No. Nope. Absolutely not. Everything here is sand. I can feel it LOOKING at me."
+    },
+    {
+      "id": "a_beach",
+      "ambient": true,
+      "once": false,
+      "priority": 55,
+      "when": {
+        "biome": "beach",
+        "kind": "any"
+      },
+      "text": "A beach is just a desert that went swimming. I don't trust it."
+    },
+    {
+      "id": "a_gold",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "gold_ingot",
+        "chance": 0.6,
+        "kind": "any"
+      },
+      "text": "Gold! Ooh. I used to make piles of that for sultans. Boring sultans. Shiny piles."
+    },
+    {
+      "id": "a_lamp",
+      "ambient": true,
+      "once": false,
+      "priority": 50,
+      "when": {
+        "holding": "lamp",
+        "kind": "any"
+      },
+      "text": "Careful with that, it's my apartment. Wipe your feet."
+    },
+    {
+      "id": "a_rain",
+      "ambient": true,
+      "once": false,
+      "priority": 15,
+      "when": {
+        "rain": true,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "Rain! Rain is the opposite of sand. I love rain."
+    },
+    {
+      "id": "a_night",
+      "ambient": true,
+      "once": false,
+      "priority": 20,
+      "when": {
+        "night": true,
+        "bond_min": 1,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "The stars used to be brighter, you know. Before. Trust me, I counted them."
+    },
+    {
+      "id": "a_wave",
+      "ambient": true,
+      "once": false,
+      "priority": 5,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Yoohoo, {player}! Your favorite genie is over here!"
+    },
+    {
+      "id": "a_hum",
+      "ambient": true,
+      "once": false,
+      "priority": 5,
+      "when": {
+        "kind": "any"
+      },
+      "text": "Hihihi..."
+    },
+    {
+      "id": "villager_killed",
+      "priority": 95,
+      "once": false,
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        }
+      },
+      "text": [
+        "[face:angry]I saw that villager, mortal.",
+        "I have watched empires fall. That was still ugly."
+      ],
+      "bond": -5,
+      "forget": "villager_killed",
+      "choices": [
+        {
+          "text": "It was an accident.",
+          "bond": 1,
+          "reply": "vk_accident"
+        },
+        {
+          "text": "Not your problem.",
+          "bond": -3,
+          "reply": "vk_problem"
+        }
+      ]
+    },
+    {
+      "id": "vk_accident",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Hm. Accidents are how most of my old masters started, too. Be better."
+    },
+    {
+      "id": "vk_problem",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:angry]Everything is my problem. I'm a genie. Today you get no sparkle."
+    },
+    {
+      "id": "hurt_me",
+      "priority": 90,
+      "once": false,
+      "when": {
+        "memory": {
+          "hurt": 1
+        }
+      },
+      "text": "[face:sad]You hit me. Do you know how few people have ever dared to hit a genie? None. You're the first. Congratulations, I hate it.",
+      "forget": "hurt",
+      "choices": [
+        {
+          "text": "I'm sorry.",
+          "bond": 1,
+          "reply": "hm_sorry"
+        },
+        {
+          "text": "Say nothing.",
+          "reply": "hm_silent"
+        }
+      ]
+    },
+    {
+      "id": "hm_sorry",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]...Fine. Apology accepted. Grudgingly. Eternally grudgingly."
+    },
+    {
+      "id": "hm_silent",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:angry]Silence. Wonderful. I've had a thousand years of that."
+    },
+    {
+      "id": "hit_0",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "OW! Rude! I've cursed people for less!"
+    },
+    {
+      "id": "hit_1",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Hey! {player}! Wishes are free, punches are not!"
+    },
+    {
+      "id": "hit_3",
+      "priority": 30,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "memory": {
+          "hurt": 3
+        },
+        "kind": "any"
+      },
+      "text": "Stop. Please. I thought you were different from the others."
+    },
+    {
+      "id": "left_0",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "Leaving a genie mid sentence? Bold, mortal. Very bold."
+    },
+    {
+      "id": "left_1",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "kind": "any"
+      },
+      "text": "Hey! I was getting to the dramatic part!"
+    },
+    {
+      "id": "left_3",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": "Go on, then. I'll be in the lamp, missing you dramatically."
+    },
+    {
+      "id": "hurt_player",
+      "priority": 70,
+      "once": false,
+      "when": {
+        "health_below": 0.35
+      },
+      "text": "[face:surprised]{player}! You're all holes! Who did this? Point. I'll curse them.",
+      "choices": [
+        {
+          "text": "I'm fine.",
+          "reply": "hp_fine"
+        },
+        {
+          "text": "Got anything to eat?",
+          "when": {
+            "bond_min": 2
+          },
+          "give": "minecraft:golden_carrot*2",
+          "reply": "hp_food"
+        }
+      ]
+    },
+    {
+      "id": "hp_fine",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Mortals always say that right before they stop being mortals. Sit down."
+    },
+    {
+      "id": "hp_food",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Golden carrots. Not a wish, I keep a stash in the lamp. Eat, eat."
+    },
+    {
+      "id": "away_long",
+      "priority": 60,
+      "once": false,
+      "when": {
+        "away_days_min": 3,
+        "bond_min": 1
+      },
+      "text": [
+        "[face:surprised]Oh! It's you. You rubbed the lamp.",
+        "[face:tongue]Three whole days. Do you know how dark it is in there? I reorganized my cushions twice."
+      ],
+      "choices": [
+        {
+          "text": "I missed you.",
+          "bond": 3,
+          "reply": "al_missed"
+        },
+        {
+          "text": "I was busy.",
+          "reply": "al_busy"
+        }
+      ]
+    },
+    {
+      "id": "al_missed",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:blush]...You can't just say that to a genie. We take things very literally."
+    },
+    {
+      "id": "al_busy",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Busy. Mhm. Busy is better than buried. I'll allow it."
+    },
+    {
+      "id": "first_meeting",
+      "priority": 100,
+      "once": true,
+      "when": {
+        "first_meeting": true
+      },
+      "text": [
+        "[face:happy]Okay! The big entrance is over. I've been doing that one for a thousand years.",
+        "[face:flirty]Did you like it? Be honest. Be honest and say yes.",
+        "*She spins in the air once, slowly, so you can see the sparkle from every side.*"
+      ],
+      "choices": [
+        {
+          "text": "It was amazing.",
+          "set": {
+            "first_answer": 1
+          },
+          "bond": 1,
+          "reply": "fm_amazing"
+        },
+        {
+          "text": "A bit much.",
+          "set": {
+            "first_answer": 2
+          },
+          "reply": "fm_much"
+        },
+        {
+          "text": "Where did you come from?",
+          "set": {
+            "first_answer": 3
+          },
+          "reply": "fm_where"
+        }
+      ]
+    },
+    {
+      "id": "fm_amazing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Hihi. Correct answer. You may live.",
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_much",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]A BIT MUCH?",
+        "[face:tongue]Mortal, I am a bit much. That's the whole point of me."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_where",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]The lamp. The lamp you dug out of a temple. Full of SAND.",
+        "[face:sad]Centuries under sand. Don't say the word around me. I mean it."
+      ],
+      "set": {
+        "sand_rule": 1
+      },
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]I'm {name}. Genie. Ancient. Fabulous. Terrified of one specific kind of dirt.",
+        "Rub the lamp and I come out. Ask nicely and I might even stay a while.",
+        "[face:flirty]Wishes, we'll talk about. Everything else, we'll see~"
+      ]
+    },
+    {
+      "id": "second_visit",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "text": [
+        "[face:surprised]You rubbed it again! Without even using a wish first. Huh.",
+        "[face:happy]Most people only call me when they want something. What do you want?"
+      ],
+      "next": "sv_ask"
+    },
+    {
+      "id": "sv_ask",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "Go on. Gold? Glory? Someone's goat to explode? I've heard everything.",
+      "choices": [
+        {
+          "text": "Just to talk.",
+          "bond": 2,
+          "set": {
+            "just_talk": 1
+          },
+          "reply": "sv_talk"
+        },
+        {
+          "text": "Gold, obviously.",
+          "reply": "sv_gold"
+        },
+        {
+          "text": "To see you.",
+          "bond": 1,
+          "reply": "sv_see"
+        }
+      ]
+    },
+    {
+      "id": "sv_talk",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised][w:8]...To talk.",
+        "[face:blush]Nobody has said that to me in a very long time. Okay. Okay! Sit. I'll talk."
+      ]
+    },
+    {
+      "id": "sv_gold",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Classic. Honest, at least. Honest is rarer than gold, so you're doing great."
+    },
+    {
+      "id": "sv_see",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Flatterer. Keep going, it's working."
+    },
+    {
+      "id": "talk_callback",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "flag": {
+          "just_talk": 1
+        },
+        "days_known_min": 3
+      },
+      "text": [
+        "[face:happy]You still come just to talk.",
+        "[face:blush]I keep waiting for the catch. There's no catch, is there?"
+      ]
+    },
+    {
+      "id": "wax_ask",
+      "priority": 50,
+      "when": {
+        "bond_max": 1,
+        "quest": {
+          "goonercraft:allie_wax": "none"
+        }
+      },
+      "text": [
+        "[face:angry]There is still sand in the seams of my lamp. I can hear it. Tiny. Grinding. At night.",
+        "Beeswax seals it. Bring me three honeycomb and I'll wax every crack shut."
+      ],
+      "choices": [
+        {
+          "text": "Three honeycomb, got it.",
+          "quest": "goonercraft:allie_wax=active",
+          "bond": 1,
+          "reply": "wax_yes"
+        },
+        {
+          "text": "Can't you just wish it away?",
+          "reply": "wax_wish"
+        }
+      ]
+    },
+    {
+      "id": "wax_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Bees live in trees. Use shears, and a campfire under the nest, or they get stabby. Like me."
+    },
+    {
+      "id": "wax_wish",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:tongue]Genies can't wish for themselves. Rule one. Very old rule. Very annoying rule.",
+        "Fine. Ask me again when you're ready to be useful."
+      ]
+    },
+    {
+      "id": "wax_again",
+      "priority": 49,
+      "once": false,
+      "when": {
+        "bond_max": 1,
+        "said": "wax_ask",
+        "quest": {
+          "goonercraft:allie_wax": "none"
+        },
+        "chance": 0.5
+      },
+      "text": "[face:sad]Grind. Grind. That's the sand. Three honeycomb, mortal. Please?",
+      "choices": [
+        {
+          "text": "Okay, I'll get them.",
+          "quest": "goonercraft:allie_wax=active",
+          "reply": "wax_yes"
+        },
+        {
+          "text": "Not now.",
+          "reply": "wax_later"
+        }
+      ]
+    },
+    {
+      "id": "wax_later",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:angry]Grind."
+    },
+    {
+      "id": "wax_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:allie_wax": "active"
+        },
+        "has": "minecraft:honeycomb*3"
+      },
+      "text": "[face:surprised]Honeycomb! Give, give, give.",
+      "choices": [
+        {
+          "text": "Here you go.",
+          "take": "minecraft:honeycomb*3",
+          "bond": 12,
+          "quest": "goonercraft:allie_wax=done",
+          "reply": "wax_thanks"
+        }
+      ]
+    },
+    {
+      "id": "wax_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "*She dives into the lamp. There is a lot of muttering, some humming, and one very satisfied sigh.*",
+        "[face:happy]Silence. Beautiful silence. No grinding.",
+        "[face:blush]You did that for a genie with nothing to give you. Hm. Noted, mortal. Noted."
+      ]
+    },
+    {
+      "id": "q_wax",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:allie_wax": "active"
+        },
+        "days_since": {
+          "q_wax": 1
+        }
+      },
+      "text": "[face:sad]Three honeycomb, {player}. The grinding misses you. I don't. I mean. You know what I mean."
+    },
+    {
+      "id": "carpet_ask",
+      "priority": 58,
+      "when": {
+        "bond_min": 1,
+        "quest": {
+          "goonercraft:allie_carpet": "none"
+        }
+      },
+      "text": [
+        "[face:happy]Want to know a secret? The inside of the lamp is just brass. Brass floor, brass walls, brass ceiling.",
+        "It's freezing on the feet. Bring me some carpet? Purple. Eight of it. It's the royal color."
+      ],
+      "choices": [
+        {
+          "text": "A magic carpet?",
+          "quest": "goonercraft:allie_carpet=active",
+          "reply": "carpet_magic"
+        },
+        {
+          "text": "Purple carpet, coming up.",
+          "quest": "goonercraft:allie_carpet=active",
+          "bond": 1,
+          "reply": "carpet_yes"
+        }
+      ]
+    },
+    {
+      "id": "carpet_magic",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:tongue]No. A floor carpet. For the floor. I'm a genie, not a cliche. Purple wool, then cut it up."
+    },
+    {
+      "id": "carpet_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Oh, you're wonderful. Wool and purple dye. I'll make it so cozy you'll want to move in."
+    },
+    {
+      "id": "carpet_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:allie_carpet": "active"
+        },
+        "has": "minecraft:purple_carpet*8"
+      },
+      "text": "[face:surprised]Purple! It's so PURPLE. Hand it over before I cry on it.",
+      "choices": [
+        {
+          "text": "For your feet.",
+          "take": "minecraft:purple_carpet*8",
+          "bond": 15,
+          "quest": "goonercraft:allie_carpet=done",
+          "reply": "carpet_thanks"
+        }
+      ]
+    },
+    {
+      "id": "carpet_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "*She disappears into the lamp. A happy little squeak echoes out of the spout.*",
+        "[face:happy]Warm feet! For the first time in ten centuries, warm feet!",
+        "[face:blush][w:8]Thank you, {player}. Really. That was the warmest thing anyone's done for me in a long, long time."
+      ]
+    },
+    {
+      "id": "q_carpet",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:allie_carpet": "active"
+        },
+        "days_since": {
+          "q_carpet": 1
+        }
+      },
+      "text": "[face:sad]My feet are still on brass, mortal. Eight purple carpet. Royal purple."
+    },
+    {
+      "id": "clock_ask",
+      "priority": 58,
+      "when": {
+        "bond_min": 2,
+        "said": "about_cold_wish",
+        "quest": {
+          "goonercraft:allie_clock": "none"
+        }
+      },
+      "text": [
+        "[face:sad]Can I tell you something silly? I stopped counting the years after the first two centuries in the sand.",
+        "There was no point. Nothing changed.",
+        "[face:blush]I want to start counting again. From the day you found me. Would you bring me a clock?"
+      ],
+      "choices": [
+        {
+          "text": "I'll bring you a clock.",
+          "quest": "goonercraft:allie_clock=active",
+          "bond": 2,
+          "reply": "clock_yes"
+        },
+        {
+          "text": "Not now.",
+          "reply": "clock_later"
+        }
+      ]
+    },
+    {
+      "id": "clock_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Gold and redstone. The tiny kind of magic that just goes tick. I love it already."
+    },
+    {
+      "id": "clock_later",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:tongue]Not now. Mortals and their nows. I'll wait. I'm a professional."
+    },
+    {
+      "id": "clock_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:allie_clock": "active"
+        },
+        "has": "minecraft:clock"
+      },
+      "text": "[face:surprised]A clock. A real one. Let me see it tick!",
+      "choices": [
+        {
+          "text": "It's yours.",
+          "take": "minecraft:clock",
+          "bond": 20,
+          "quest": "goonercraft:allie_clock=done",
+          "reply": "clock_thanks"
+        }
+      ]
+    },
+    {
+      "id": "clock_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "*She holds it to her ear with both hands and closes her eyes.*",
+        "[face:happy]Tick. [w:6]Tick. [w:6]Tick.",
+        "[face:blush]Day one was the day you dug me out. Today is a good day to keep counting from."
+      ]
+    },
+    {
+      "id": "q_clock",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:allie_clock": "active"
+        },
+        "days_since": {
+          "q_clock": 1
+        }
+      },
+      "text": "[face:happy]A clock, {player}. Four gold, one redstone. I'm counting on you. Hihi. Counting."
+    },
+    {
+      "id": "s_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 1,
+        "not_opened": "strip"
+      },
+      "text": [
+        "[face:flirty]You keep staring at my silks.",
+        "They're very old silks. Very tight. Very hard to get off alone."
+      ],
+      "choices": [
+        {
+          "text": "Need help?",
+          "bond": 1,
+          "reply": "s_help"
+        },
+        {
+          "text": "I wasn't staring.",
+          "reply": "s_liar"
+        }
+      ]
+    },
+    {
+      "id": "s_help",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:blush]Hihi. Not out here. Ask me when nobody's floating by. I'll let you unwrap me.",
+      "unlock": "strip",
+      "bond": 2
+    },
+    {
+      "id": "s_liar",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:tongue]I can read minds. No, I can't. But I can read faces. Ask me later, liar.",
+      "unlock": "strip",
+      "bond": 1
+    },
+    {
+      "id": "dt_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 2,
+        "not_opened": "deepthroat"
+      },
+      "text": [
+        "[face:flirty]Do you know what genies are famous for, besides wishes?",
+        "[w:6]Breath control. Centuries of it. No air in a lamp, you see."
+      ],
+      "choices": [
+        {
+          "text": "Show me.",
+          "bond": 1,
+          "reply": "dt_show"
+        },
+        {
+          "text": "Are you flirting with me?",
+          "reply": "dt_flirt"
+        }
+      ]
+    },
+    {
+      "id": "dt_show",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:tongue]Oh, I will. Ask me when you want it, mortal. I'll take all of you.",
+        "Your first wishes are on the house. When the lamp runs dry, a genie works for gold. Four ingots~"
+      ],
+      "unlock": "deepthroat"
+    },
+    {
+      "id": "dt_flirt",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:blush]Badly, apparently, if you have to ask.",
+        "Yes. Ask me in the menu, and I'll stop being subtle.",
+        "[face:flirty]Wishes first. After those, four gold ingots, mortal. Genies have bills too."
+      ],
+      "unlock": "deepthroat",
+      "bond": 1
+    },
+    {
+      "id": "rc_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 3,
+        "opened": "deepthroat",
+        "not_opened": "reversecowgirl"
+      },
+      "text": [
+        "[face:blush]{nick}, I want to be on top of you.",
+        "Facing away, so you can watch me and I can pretend I'm not blushing.",
+        "[face:flirty]Is that a wish of yours, too? Say yes."
+      ],
+      "choices": [
+        {
+          "text": "Yes.",
+          "bond": 2,
+          "reply": "rc_yes"
+        },
+        {
+          "text": "Are you sure?",
+          "reply": "rc_sure"
+        }
+      ]
+    },
+    {
+      "id": "rc_yes",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:tongue]Granted. Ask me when you're ready, darling.",
+        "And when your wishes are spent, two diamonds. And a condom, mortal. I'm magic, not careless."
+      ],
+      "unlock": "reversecowgirl"
+    },
+    {
+      "id": "rc_sure",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:happy]I have been sure of exactly three things in a thousand years.",
+        "[face:blush]This is the fourth. Ask me when you're ready.",
+        "Sure. Two diamonds once the wishes are gone, and a condom until I trust you completely."
+      ],
+      "unlock": "reversecowgirl",
+      "bond": 2
+    },
+    {
+      "id": "f_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 2,
+        "not_opened": "followme"
+      },
+      "text": [
+        "[face:happy]Genies don't really go places. We stay in the lamp and the world comes to us.",
+        "[face:blush]But your world sounds nicer than my lamp. Can I come with you? Sand permitting."
+      ],
+      "choices": [
+        {
+          "text": "Come with me.",
+          "unlock": "followme",
+          "bond": 3,
+          "reply": "f_yes"
+        },
+        {
+          "text": "There's sand out there.",
+          "remember": "sand_fear",
+          "reply": "f_sand"
+        }
+      ]
+    },
+    {
+      "id": "f_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:happy]Hihi! I'll float behind you. Ominously. Like a very pretty curse."
+    },
+    {
+      "id": "f_sand",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:angry]...You'll carry me over the sandy parts.",
+        "[face:tongue]That's not a question. Let's go."
+      ],
+      "unlock": "followme",
+      "bond": 2
+    },
+    {
+      "id": "h_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 3,
+        "not_opened": "setnewhome",
+        "said": "gate_lover"
+      },
+      "text": [
+        "[face:sad]Every master I've had kept my lamp on a shelf. Or in a chest. Or in a hole, once.",
+        "[face:blush]Would you put it somewhere with you instead? Your home. Somewhere warm. No sand."
+      ],
+      "choices": [
+        {
+          "text": "Come live with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "reply": "h_yes"
+        },
+        {
+          "text": "Let me think about it.",
+          "remember": "home_wait",
+          "reply": "h_think"
+        }
+      ]
+    },
+    {
+      "id": "h_yes",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "[face:surprised]Really? [w:8]A home. Not a shelf.",
+        "[face:happy]Show me where. I'll put the carpet down first thing."
+      ]
+    },
+    {
+      "id": "h_think",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Of course. Think. I've had a thousand years to think, you can have a day."
+    },
+    {
+      "id": "h_again",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "memory": {
+          "home_wait": 1
+        },
+        "not_opened": "setnewhome",
+        "chance": 0.5
+      },
+      "text": "[face:blush]Did you think about it? The home part. I've been practicing being a good roommate. I barely glow at night.",
+      "choices": [
+        {
+          "text": "Yes. Come home with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "forget": "home_wait",
+          "reply": "h_yes"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "h_think"
+        }
+      ]
+    },
+    {
+      "id": "g_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 4,
+        "not_opened": "garter",
+        "memory": {
+          "scenes": 3
+        }
+      },
+      "text": [
+        "[face:blush]In the old cities, people wore a charm for every promise kept.",
+        "I want to wear ours. The condoms. Tied around my thigh, one for every night you came back to me."
+      ],
+      "choices": [
+        {
+          "text": "Wear them.",
+          "unlock": "garter",
+          "bond": 5,
+          "reply": "g_yes"
+        },
+        {
+          "text": "That's a little weird.",
+          "remember": "garter_no",
+          "reply": "g_no"
+        }
+      ]
+    },
+    {
+      "id": "g_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:tongue]Hihi. Then fill them up, darling. A genie needs a lot of charms."
+    },
+    {
+      "id": "g_no",
+      "reply_only": true,
+      "once": false,
+      "text": "[face:sad]Weird. Says the man who rubs lamps. Fine. Forget it."
+    },
+    {
+      "id": "g_again",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "memory": {
+          "garter_no": 1
+        },
+        "not_opened": "garter",
+        "chance": 0.5
+      },
+      "text": "[face:blush]I still want my charms, you know. Yours. On my thigh. Please?",
+      "choices": [
+        {
+          "text": "Okay. Wear them.",
+          "unlock": "garter",
+          "bond": 3,
+          "forget": "garter_no",
+          "reply": "g_yes"
+        },
+        {
+          "text": "Still no.",
+          "reply": "g_no"
+        }
+      ]
+    },
+    {
+      "id": "gate_lover",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "bond_max": 2,
+        "bond_points_min": 119,
+        "days_known_min": 4,
+        "days_since": {
+          "gate_lover": 2
+        }
+      },
+      "text": [
+        "[face:sad]Can I ask you something, without the sparkle?",
+        "Everyone who ever rubbed my lamp wanted something. Gold. A crown. Revenge on the neighbor with the goat.",
+        "Then the wishes ran out, and the lamp went back in the dark.",
+        "[w:10]You keep coming back. Even when you don't need anything.",
+        "[face:blush]Why?"
+      ],
+      "choices": [
+        {
+          "text": "I come for you, not the wishes.",
+          "gate": 3,
+          "bond": 6,
+          "set": {
+            "for_her": 1
+          },
+          "reply": "gl_you"
+        },
+        {
+          "text": "I like your company.",
+          "gate": 3,
+          "bond": 3,
+          "reply": "gl_company"
+        },
+        {
+          "text": "I'm not sure.",
+          "inc": "unsure",
+          "reply": "gl_unsure"
+        }
+      ]
+    },
+    {
+      "id": "gl_you",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised][w:12]...",
+        "[face:blush]Nobody has ever said that. Not once. In a thousand years.",
+        "*For a moment she stops floating and just stands next to you, feet on the ground, like a person.*"
+      ]
+    },
+    {
+      "id": "gl_company",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Company. Hm. [w:6]I like company. I like yours a lot."
+    },
+    {
+      "id": "gl_unsure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Hihi. Right. Of course. Silly question.",
+        "*She spins once and laughs. It sounds a little hollow in the lamp.*"
+      ]
+    },
+    {
+      "id": "gate_devoted",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "bond_max": 3,
+        "bond_points_min": 199,
+        "days_known_min": 10,
+        "days_since": {
+          "gate_devoted": 2
+        }
+      },
+      "text": [
+        "[face:sad]Rule one of being a genie. I can't wish for myself. Never. Not once.",
+        "So I've never had a single wish come true. Not one of mine.",
+        "[w:10]I'm going to ask you instead. Out loud, like a mortal.",
+        "[face:blush]Keep me. Not the lamp. Me. All of me, for as long as you're around."
+      ],
+      "choices": [
+        {
+          "text": "Granted.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "gd_granted"
+        },
+        {
+          "text": "You're mine, Allie.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "gd_mine"
+        },
+        {
+          "text": "Give me time.",
+          "reply": "gd_time"
+        }
+      ]
+    },
+    {
+      "id": "gd_granted",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]You stole my line. [w:8]You stole my LINE.",
+        "[face:blush]...That's the first wish of mine that ever came true. Thank you, {player}."
+      ]
+    },
+    {
+      "id": "gd_mine",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Yours. [w:6]Huh. For a thousand years I belonged to whoever held the lamp. This is the first time it feels like a good thing."
+    },
+    {
+      "id": "gd_time",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Time I have. Buckets of it. Just don't spend all of yours, okay? Yours runs out."
+    },
+    {
+      "id": "about_lamp",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "text": [
+        "You want to know why I hate sand? Fine. Story time.",
+        "My last master got angry with me. Very angry. So she buried my lamp in a temple in the desert.",
+        "[face:angry]Centuries of it. Sand in my ears. Sand in my silks. Sand in places I won't name.",
+        "[face:tongue]And then you show up with a shovel. My hero. My sandy, sandy hero."
+      ],
+      "choices": [
+        {
+          "text": "Why was she angry?",
+          "set": {
+            "asked_master": 1
+          },
+          "reply": "alp_why"
+        },
+        {
+          "text": "I'll never bring sand near you.",
+          "bond": 2,
+          "reply": "alp_promise"
+        },
+        {
+          "text": "Hehe. Sand.",
+          "reply": "alp_laugh"
+        }
+      ]
+    },
+    {
+      "id": "alp_why",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]...I couldn't give her what she wished for.",
+        "[face:happy]Another day. Ask me when you know me better."
+      ]
+    },
+    {
+      "id": "alp_promise",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Oh. That's the most romantic thing anyone's ever said to me. Pathetic. I love it."
+    },
+    {
+      "id": "alp_laugh",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]Don't. Say. It."
+    },
+    {
+      "id": "about_wishes",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "Let me tell you the rules, so you don't waste a wish like my old masters did.",
+        "No wishing for more wishes. No wishing people back from the dead. No making someone love you.",
+        "[face:tongue]And no, before you ask, no wishing me out of the lamp. I tried. Rule one again."
+      ],
+      "choices": [
+        {
+          "text": "Why no love?",
+          "bond": 1,
+          "reply": "aw_love"
+        },
+        {
+          "text": "What CAN you do?",
+          "reply": "aw_can"
+        }
+      ]
+    },
+    {
+      "id": "aw_love",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Because it isn't love when I make it. It's just magic wearing love's clothes.",
+        "[face:happy]Real love you have to find the boring way. With effort. Ew."
+      ]
+    },
+    {
+      "id": "aw_can",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Gold, mostly. Piles of it. And a lot of things that aren't wishes at all, if you're nice to me."
+    },
+    {
+      "id": "about_cold_wish",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_lamp"
+      },
+      "text": [
+        "You asked why my last master buried me. Here's why.",
+        "Her name was Seret. A potter, in a city that's sand now. The winter the gates closed, she rubbed my lamp.",
+        "Everyone was cold that year. Not cold like snow. Cold like they forgot something.",
+        "She said, wish the warmth back. For everyone.",
+        "[w:10]So I reached for it. I reached everywhere.",
+        "[face:sad]And there was nothing to grab. It wasn't lost, {player}. It was taken. By a heart. A lonely one, at the edge of the world.",
+        "A wish can't undo what a heart did. [w:8]Only another heart can.",
+        "She cried, and she buried me. If you can't help anyone, she said, then sleep."
+      ],
+      "choices": [
+        {
+          "text": "It wasn't your fault.",
+          "bond": 2,
+          "reply": "acw_fault"
+        },
+        {
+          "text": "Then hearts can bring it back?",
+          "bond": 2,
+          "set": {
+            "asked_hearts": 1
+          },
+          "reply": "acw_hearts"
+        },
+        {
+          "text": "*Say nothing. Stay close.*",
+          "bond": 3,
+          "reply": "acw_quiet"
+        }
+      ]
+    },
+    {
+      "id": "acw_fault",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]I know. [w:8]I know that. I've had a thousand years to know it.",
+        "[face:happy]It helps to hear someone else say it, though."
+      ]
+    },
+    {
+      "id": "acw_hearts",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...You listen. Huh.",
+        "[face:happy]Yes. Maybe. Come back tomorrow, and I'll tell you what I learned under all that sand."
+      ]
+    },
+    {
+      "id": "acw_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She floats down until her shoulder is against yours, and stays there.*",
+        "[face:blush]Thank you. Silence is nicer when it's shared."
+      ]
+    },
+    {
+      "id": "about_lewd_heart",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_cold_wish",
+        "days_since": {
+          "about_cold_wish": 1
+        }
+      },
+      "text": [
+        "[face:happy]Sit. Today I teach you the most important thing I know. No giggling.",
+        "When someone trusts you all the way, really all the way, a little of the old warmth wakes up in them. A spark.",
+        "It comes out as something you can hold. Small. Glowing. Warm as a hand. A Lewd Heart.",
+        "The dragon queen took all the warmth there was. But she couldn't take those. They didn't exist yet.",
+        "[w:8]They're made fresh. Between two people. That's the only warmth left that's still growing."
+      ],
+      "choices": [
+        {
+          "text": "Like the glowing thing in my pack?",
+          "bond": 1,
+          "reply": "ae_jenny",
+          "when": {
+            "has": "goonercraft:lewd_heart_jenny"
+          }
+        },
+        {
+          "text": "What are they for?",
+          "reply": "ae_for"
+        },
+        {
+          "text": "Do genies have one?",
+          "bond": 2,
+          "reply": "ae_genie"
+        }
+      ]
+    },
+    {
+      "id": "ae_jenny",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Exactly like that. Someone likes you a lot. Every girl who comes to trust you all the way will give you hers. Keep every one.",
+      "next": "ae_end"
+    },
+    {
+      "id": "ae_for",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Patience, mortal. That's tomorrow's lesson.",
+      "next": "ae_end"
+    },
+    {
+      "id": "ae_genie",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]...Yes. Old, and very small, and very hard to get to.",
+        "[face:tongue]Not impossible though. Keep rubbing that lamp."
+      ],
+      "next": "ae_end"
+    },
+    {
+      "id": "ae_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "*She taps your chest, right over your heart, and smiles like she knows a secret.*",
+      "set": {
+        "knows_heart": 1
+      }
+    },
+    {
+      "id": "about_lighter",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_lewd_heart",
+        "days_since": {
+          "about_lewd_heart": 1
+        }
+      },
+      "text": [
+        "Lesson two. What the hearts are for.",
+        "The seal on the gates refuses fire. Every fire. Strike a plain flint and steel on a portal frame and the spark just dies, like it was never there.",
+        "Except one fire. Take a flint and steel. Then five Lewd Hearts, from five different people who chose you.",
+        "[face:happy]Jenny's. Ellie's. Amber's. Elliot's, Ellie's little brother. Luna's. Bia's. Mine, hihi, yes, mine. Any five, as long as they're all different.",
+        "Put them together and you make the Lewd Lighter. The one fire the queen's seal can't say no to.",
+        "[w:8]Five hearts, saying yes at once. No wish could ever do that."
+      ],
+      "story": "heard_lighter",
+      "choices": [
+        {
+          "text": "I'll gather them.",
+          "bond": 2,
+          "reply": "alt_gather"
+        },
+        {
+          "text": "Yours too?",
+          "bond": 1,
+          "reply": "alt_yours"
+        }
+      ]
+    },
+    {
+      "id": "alt_gather",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]I know you will. And I'll be right here, grinning, because I told you first."
+    },
+    {
+      "id": "alt_yours",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Mine too. You'll have to earn it, darling. [w:6]You're doing very well so far."
+    },
+    {
+      "id": "heart_seen",
+      "priority": 40,
+      "once": true,
+      "when": {
+        "not_said": "about_lewd_heart",
+        "has": "goonercraft:lewd_heart_jenny"
+      },
+      "text": [
+        "[face:surprised]Ooh. What's that glowing in your pack?",
+        "[face:happy]Oh. Oh my. Somebody trusts you, mortal. That's no small thing.",
+        "[face:flirty]Get to know me better and I'll tell you what it's for."
+      ]
+    },
+    {
+      "id": "heart_given",
+      "priority": 75,
+      "once": true,
+      "when": {
+        "bond_min": 4,
+        "has": "goonercraft:lewd_heart_allie"
+      },
+      "text": [
+        "[face:blush]There it is. Mine. You can feel it, right? A little warm, a little smug.",
+        "A thousand years old and it still works. Who knew.",
+        "[face:happy]Put it with the others. It likes company. So do I."
+      ]
+    },
+    {
+      "id": "hearts_five",
+      "priority": 76,
+      "once": true,
+      "when": {
+        "not_story": "seal_broken",
+        "hearts_min": 5,
+        "said": "about_lighter"
+      },
+      "text": [
+        "[face:surprised]Five hearts. Five! I can feel them from here, they're humming.",
+        "[face:happy]Flint and steel, {player}. Put it all together. Make the fire."
+      ],
+      "next": "hearts_go"
+    },
+    {
+      "id": "hearts_go",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush][w:8]Seret would have cried.",
+        "[face:tongue]Go, before I do."
+      ]
+    },
+    {
+      "id": "has_lighter",
+      "priority": 74,
+      "once": true,
+      "when": {
+        "not_story": "seal_broken",
+        "has": "goonercraft:lewd_lighter"
+      },
+      "text": [
+        "*She stares at the lighter in your hands for a long time.*",
+        "[face:sad]That's it. That's what I couldn't do.",
+        "[face:happy]Go light a portal, darling. Show the seal what five hearts look like."
+      ]
+    },
+    {
+      "id": "st_seal",
+      "priority": 70,
+      "once": true,
+      "when": {
+        "story": "seal_broken"
+      },
+      "text": [
+        "[face:surprised]I felt it. All the way in the lamp. Real fire, the old kind.",
+        "[face:happy]Five hearts said yes at once, and the seal had to listen.",
+        "[face:blush][w:8]A thousand years I've waited to see somebody undo it. And it was you."
+      ]
+    },
+    {
+      "id": "st_galath",
+      "priority": 70,
+      "once": true,
+      "when": {
+        "story": "galath_bound"
+      },
+      "text": [
+        "[face:tongue]The warden of the Nether, bound to a horn! Hihi.",
+        "Now SHE knows what it's like to live in something small and shiny.",
+        "[face:happy]Be nice to her. Take it from someone who knows. It's lonely in there."
+      ]
+    },
+    {
+      "id": "st_eyes",
+      "priority": 70,
+      "once": true,
+      "when": {
+        "story": "eyes_awakened"
+      },
+      "text": [
+        "[face:sad]The eyes can see again. You're going to her. The queen.",
+        "Remember what I told you. A wish can't undo what a heart did.",
+        "[face:happy][w:8]You're not bringing a wish. You're bringing a heart. Several."
+      ]
+    },
+    {
+      "id": "st_amalyth",
+      "priority": 71,
+      "once": true,
+      "when": {
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "*She bursts out of the lamp without being rubbed, which is supposed to be impossible.*",
+        "[face:surprised]It's back! I can feel it. Everywhere. Like the whole world just got its feet off the brass.",
+        "[face:happy]You didn't steal it back from her, did you? You gave her one. A heart of her own.",
+        "[face:blush][w:10]That's the only way it was ever going to work. I knew it under the sand. I just couldn't do it myself."
+      ]
+    },
+    {
+      "id": "about_us",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4
+      },
+      "text": [
+        "You know what I am now? Still a genie. Still ancient. Still fabulous.",
+        "[face:blush]But mostly yours. That's my favorite thing I've ever been."
+      ]
+    },
+    {
+      "id": "other_girl",
+      "priority": 40,
+      "when": {
+        "girl_nearby": "true",
+        "bond_min": 2
+      },
+      "text": "[face:flirty]Who's {other}? She can't grant wishes. I'm just saying. I can."
+    },
+    {
+      "id": "f_stranger",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "first_meeting": false
+      },
+      "text": [
+        "[face:happy]Mortal! You rubbed! I came! Isn't this fun?",
+        "What can a fabulous genie do for you, {nick}?"
+      ],
+      "choices": [
+        {
+          "text": "Just saying hi.",
+          "reply": "fs_hi"
+        },
+        {
+          "text": "Make me rich.",
+          "reply": "fs_rich"
+        }
+      ]
+    },
+    {
+      "id": "fs_hi",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Hi. Hihi. Hi. Nobody rubs a lamp to say hi. You're strange. I like it."
+    },
+    {
+      "id": "fs_rich",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Use your wish, then. It's right there in the menu. I'll even do a little snap."
+    },
+    {
+      "id": "f_rate",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "I rate wishes, you know. Out of ten.",
+        "A sultan once wished for a bigger mustache. Two out of ten. It was already huge.",
+        "[face:flirty]You haven't made a bad one yet. Keep it up."
+      ]
+    },
+    {
+      "id": "f_lampsong",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "I hummed in the lamp all night. The echo in there is fantastic.",
+        "[face:tongue]You'd think it's a choir. It's just me. A thousand years of practice."
+      ]
+    },
+    {
+      "id": "f_close",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3
+      },
+      "text": [
+        "*She floats over and settles in your lap like she owns it.*",
+        "[face:blush]I'm not a cat. I just like it here. Don't make it weird."
+      ]
+    },
+    {
+      "id": "c_nether",
+      "priority": 8,
+      "once": false,
+      "when": {
+        "dimension": "the_nether"
+      },
+      "text": [
+        "[face:surprised]Oh, it's warm here! Fake warm. Fire warm, not people warm.",
+        "[face:happy]No sand though. Nether gets eight out of ten."
+      ]
+    },
+    {
+      "id": "c_end",
+      "priority": 8,
+      "once": false,
+      "when": {
+        "dimension": "the_end"
+      },
+      "text": [
+        "[face:sad]This is where it all went. I can feel how lonely it is.",
+        "[w:8]Stay close, {player}. Even genies get scared."
+      ]
+    },
+    {
+      "id": "out_1",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "talks_min": 6
+      },
+      "text": [
+        "[face:happy]Okay, I'm out of stories. Me! Out of stories! A thousand years and you used them all up.",
+        "[face:flirty]Sit with me anyway."
+      ]
+    },
+    {
+      "id": "a_clock",
+      "ambient": true,
+      "once": false,
+      "priority": 42,
+      "when": {
+        "holding": "clock",
+        "kind": "any"
+      },
+      "text": "Tick, tick. You carry a clock around now? Romantic. I'm counting too, you know."
+    },
+    {
+      "id": "about_masters",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "choices": [
+        {
+          "text": "What do I get?",
+          "set": {
+            "rated_ask": 1
+          },
+          "reply": "ams_me"
+        },
+        {
+          "text": "Thirty one?",
+          "reply": "ams_count"
+        }
+      ],
+      "text": [
+        "I've had thirty one masters. I rate them. Obviously.",
+        "Best one: a goat herder who wished for his goats to be happy. Ten out of ten. The goats were ecstatic.",
+        "Worst one: a king who wished for a bigger kingdom. Then a bigger one. Then the sea. Two out of ten. The sea did not appreciate it."
+      ]
+    },
+    {
+      "id": "ams_me",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Ungraded. You haven't wished for anything stupid yet. It's very unsettling, mortal."
+    },
+    {
+      "id": "ams_count",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Thirty two, if you count the raccoon. I don't count the raccoon."
+    },
+    {
+      "id": "f_inventions",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Mortals invented so much while I was buried. Clocks! Lanterns! Bread with seeds in it!",
+        "[face:angry]And sand is still here. A thousand years of progress and nobody fixed sand."
+      ]
+    },
+    {
+      "id": "f_dance",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "I used to dance, you know. Before the lamp. In the market square, on feast days, for coins and oranges.",
+        "[face:flirty]I'm still very good. There's just no room in a lamp to prove it. Clear some space sometime, mortal."
+      ]
+    },
+    {
+      "id": "f_purple",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "quest": {
+          "goonercraft:allie_carpet": "done"
+        }
+      },
+      "text": [
+        "I lay on the carpet you brought me for three hours yesterday.",
+        "[face:happy]It's so purple in there now. My cushions are jealous. I told them to grow up."
+      ]
+    },
+    {
+      "id": "about_seret",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_cold_wish",
+        "days_since": {
+          "about_cold_wish": 2
+        }
+      },
+      "choices": [
+        {
+          "text": "She was lucky to have you.",
+          "bond": 2,
+          "reply": "ase_lucky"
+        },
+        {
+          "text": "Can I see the cup?",
+          "reply": "ase_cup"
+        }
+      ],
+      "text": [
+        "I want to tell you something nice about Seret. I only ever tell the sad part.",
+        "She was the only master who asked my name before her first wish. Until you.",
+        "[face:happy]She painted me a cup. Tiny, blue, with a little lamp on it, and a little me on the lamp. Very badly. My nose was a dot.",
+        "It's still in the lamp. A cup in a lamp. I drink my tea from it and think of her.",
+        "[face:sad][w:8]I'm not angry she buried me. She asked for warmth for the whole world and got a genie who could only say no. I'd have buried me too."
+      ]
+    },
+    {
+      "id": "ase_lucky",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Hm. Nobody has ever said it that way round. A thousand years, and you keep finding new things to say."
+    },
+    {
+      "id": "ase_cup",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She dives into the lamp and comes back holding a chipped blue cup in both hands, like a bird.*",
+        "[face:happy]See? The dot. [w:6]It's a very good dot."
+      ]
+    },
+    {
+      "id": "about_origin",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3,
+        "said": "about_seret"
+      },
+      "choices": [
+        {
+          "text": "Do you hate her?",
+          "reply": "aor_hate"
+        },
+        {
+          "text": "*Hold her hand.*",
+          "bond": 3,
+          "reply": "aor_hand"
+        }
+      ],
+      "text": [
+        "Sit. No sparkle today.",
+        "I wasn't always a genie. I was a woman once, a plain one. My father made lamps, in a city called Merrowan, by a river that's sand now.",
+        "One evening I was polishing a very old lamp in his shop, and someone inside it said, make a wish.",
+        "I was twenty. I wished to be wanted. By everyone. Forever.",
+        "[face:sad]The genie inside smiled and said, granted. Then she stepped out of the lamp, and I was in it.",
+        "[w:10]I've been wanted ever since. For gold. For crowns. For goats. [w:8]Never once for me.",
+        "[w:8]Until you."
+      ]
+    },
+    {
+      "id": "aor_hate",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]I did. For a century or so.",
+        "Then I understood her. Waiting that long for someone to want you, and not the wishes... [w:8]She waited longer than I have. I hope she found somebody."
+      ]
+    },
+    {
+      "id": "aor_hand",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*Her hand is warm and very real, and it shakes a little.*",
+        "[face:blush]Nobody has held my hand since Merrowan. [w:8]Don't let go yet."
+      ]
+    },
+    {
+      "id": "about_name",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "said": "about_origin"
+      },
+      "choices": [
+        {
+          "text": "Alinor.",
+          "bond": 3,
+          "set": {
+            "said_name": 1
+          },
+          "reply": "anm_say"
+        },
+        {
+          "text": "I like Allie.",
+          "bond": 2,
+          "reply": "anm_allie"
+        }
+      ],
+      "text": [
+        "Can I tell you a secret? The last one. I promise. Probably.",
+        "Allie isn't my whole name. It's just what was left of it after the first hundred years.",
+        "My name was Alinor. Alinor of Merrowan, the lampmaker's daughter. Nobody has said it out loud in a thousand years.",
+        "[face:blush][w:8]Would you say it? Just once."
+      ]
+    },
+    {
+      "id": "anm_say",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She closes her eyes when you say it, like someone hearing a song from home.*",
+        "[face:blush]...Huh. It still fits. [w:8]Keep it. You're the only one allowed to use it. Only sometimes. Hihi."
+      ]
+    },
+    {
+      "id": "anm_allie",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]So do I. Allie is the one you dug out of the sand.",
+        "[face:blush]But now somebody knows the other one too. That's enough."
+      ]
+    },
+    {
+      "id": "rated_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "flag": {
+          "rated_ask": 1
+        }
+      },
+      "text": [
+        "I graded you. Don't look. [w:8]Fine, look.",
+        "[face:blush]Eleven out of ten. I know. The scale doesn't go that high. A thousand years I've had that scale, and you broke it."
+      ]
+    },
+    {
+      "id": "near_jenny",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "jenny"
+      },
+      "text": [
+        "[face:surprised]You! You're the one who told him where my lamp was!",
+        "[face:blush]...Thank you. I owe you a wish. Or a cactus. Your choice, hihi."
+      ]
+    },
+    {
+      "id": "near_ellie",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "ellie"
+      },
+      "text": [
+        "Tall, dark and gloomy! Finally, someone who dresses for my century.",
+        "[face:happy]Black lace was very big in Merrowan, darling. You'd have had suitors lined up to the river."
+      ]
+    },
+    {
+      "id": "near_luna",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "luna"
+      },
+      "text": [
+        "[face:angry]Cat. You live next to a BEACH.",
+        "[face:tongue]I respect you. I will never visit you. But I respect you."
+      ]
+    },
+    {
+      "id": "near_bia",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "bia"
+      },
+      "text": [
+        "Oh, a sheep! Soft, quiet, not a grain of sand on her. Ten out of ten.",
+        "[face:happy]Hi, little cloud. You don't have to talk. I'll talk for both of us. I'm famous for it."
+      ]
+    },
+    {
+      "id": "near_kobold",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "kobold"
+      },
+      "text": "[face:angry]A kobold. You dig, don't you? Promise me you'll never dig up anything of mine again. Unless he asks. Then fine."
+    },
+    {
+      "id": "near_galath",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "galath"
+      },
+      "text": [
+        "Horn girl! How's the new apartment? Small? Shiny? Can't leave when you like?",
+        "[face:sad]...It gets better. Find someone who takes you out of the pocket. Not for wishes. For walks."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "order": 0,
+  "start": "suck",
+  "steps": {
+    "suck": {
+      "action": "SUCKBLOWJOB",
+      "animation": "animation.slime.blowjobsuck",
+      "loop": true,
+      "shift": "thrust",
+      "finish": "cum"
+    },
+    "thrust": {
+      "action": "THRUSTBLOWJOB",
+      "animation": "animation.slime.blowjobthrust",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "CUMBLOWJOB",
+      "animation": "animation.slime.blowjobcum",
+      "last": true
+    }
+  },
+  "markers": {
+    "sexUiOn": [
+      {
+        "horny_meter": "show"
+      }
+    ],
+    "bjiMSG11": [
+      {
+        "sound": "minecraft:entity.slime.squish",
+        "volume": 0.5,
+        "horny": 0.02
+      }
+    ],
+    "bjiMSG12": [
+      {
+        "sound": "minecraft:entity.slime.jump",
+        "volume": 0.5,
+        "chance": 0.2
+      },
+      {
+        "sound": "minecraft:entity.slime.squish",
+        "volume": 0.5,
+        "horny": 0.02
+      }
+    ],
+    "bjtMSG1": [
+      {
+        "sound": "minecraft:block.slime_block.hit"
+      },
+      {
+        "sound": "minecraft:entity.slime.death",
+        "horny": 0.04
+      }
+    ],
+    "bjtReady": [
+      {
+        "restart_if_jumping": true
+      }
+    ],
+    "bjtDone": [
+      {
+        "goto": "suck"
+      }
+    ],
+    "bjcMSG1": [
+      {
+        "sound": "minecraft:entity.slime.jump"
+      }
+    ],
+    "bjcMSG2": [
+      {
+        "sound": "minecraft:entity.slime.jump",
+        "horny_meter": "hide"
+      }
+    ],
+    "bjcBlackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "bjcDone": [
+      {
+        "end": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "order": 4,
+  "start": "lick",
+  "partner": "manglelie",
+  "steps": {
+    "lick": {"action": "PUSSY_LICKING", "animation": "animation.galath.pussy_licking", "intro": "animation.galath.pussy_licking_forward", "intro_from": ["sit"], "loop": true, "next": "sit"},
+    "sit": {"action": "MASTERBATE_SITTING", "animation": "animation.galath.masterbating_sitting", "intro": "animation.galath.pussy_licking_back", "loop": true, "next": "sit_cum"},
+    "sit_cum": {"action": "MASTERBATE_SITTING_CUM", "animation": "animation.galath.masterbating_sitting_cum", "loop": true, "last": true, "exit": true}
+  },
+  "markers": {
+    "orgasm": [{"sound": "goonercraft:girls.galath.orgasm"}]
+  }
+}

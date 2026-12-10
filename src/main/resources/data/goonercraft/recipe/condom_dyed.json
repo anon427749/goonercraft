@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_dye",
+  "dye": "#minecraft:dyes",
+  "group": "dyed_condom",
+  "result": {
+    "id": "goonercraft:condom"
+  },
+  "target": "goonercraft:condom"
+}

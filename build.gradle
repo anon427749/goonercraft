@@ -1,0 +1,155 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+repositories {
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content { includeGroup 'com.geckolib' }
+    }
+}
+
+// The dev tests and the dev bridge (src/dev/java: porttest, DevBridge, DevProbe): compiled against main, on the dev
+// runs' classpath (main's runtimeOnly below), never in the jar (the jar holds main's output only). Production code
+// never names them: they install themselves (porttest.DevSetup) through util.DevHooks. Declared before neoForge {}
+// (its mods block names it).
+sourceSets {
+    dev {
+        java.srcDir 'src/dev/java'
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // tools/run_client.ps1: -PportQuickPlay=<world> loads that singleplayer world straight away
+            if (project.hasProperty('portQuickPlay')) {
+                programArguments.addAll('--quickPlaySingleplayer', project.property('portQuickPlay').toString())
+            }
+            // multiplayer testing: -PportUser=<name> plays offline as that name, -PportJoin=<host:port> joins that server
+            if (project.hasProperty('portUser')) {
+                programArguments.addAll('--username', project.property('portUser').toString())
+            }
+            if (project.hasProperty('portJoin')) {
+                programArguments.addAll('--quickPlayMultiplayer', project.property('portJoin').toString())
+            }
+            // tools/run_client.ps1: -PportGameDir=<folder> runs a test client in its own game folder (parallel slots)
+            if (project.hasProperty('portGameDir')) {
+                gameDirectory = project.file(project.property('portGameDir').toString())
+                // a test client: the dev bridge (src/dev/java .../porttest/DevBridge, tools/dev.ps1) listens on localhost
+                systemProperty 'goonercraft.devbridge', 'true'
+            }
+            // hot swap (tools/hotswap): changed classes go into the running game, no restart for method-body changes
+            // the newest agent jar (a rebuilt one gets a new name: running clients keep the old one locked)
+            def hotswap = project.file('tools/hotswap').listFiles()?.findAll { it.name.startsWith('hotswap-agent') && it.name.endsWith('.jar') }?.max { it.lastModified() }
+            // it watches the main classes and the dev source set's (tools/dev.ps1 compiles both with javac)
+            if (hotswap != null) {
+                jvmArgument "-javaagent:${hotswap.absolutePath}=${project.file('build/classes/java/main').absolutePath}${File.pathSeparator}${project.file('build/classes/java/dev').absolutePath}"
+            }
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // multiplayer testing: -PportServerDir=<folder> runs the server in its own folder
+            if (project.hasProperty('portServerDir')) {
+                gameDirectory = project.file(project.property('portServerDir').toString())
+            }
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+            // the dev tests and bridge belong to the mod in dev runs (their @EventBusSubscriber is found); never in the jar
+            sourceSet(sourceSets.dev)
+        }
+    }
+}
+
+// Test clients on a JetBrains Runtime (in ~/.jdks) when there is one: with enhanced class redefinition the hot swap
+// agent also swaps changed class shapes (new methods / fields / lambdas), not only method bodies.
+def jbrHome = new File(System.getProperty('user.home'), '.jdks').listFiles()?.find { it.name.startsWith('jbr-25') && new File(it, 'bin/java.exe').exists() }
+if (jbrHome != null) {
+    tasks.matching { it.name == 'runClient' }.configureEach {
+        javaLauncher = javaToolchains.launcherFor {
+            languageVersion = JavaLanguageVersion.of(25)
+            vendor = JvmVendorSpec.JETBRAINS
+        }
+        jvmArgs '-XX:+AllowEnhancedClassRedefinition'
+    }
+}
+
+// The owner's RAR library isn't public. If its jar is in libs/, it's compiled against and bundled (jar-in-jar);
+// otherwise compile-only stubs of its API are used and .rar packs report an error at runtime (ZIP still works).
+def rarJars = fileTree(dir: 'libs', include: '*.jar')
+sourceSets {
+    portStubs {
+        java.srcDir 'stubs/java'
+    }
+}
+
+dependencies {
+    implementation "com.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
+    // the dev source set on the runs' classpath (runClient, runServer, game tests); not packaged: jar = main output
+    runtimeOnly sourceSets.dev.output
+    if (rarJars.isEmpty()) {
+        compileOnly sourceSets.portStubs.output
+    } else {
+        implementation rarJars
+        jarJar rarJars
+    }
+}
+
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            geckolib_version       : geckolib_version,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.register('writeClasspath') {
+    def out = file('tools/classpath.txt')
+    def cp = sourceSets.main.compileClasspath
+    doLast { out.text = cp.files.collect { it.absolutePath }.join(File.pathSeparator) }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '100000']
+}

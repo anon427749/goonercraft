@@ -1,0 +1,258 @@
+{
+	"menu": "action.names.doggy",
+	"order": 2,
+	"start": "lie",
+	"dialogue": "amber.dialogue.",
+	"steps": {
+		"lie": {
+			"action": "STARTDOGGY",
+			"animation": "animation.amber.doggygoonbed",
+			"next": "wait"
+		},
+		"wait": {
+			"action": "WAITDOGGY",
+			"animation": "animation.amber.doggywait",
+			"loop": true,
+			"next": "start"
+		},
+		"start": {
+			"action": "DOGGYSTART",
+			"animation": "animation.amber.doggystart"
+		},
+		"slow": {
+			"action": "DOGGYSLOW",
+			"animation": "animation.amber.doggyslow",
+			"loop": true,
+			"shift": "fast",
+			"finish": "cum"
+		},
+		"fast": {
+			"action": "DOGGYFAST",
+			"animation": "animation.amber.doggyfast",
+			"loop": true,
+			"finish": "cum"
+		},
+		"cum": {
+			"action": "DOGGYCUM",
+			"animation": "animation.amber.doggycum",
+			"last": true
+		}
+	},
+	"markers": {
+		"doggyGoOnBedMSG1": [
+			{
+				"sound": "goonercraft:misc.bedrustle#0",
+				"camera": "girl"
+			}
+		],
+		"doggyGoOnBedMSG2": [
+			{
+				"say": "doggytext1",
+				"sound": "goonercraft:girls.jenny.lightbreathing#9"
+			}
+		],
+		"doggyGoOnBedMSG3": [
+			{
+				"say": "doggytext2",
+				"sound": "goonercraft:girls.jenny.giggle#0"
+			}
+		],
+		"doggyGoOnBedMSG4": [
+			{
+				"sound": "goonercraft:misc.slap#0",
+				"volume": 0.75
+			}
+		],
+		"doggyGoOnBedDone": [
+			{
+				"goto": "wait"
+			}
+		],
+		"doggystartMSG1": [
+			{
+				"sound": "goonercraft:misc.touch#0"
+			}
+		],
+		"doggystartMSG2": [
+			{
+				"sound": "goonercraft:misc.touch#1"
+			}
+		],
+		"doggystartMSG3": [
+			{
+				"sound": "goonercraft:misc.bedrustle#1",
+				"volume": 0.5
+			}
+		],
+		"doggystartMSG4": [
+			{
+				"sound": "goonercraft:misc.smallinserts",
+				"say": "doggytext3"
+			},
+			{
+				"sound": "goonercraft:girls.jenny.mmm#1",
+				"horny_meter": "reset"
+			}
+		],
+		"doggystartMSG5": [
+			{
+				"sound": "goonercraft:misc.pounding",
+				"volume": 0.33
+			},
+			{
+				"sound": "goonercraft:girls.jenny.moan"
+			}
+		],
+		"doggystartDone": [
+			{
+				"goto": "slow",
+				"horny_meter": "show"
+			}
+		],
+		"doggyslowMSG1": [
+			{
+				"sound": "goonercraft:misc.pounding",
+				"volume": 0.33,
+				"horny": 0.00666
+			},
+			{
+				"one_of": [
+					{
+						"sound": "goonercraft:girls.jenny.mmm",
+						"weight": 1
+					},
+					{
+						"sound": "goonercraft:girls.jenny.moan",
+						"weight": 1
+					},
+					{
+						"sound": "goonercraft:girls.jenny.heavybreathing",
+						"weight": 6
+					}
+				]
+			}
+		],
+		"doggyslowMSG2": [
+			{
+				"sound": "goonercraft:girls.jenny.lightbreathing",
+				"volume": 0.5
+			}
+		],
+		"doggyfastReady": [
+			{
+				"restart_if_jumping": true
+			}
+		],
+		"doggyfastMSG1": [
+			{
+				"sound": "goonercraft:misc.pounding",
+				"volume": 0.75,
+				"horny": 0.02,
+				"say": "doggytext4"
+			},
+			{
+				"one_of": [
+					{
+						"sound": "goonercraft:girls.jenny.moan",
+						"weight": 1
+					},
+					{
+						"sound": "goonercraft:girls.jenny.heavybreathing",
+						"weight": 1
+					},
+					{
+						"sound": "goonercraft:girls.jenny.ahh",
+						"weight": 2
+					}
+				]
+			}
+		],
+		"doggyfastDone": [
+			{
+				"goto": "slow"
+			}
+		],
+		"doggycumMSG1": [
+			{
+				"sound": "goonercraft:misc.cuminflation#0",
+				"volume": 2.0
+			},
+			{
+				"sound": "goonercraft:misc.pounding",
+				"volume": 2.0
+			},
+			{
+				"sound": "goonercraft:girls.jenny.moan"
+			}
+		],
+		"doggycumMSG2": [
+			{
+				"sound": "goonercraft:girls.jenny.heavybreathing#4",
+				"say": "doggytext5"
+			}
+		],
+		"doggycumMSG3": [
+			{
+				"sound": "goonercraft:girls.jenny.heavybreathing#5"
+			}
+		],
+		"doggycumMSG4": [
+			{
+				"sound": "goonercraft:girls.jenny.heavybreathing#6"
+			}
+		],
+		"doggycumMSG5": [
+			{
+				"sound": "goonercraft:girls.jenny.heavybreathing#7"
+			}
+		],
+		"doggyCumDone": [
+			{
+				"end": true
+			}
+		],
+		"sexUiOn": [
+			{
+				"horny_meter": "show"
+			}
+		],
+		"bjcBlackScreen": [
+			{
+				"black_screen": true
+			}
+		]
+	},
+	"xray": {
+		"position": "doggy",
+		"sync": "model",
+		"steps": {
+			"start": "start",
+			"slow": "slow",
+			"fast": "fast",
+			"cum": "finish"
+		},
+		"thrust": []
+	},
+	"undress": true,
+	"bed": true,
+	"partner_walks": {
+		"wait": "wait",
+		"then": "start",
+		"distance": 3.0,
+		"glide": [
+			0.0,
+			0.57,
+			0.89,
+			0.0
+		],
+		"glide_ticks": 30
+	},
+	"partner_pose": [
+		0.0,
+		0.57,
+		0.89,
+		0.0,
+		60.0
+	],
+	"vaginal": true
+}

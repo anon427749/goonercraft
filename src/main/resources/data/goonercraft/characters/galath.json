@@ -1,0 +1,13 @@
+{
+  "name": "Galath",
+  "animation_group": "galath",
+  "index": {
+    "description": "character.galath.description",
+    "location": "character.galath.location",
+    "chapter": 2,
+    "boss": true
+  },
+  "babies": true,
+  "fertility": 0.1,
+  "deep": true
+}

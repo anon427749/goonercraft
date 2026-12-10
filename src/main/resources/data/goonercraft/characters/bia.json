@@ -1,0 +1,26 @@
+{
+  "name": "Bia",
+  "animation_group": "bia",
+  "index": {
+    "order": 4,
+    "description": "character.bia.description",
+    "location": "character.bia.location",
+    "chapter": 1
+  },
+  "babies": true,
+  "fertility": 0.3,
+  "services": {
+    "goonercraft:bia/anal": {
+      "price": {
+        "item": "minecraft:gold_ingot",
+        "count": 4
+      }
+    },
+    "goonercraft:bia/doggy": {
+      "price": {
+        "item": "minecraft:diamond",
+        "count": 2
+      }
+    }
+  }
+}

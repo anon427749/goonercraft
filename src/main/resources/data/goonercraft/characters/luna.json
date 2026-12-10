@@ -1,0 +1,26 @@
+{
+  "name": "Luna",
+  "animation_group": "cat",
+  "index": {
+    "order": 2,
+    "description": "character.luna.description",
+    "location": "character.luna.location",
+    "chapter": 1
+  },
+  "services": {
+    "goonercraft:luna/sex": {
+      "price": {
+        "item": "minecraft:cod",
+        "count": 6
+      }
+    },
+    "goonercraft:luna/touch_boobs": {
+      "price": {
+        "item": "minecraft:salmon",
+        "count": 2
+      }
+    }
+  },
+  "babies": false,
+  "fertility": 0.3
+}

@@ -1,0 +1,339 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bread",
+          "weight": 10,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:apple",
+          "weight": 10,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "weight": 6,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:string",
+          "weight": 5,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 4
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:slime_ball",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cookie",
+          "weight": 4,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 4
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "goonercraft:condom",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": "Jenny's diary",
+                "author": "Jenny",
+                "pages": [
+                  [
+                    "",
+                    {
+                      "text": "Day 3.\n\nA traveller came by and asked me about \"protection\". I blushed so hard. But I know how they're made! "
+                    },
+                    {
+                      "text": "Two string with a slimeball in the middle, all in one row.",
+                      "color": "dark_red"
+                    }
+                  ],
+                  [
+                    "",
+                    {
+                      "text": "If the slimes are hiding, a "
+                    },
+                    {
+                      "text": "rabbit hide",
+                      "color": "dark_red"
+                    },
+                    {
+                      "text": " in the middle works too. Mom always said a careful girl is a happy girl.\n\nI keep a few, just in case. "
+                    },
+                    {
+                      "text": "Just in case of WHAT, Jenny?!",
+                      "color": "dark_purple",
+                      "italic": true
+                    }
+                  ]
+                ]
+              },
+              "minecraft:custom_data": {
+                "goonercraft:recipe_preview": [
+                  {
+                    "page": 0,
+                    "kind": "crafting",
+                    "grid": [
+                      "",
+                      "",
+                      "",
+                      "minecraft:string",
+                      "minecraft:slime_ball",
+                      "minecraft:string",
+                      "",
+                      "",
+                      ""
+                    ],
+                    "result": "goonercraft:condom"
+                  },
+                  {
+                    "page": 1,
+                    "kind": "crafting",
+                    "grid": [
+                      "",
+                      "",
+                      "",
+                      "minecraft:string",
+                      "minecraft:rabbit_hide",
+                      "minecraft:string",
+                      "",
+                      "",
+                      ""
+                    ],
+                    "result": "goonercraft:condom"
+                  }
+                ]
+              }
+            }
+          },
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": "Ellie's secret",
+                "author": "Jenny",
+                "pages": [
+                  [
+                    "",
+                    {
+                      "text": "Ellie told me a secret today and made me swear not to write it down. So I'm writing it down.\n\n"
+                    },
+                    {
+                      "text": "A plain mundane potion",
+                      "color": "dark_blue"
+                    },
+                    {
+                      "text": " in the brewing stand, and "
+                    },
+                    {
+                      "text": "a condom that was used twice",
+                      "color": "dark_red"
+                    },
+                    {
+                      "text": " as the ingredient."
+                    }
+                  ],
+                  [
+                    "",
+                    {
+                      "text": "She says it makes anyone feel very... "
+                    },
+                    {
+                      "text": "warm",
+                      "color": "dark_purple"
+                    },
+                    {
+                      "text": ". I asked how she found out. She just laughed and patted my head.\n\nI will NEVER try it.\n\n"
+                    },
+                    {
+                      "text": "(Maybe once.)",
+                      "color": "dark_gray",
+                      "italic": true
+                    }
+                  ]
+                ]
+              },
+              "minecraft:custom_data": {
+                "goonercraft:recipe_preview": [
+                  {
+                    "page": 0,
+                    "kind": "brewing",
+                    "reagent": "goonercraft:condom[goonercraft:condom_fills=2]",
+                    "input": "minecraft:potion[minecraft:potion_contents={potion:\"minecraft:mundane\"}]",
+                    "result": "minecraft:potion[minecraft:potion_contents={potion:\"goonercraft:horny_potion\"}]"
+                  }
+                ]
+              }
+            }
+          },
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": "Old stories",
+                "author": "Jenny",
+                "pages": [
+                  [
+                    "",
+                    {
+                      "text": "Grandpa used to tell me about a "
+                    },
+                    {
+                      "text": "golden lamp",
+                      "color": "gold"
+                    },
+                    {
+                      "text": ", buried deep under a "
+                    },
+                    {
+                      "text": "temple in the desert",
+                      "color": "dark_blue"
+                    },
+                    {
+                      "text": ", guarded by traps.\n\nHe said if you rub it, a girl comes out and grants "
+                    },
+                    {
+                      "text": "three wishes",
+                      "color": "dark_purple"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ],
+                  [
+                    "",
+                    {
+                      "text": "I think he made it up. But sometimes at night I wonder what I would wish for.\n\n"
+                    },
+                    {
+                      "text": "Probably someone to come home to.",
+                      "color": "dark_gray",
+                      "italic": true
+                    }
+                  ]
+                ]
+              }
+            }
+          },
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": "Lonely nights",
+                "author": "Jenny",
+                "pages": [
+                  [
+                    "",
+                    {
+                      "text": "It's dark again. The "
+                    },
+                    {
+                      "text": "zombies",
+                      "color": "dark_green"
+                    },
+                    {
+                      "text": " groan outside, so I stay in and keep the door shut.\n\nI wish someone would knock. Someone nice. Someone who doesn't moan and want to eat me."
+                    }
+                  ],
+                  [
+                    "",
+                    {
+                      "text": "...Okay, maybe someone who moans a little.",
+                      "color": "dark_purple",
+                      "italic": true
+                    }
+                  ]
+                ]
+              }
+            }
+          },
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "goonercraft:chests/recipe_notes"
+        }
+      ]
+    }
+  ]
+}

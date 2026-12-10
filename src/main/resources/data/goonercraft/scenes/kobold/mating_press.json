@@ -1,0 +1,124 @@
+{
+  "vaginal": true,
+  "menu": "action.names.matingpress",
+  "order": 2,
+  "start": "start",
+  "dialogue": "kobold.dialogue.",
+  "xray": {"position": "missionary", "steps": {"start": "start", "soft": "slow", "hard": "fast", "cum": "finish"}, "thrust": ["pounding"]},
+  "steps": {
+    "start": {
+      "action": "MATING_PRESS_START",
+      "animation": "animation.kobold.mating_press_start"
+    },
+    "soft": {
+      "action": "MATING_PRESS_SOFT",
+      "animation": "animation.kobold.mating_press_soft",
+      "loop": true,
+      "finish": "cum"
+    },
+    "hard": {
+      "action": "MATING_PRESS_HARD",
+      "animation": "animation.kobold.mating_press_hard",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "MATING_PRESS_CUM",
+      "animation": "animation.kobold.mating_press_cum",
+      "last": true
+    }
+  },
+  "markers": {
+    "pounding": [
+      {
+        "sound": "goonercraft:misc.pounding"
+      }
+    ],
+    "orgasm": [
+      {
+        "sound": "goonercraft:girls.kobold.orgasm"
+      }
+    ],
+    "breath": [
+      {
+        "sound": "goonercraft:girls.kobold.lightbreathing",
+        "volume": 0.5
+      }
+    ],
+    "blackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "matingCam": [{"say": "matingtext1"}, 
+      {
+        "hook": "mating_camera"
+      }
+    ],
+    "mating_press_startDone": [
+      {
+        "horny_meter": "show"
+      },
+      {
+        "goto": "soft",
+        "partner_only": true
+      }
+    ],
+    "mating_press_softReady": [{"say": "matingtext2"}, 
+      {
+        "horny": 0.04
+      },
+      {
+        "goto": "hard",
+        "if_jumping": true
+      }
+    ],
+    "moanMating": [
+      {
+        "sound": "goonercraft:girls.kobold.moan",
+        "chance": 0.33
+      }
+    ],
+    "mating_press_hardReady": [{"say": "matingtext3"}, 
+      {
+        "horny": 0.04,
+        "restart_if_jumping": true
+      }
+    ],
+    "mating_press_hardDone": [
+      {
+        "goto": "soft",
+        "partner_only": true
+      }
+    ],
+    "mating_cum_cam": [{"say": "matingtext4"}, 
+      {
+        "hook": "mating_cum_camera"
+      }
+    ],
+    "cumLoud": [
+      {
+        "sound": "goonercraft:misc.smallinserts",
+        "volume": 3.0
+      }
+    ],
+    "renderEgg": [
+      {
+        "hook": "show_egg",
+        "sound": "goonercraft:misc.plob",
+        "volume": 0.5
+      }
+    ],
+    "cumMsg": [
+      {
+        "say": "satisfying",
+        "sound": "goonercraft:girls.kobold.sad#0"
+      }
+    ],
+    "mating_press_cumDone": [
+      {
+        "end": true
+      }
+    ]
+  }
+}

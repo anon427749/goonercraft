@@ -1,0 +1,73 @@
+{
+ "girl": "bia",
+ "position": "doggywarden",
+ "hole": "vaginal",
+ "frameW": 96,
+ "frameH": 166,
+ "actions": {
+  "start": {
+   "bare": {
+    "file": "bia_doggywarden_vaginal_start_bare.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  },
+  "slow": {
+   "bare": {
+    "file": "bia_doggywarden_vaginal_slow_bare.png",
+    "frames": 24,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "fast": {
+   "bare": {
+    "file": "bia_doggywarden_vaginal_fast_bare.png",
+    "frames": 24,
+    "fps": 57.1429,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "finish": {
+   "bare": {
+    "file": "bia_doggywarden_vaginal_finish_bare.png",
+    "frames": 123,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   }
+  },
+  "pullout": {
+   "bare": {
+    "file": "bia_doggywarden_vaginal_pullout_bare.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  }
+ },
+ "action_map": {
+  "PRONE_DOGGY_INTRO": "start",
+  "PRONE_DOGGY_INSERT": "start",
+  "PRONE_DOGGY_SOFT": "slow",
+  "PRONE_DOGGY_HARD": "fast",
+  "PRONE_DOGGY_CUM": "finish"
+ },
+ "after_finish": "pullout",
+ "warden": true
+}

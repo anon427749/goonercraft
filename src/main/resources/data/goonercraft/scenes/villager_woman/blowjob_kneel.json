@@ -1,0 +1,152 @@
+{
+  "menu": "action.names.pack.blowjob_kneel",
+  "order": 21,
+  "start": "sit",
+  "undress": true,
+  "partner_pose": [
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    55.0
+  ],
+  "dialogue": "villager_woman.dialogue.",
+  "steps": {
+    "sit": {
+      "action": "SITDOWN",
+      "animation": "animation.villager.blowjob_kneel_v2_down"
+    },
+    "intro": {
+      "action": "PRONE_DOGGY_INTRO",
+      "animation": "animation.villager.blowjob_kneel_v2_intro",
+      "loop": true,
+      "shift": "insert"
+    },
+    "insert": {
+      "action": "PRONE_DOGGY_INSERT",
+      "animation": "animation.villager.blowjob_kneel_v2_insert",
+      "loop": true
+    },
+    "soft": {
+      "action": "PRONE_DOGGY_SOFT",
+      "animation": "animation.villager.blowjob_kneel_v2_soft",
+      "loop": true,
+      "finish": "cum"
+    },
+    "hard": {
+      "action": "PRONE_DOGGY_HARD",
+      "animation": "animation.villager.blowjob_kneel_v2_hard1",
+      "variants": [
+        "animation.villager.blowjob_kneel_v2_hard1",
+        "animation.villager.blowjob_kneel_v2_hard2",
+        "animation.villager.blowjob_kneel_v2_hard3"
+      ],
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "PRONE_DOGGY_CUM",
+      "animation": "animation.villager.blowjob_kneel_v2_cum",
+      "last": true
+    },
+    "grab": {
+      "action": "HUGSELECTED",
+      "animation": "animation.villager.blowjob_kneel_v2_grab"
+    }
+  },
+  "markers": {
+    "sitdownMSG1": [
+      {
+        "say": "comehere",
+        "sound": "goonercraft:voice.villager_woman.breath"
+      }
+    ],
+    "sitdownDone": [
+      {
+        "goto": "intro"
+      }
+    ],
+    "openSexUI": [
+      {
+        "horny_meter": "show"
+      }
+    ],
+    "slide": [
+      {
+        "sound": "goonercraft:sfx.stroke",
+        "horny": 0.005
+      }
+    ],
+    "pound": [
+      {
+        "sound": "goonercraft:sfx.stroke"
+      }
+    ],
+    "doggyMoan": [
+      {
+        "horny": 0.04,
+        "one_of": [
+          {
+            "sound": "goonercraft:voice.villager_woman.moan"
+          },
+          {
+            "sound": "goonercraft:voice.villager_woman.mmm"
+          }
+        ]
+      },
+      {
+        "goto": "soft",
+        "in_step": "insert"
+      }
+    ],
+    "doggySwitch": [
+      {
+        "goto": "grab",
+        "if_jumping": true
+      }
+    ],
+    "doggyReset": [
+      {
+        "restart_if_jumping": true
+      },
+      {
+        "reroll": true,
+        "if_jumping": true
+      }
+    ],
+    "cum": [
+      {
+        "sound": "goonercraft:sfx.splurt"
+      }
+    ],
+    "orgasm1": [
+      {
+        "sound": "goonercraft:voice.villager_woman.orgasm"
+      }
+    ],
+    "orgasm2": [
+      {
+        "sound": "goonercraft:voice.villager_woman.mmm"
+      }
+    ],
+    "blackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "doggy_cumDone": [
+      {
+        "sound": "goonercraft:voice.villager_woman.aftersessionmoan"
+      },
+      {
+        "end": true
+      }
+    ],
+    "grabDone": [
+      {
+        "goto": "hard"
+      }
+    ]
+  },
+  "base": "doggy"
+}

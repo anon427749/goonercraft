@@ -1,0 +1,30 @@
+{
+  "order": 0,
+  "start": "start",
+  "dialogue": "goblin.dialogue.",
+  "steps": {
+    "start": {"action": "PAIZURI_START", "animation": "animation.goblin.paizuri_start", "loop": true},
+    "idle": {"action": "PAIZURI_IDLE", "animation": "animation.goblin.paizuri_idle", "loop": true, "shift": "fast"},
+    "slow": {"action": "PAIZURI_SLOW", "animation": "animation.goblin.paizuri_slow", "variants": ["animation.goblin.paizuri_slow", "animation.goblin.paizuri_slow2"], "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "PAIZURI_FAST", "animation": "animation.goblin.paizuri_fast", "loop": true, "finish": "cum"},
+    "fast_on": {"action": "PAIZURI_FAST_CONTINUES", "animation": "animation.goblin.paizuri_fast_countinues", "loop": true, "finish": "cum"},
+    "cum": {"action": "PAIZURI_CUM", "animation": "animation.goblin.paizuri_cum", "loop": true, "last": true}
+  },
+  "markers": {
+    "paizruiCam": [{"hook": "look_down"}],
+    "paizuriChoice": [{"say": "goodchoice"}],
+    "paizuriBoth": [{"say": "both"}],
+    "touch": [{"sound": "goonercraft:misc.touch", "volume": 3.0}],
+    "paizruiUse": [{"say": "useme"}],
+    "paizuri_startDone": [{"goto": "idle", "horny_meter": "show"}],
+    "smallPound": [{"say": "paizuritext1"}, {"sound": "goonercraft:misc.pounding", "volume": 0.25, "horny": 0.02}],
+    "paizuriSwitch": [{"reroll": true, "chance": 0.5}],
+    "pound": [{"sound": "goonercraft:misc.pounding", "horny": 0.04}],
+    "paizuriFastReady": [{"say": "paizuritext2"}, {"goto": "fast_on", "if_jumping": true}],
+    "paizuriFastContinuesReady": [{"restart_if_jumping": true}],
+    "paizuriFastDone": [{"goto": "slow"}],
+    "cumSound": [{"say": "paizuritext3"}, {"sound": "goonercraft:misc.smallinserts", "volume": 3.0}],
+    "blackScreen": [{"black_screen": true}],
+    "paizuriCumDone": [{"end": true}, {"hook": "scene_over"}]
+  }
+}

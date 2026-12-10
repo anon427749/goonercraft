@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:splash_potion",
+    "potion_contents": {
+      "potions": "minecraft:mundane"
+    }
+  },
+  "reagent": {
+    "item": {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "goonercraft:condom",
+      "components": {
+        "goonercraft:condom_fills": 1
+      }
+    }
+  },
+  "output": {
+    "id": "minecraft:splash_potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "goonercraft:short_horny_potion"
+      }
+    }
+  }
+}

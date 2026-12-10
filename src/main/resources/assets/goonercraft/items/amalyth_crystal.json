@@ -1,0 +1,25 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "fixed"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "goonercraft:item/amalyth_crystal_sprite"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:special",
+      "base": "goonercraft:item/amalyth_crystal",
+      "model": {
+        "type": "geckolib:geckolib"
+      }
+    }
+  }
+}

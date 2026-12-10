@@ -1,0 +1,32 @@
+{
+  "name": "character.amalyth.name",
+  "scale": 0.6,
+  "animation_group": "amalyth",
+  "babies": false,
+  "index": {
+    "description": "character.amalyth.description",
+    "location": "character.amalyth.location",
+    "chapter": 3,
+    "boss": true
+  },
+  "services": {
+    "goonercraft:amalyth/missionary": {"requires": {"master": true}},
+    "goonercraft:amalyth/sitting": {"requires": {"master": true}},
+    "goonercraft:amalyth/ride": {
+      "requires": {
+        "master": true
+      }
+    },
+    "goonercraft:amalyth/anal": {
+      "requires": {
+        "master": true
+      }
+    },
+    "goonercraft:amalyth/hoard": {
+      "requires": {
+        "master": true
+      }
+    }
+  },
+  "deep": true
+}

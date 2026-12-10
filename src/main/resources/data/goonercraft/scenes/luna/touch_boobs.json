@@ -1,0 +1,32 @@
+{
+  "menu": "action.names.touchboobs",
+  "order": 0,
+  "start": "intro",
+  "dialogue": "luna.dialogue.",
+  "steps": {
+    "intro": {"action": "TOUCH_BOOBS_INTRO", "animation": "animation.cat.touch_boobs_intro"},
+    "slow": {"action": "TOUCH_BOOBS_SLOW", "animation": "animation.cat.touch_boobs_slow", "variants": ["animation.cat.touch_boobs_slow", "animation.cat.touch_boobs_slow1"], "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "TOUCH_BOOBS_FAST", "animation": "animation.cat.touch_boobs_fast", "loop": true, "finish": "cum"},
+    "cum": {"action": "TOUCH_BOOBS_CUM", "animation": "animation.cat.touch_boobs_cum", "last": true}
+  },
+  "markers": {
+    "hehe": [{"sound": "goonercraft:girls.luna.giggle"}],
+    "singing": [{"sound": "goonercraft:girls.luna.singing"}],
+    "jump": [{"sound": "goonercraft:misc.jump#0", "volume": 0.2}],
+    "touch": [{"sound": "goonercraft:misc.touch"}],
+    "touch_boobsMSG1": [{"say": "touchme", "sound": "goonercraft:girls.luna.giggle"}],
+    "horninya": [{"sound": "goonercraft:girls.luna.horninya"}],
+    "breath": [{"sound": "goonercraft:girls.luna.lightbreathing"}],
+    "moan": [{"sound": "goonercraft:girls.luna.moan"}],
+    "touch_boobs_introDone": [{"goto": "slow", "horny_meter": "reset"}, {"horny_meter": "show"}],
+    "touch_boobs_slowDone": [{"say": "touchtext1"}, {"reroll": true, "chance": 0.5}],
+    "addCumSlow": [{"horny": 0.02}],
+    "addCumFast": [{"horny": 0.04}],
+    "moanOrNya": [{"say": "touchtext2"}, {"one_of": [{"sound": "goonercraft:girls.luna.moan"}, {"sound": "goonercraft:girls.luna.horninya"}]}],
+    "fastDone": [{"goto": "slow", "unless_jumping": true}],
+    "touch_boobs_cumMSG1": [{"sound": "goonercraft:girls.luna.horninya#3"}],
+    "touch_boobs_cumMSG3": [{"say": "touchtext3"}, {"sound": "goonercraft:girls.luna.horninya#1"}, {"sound": "goonercraft:misc.cuminflation#0", "volume": 5.0}],
+    "blackScreen": [{"black_screen": true}],
+    "touch_boobs_cumDone": [{"end": true}]
+  }
+}

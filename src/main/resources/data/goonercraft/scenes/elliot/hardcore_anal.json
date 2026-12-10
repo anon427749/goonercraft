@@ -1,0 +1,157 @@
+{
+	"menu": "action.names.hardcore_anal",
+	"order": 1,
+	"start": "start",
+	"dialogue": "elliot.dialogue.",
+	"steps": {
+		"start": {
+			"action": "PAIZURI_START",
+			"animation": "animation.elliot.paizuri_start"
+		},
+		"slow": {
+			"action": "PAIZURI_SLOW",
+			"animation": "animation.elliot.paizuri_slow",
+			"loop": true,
+			"shift": "fast",
+			"finish": "cum"
+		},
+		"fast": {
+			"action": "PAIZURI_FAST",
+			"animation": "animation.elliot.paizuri_fast",
+			"loop": true,
+			"finish": "cum"
+		},
+		"cum": {
+			"action": "PAIZURI_CUM",
+			"animation": "animation.elliot.paizuri_cum",
+			"last": true
+		}
+	},
+	"markers": {
+		"boobjob_camera": [
+			{
+				"hook": "boobjob_camera"
+			}
+		],
+		"paizuri_startStep": [
+			{
+				"hook": "step_sound"
+			}
+		],
+		"paizuriStartMSG1": [
+			{
+				"sound": "goonercraft:misc.pounding",
+				"horny": 0.02,
+				"say": "boobjobtext1"
+			}
+		],
+		"paizuri_startDone": [
+			{
+				"goto": "slow",
+				"horny_meter": "reset"
+			},
+			{
+				"horny_meter": "show"
+			}
+		],
+		"paizuriSlowMSG1": [{"say": "boobjobtext4"}, 
+			{
+				"sound": "goonercraft:misc.pounding",
+				"horny": 0.02
+			}
+		],
+		"paizuriReady": [
+			{
+				"restart_if_jumping": true
+			}
+		],
+		"paizuriFastMSG1": [
+			{
+				"sound": "goonercraft:misc.pounding",
+				"horny": 0.04,
+				"say": "boobjobtext2"
+			},
+			{
+				"one_of": [
+					{
+						"sound": "goonercraft:girls.elliot.mmm"
+					},
+					{
+						"sound": "goonercraft:girls.elliot.ahh"
+					}
+				]
+			}
+		],
+		"paizuri_fastDone": [
+			{
+				"goto": "slow",
+				"hook": "paizuri_camera"
+			}
+		],
+		"paizuri_cumStart": [
+			{
+				"hook": "paizuri_cum_camera"
+			}
+		],
+		"paizuri_cumDone": [
+			{
+				"end": true
+			}
+		],
+		"bjcMSG1": [
+			{
+				"sound": "goonercraft:girls.elliot.bjmoan#1"
+			}
+		],
+		"bjcMSG2": [
+			{
+				"sound": "goonercraft:girls.elliot.bjmoan#7",
+				"horny_meter": "hide"
+			}
+		],
+		"bjcMSG3": [
+			{
+				"sound": "goonercraft:girls.elliot.aftersessionmoan#1",
+				"say": "boobjobtext3"
+			}
+		],
+		"bjcMSG4": [
+			{
+				"sound": "goonercraft:girls.elliot.lightbreathing#0"
+			}
+		],
+		"bjcMSG5": [
+			{
+				"sound": "goonercraft:girls.elliot.lightbreathing#1"
+			}
+		],
+		"bjcMSG6": [
+			{
+				"sound": "goonercraft:girls.elliot.lightbreathing#2"
+			}
+		],
+		"bjcBlackScreen": [
+			{
+				"black_screen": true
+			}
+		],
+		"bjcDone": [
+			{
+				"end": true
+			}
+		]
+	},
+	"undress": true,
+	"anal": true,
+	"xray": {
+		"position": "doggy",
+		"sync": "model",
+		"steps": {
+			"start": "start",
+			"slow": "slow",
+			"fast": "fast",
+			"cum": "finish"
+		},
+		"thrust": []
+	}
+}

@@ -1,0 +1,24 @@
+{
+  "menu": "action.names.facefuck",
+  "order": 0,
+  "start": "intro",
+  "dialogue": "ellie.dialogue.",
+  "steps": {
+    "intro": {"action": "CARRY_INTRO", "animation": "animation.ellie.carry_intro"},
+    "slow": {"action": "CARRY_SLOW", "animation": "animation.ellie.carry_slow1", "variants": ["animation.ellie.carry_slow1", "animation.ellie.carry_slow2", "animation.ellie.carry_slow3", "animation.ellie.carry_slow4"], "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "CARRY_FAST", "animation": "animation.ellie.carry_fast", "loop": true, "finish": "cum"},
+    "cum": {"action": "CARRY_CUM", "animation": "animation.ellie.carry_cum", "last": true}
+  },
+  "markers": {
+    "carry_introMSG1": [{"say": "hungry", "sound": "goonercraft:girls.ellie.hmph", "volume": 6.0}],
+    "carry_introMSG2": [{"say": "heh", "sound": "goonercraft:girls.ellie.giggle#3", "volume": 6.0}],
+    "sexUI": [{"horny_meter": "show"}],
+    "lipsound": [{"sound": "goonercraft:girls.allie.lipsound", "horny": 0.02}],
+    "carry_slowDone": [{"say": "carrytext1"}, {"reroll": true, "horny_meter": "show"}],
+    "pound": [{"say": "carrytext2"}, {"sound": "goonercraft:misc.pounding", "horny": 0.04}],
+    "carry_fastDone": [{"goto": "slow", "unless_jumping": true}],
+    "cum": [{"say": "carrytext3"}, {"sound": "goonercraft:misc.inserts", "volume": 6.0}, {"sound": "goonercraft:misc.pounding"}],
+    "blackScreen": [{"black_screen": true}],
+    "carry_cumDone": [{"end": true}]
+  }
+}

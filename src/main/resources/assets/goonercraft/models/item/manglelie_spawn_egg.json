@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "goonercraft:item/manglelie_spawn_egg"
+  }
+}

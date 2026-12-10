@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "goonercraft_condom_ice",
+  "ingredients": [
+    "goonercraft:condom",
+    "minecraft:ice",
+    "minecraft:snowball"
+  ],
+  "result": {
+    "id": "goonercraft:condom",
+    "count": 1,
+    "components": {
+      "goonercraft:condom_kind": "ice"
+    }
+  }
+}

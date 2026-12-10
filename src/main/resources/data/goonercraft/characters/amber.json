@@ -1,0 +1,33 @@
+{
+  "name": "character.amber.name",
+  "scale": -0.2,
+  "animation_group": "amber",
+  "index": {
+    "order": 0,
+    "description": "character.amber.description",
+    "location": "character.amber.location",
+    "chapter": 1
+  },
+  "services": {
+    "goonercraft:amber/handjob": {
+      "price": {
+        "item": "minecraft:carrot",
+        "count": 8
+      }
+    },
+    "goonercraft:amber/standing": {
+      "price": {
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      }
+    },
+    "goonercraft:amber/doggy": {
+      "price": {
+        "item": "minecraft:golden_carrot",
+        "count": 5
+      }
+    }
+  },
+  "babies": true,
+  "fertility": 0.2
+}

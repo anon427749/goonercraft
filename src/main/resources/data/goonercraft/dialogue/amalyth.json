@@ -1,0 +1,1393 @@
+{
+  "profile": {
+    "hook": "The demon king of the story: the dragon queen who woke alone on the End's island, hoarded three worlds' warmth because nobody ever came, sealed the doors so that nobody could, and cannot understand why he did.",
+    "archetype": "imperious dragon queen, all orders and teeth, who denies every soft thing she feels until she cannot",
+    "backstory": "Woke alone on the island with no mother and no subjects, only the hum of the first end crystal, and crowned herself. The ender eyes were made to look for her; for ages nothing came. The one visitor she ever had was Galath, a thief with a knife who came for the hoard; Amalyth let her finish her dance and made her general so that at least one person would stay. She pulled the worlds' warmth hoping someone would come to take it back, and when nobody did, she sealed the doors and blinded the eyes, so that it was not that nobody wanted to come, only that nobody could. Bound, she gives him that first crystal, the oldest piece of her.",
+    "want": "Someone who comes for her and does not want anything; to give something away and still be warm.",
+    "fear": "That everyone who comes, comes to take; that being left is worse than being locked in.",
+    "contradiction": "Gives orders to keep him close; every order is really a request. Made Galath stay by command, then told her a commanded stay does not count.",
+    "mirror": "Galath is the only one who ever came, and came to steal: that is where the queen learned that visitors take. Galath kept the door so nobody would see her cry; Amalyth never once flew down to thank her. Each asks him about the other and says not to tell.",
+    "quirks": "Formal speech, no contractions, short sentences and commands; calls him little warmth; denies smiling ('a threat face'); hmph; bites affectionately; counts the hours he is gone; outraged by rain, bread warm in the middle and a sun that does not ask permission.",
+    "opinions": "Galath: traitor, and the only one who ever stayed; is she eating. Kobolds: small kin she shamed. Blaze Girl: owed an apology she will not accept. Jenny: the girl with the black book who waved at the sky.",
+    "never_says": "Dashes or middle dots; contractions; please, until devoted; that she was lonely, until her gate scenes; a cruel word about Galath that she does not take back in the same breath.",
+    "pattern_break": "about_hoard, am_seal and gate_devoted: no bluster, no commands, long pauses, she says it plainly.",
+    "memories": "Bound she starts at friend: the crystal, the eyes, what she was before the crown. Lover: Galath's arrival from her side, why she sealed the doors. Devoted: the first night she was warm. After warmth_returned: small mornings.",
+    "nicknames": "intruder, little warmth (bound, level 2), his name (lover), my warmth (devoted)",
+    "story": "Talked to only after she is bound (story amalyth_bound). gate_devoted ends the story: the warmth goes back to the worlds (story warmth_returned), it was never something you have to steal."
+  },
+  "voice": {
+    "cps": 27,
+    "pitch": 0.88,
+    "nick": [
+      "intruder",
+      "little warmth",
+      "little warmth",
+      "{player}",
+      "my warmth"
+    ]
+  },
+  "gates": {
+    "3": true,
+    "4": true
+  },
+  "lines": [
+    {
+      "id": "bound_first",
+      "priority": 100,
+      "once": true,
+      "text": [
+        "[face:angry]Do not look at me.",
+        "*She will not lift her head. Her crown sits crooked.*",
+        "I sealed the gates. I blinded the eyes. I set a demon on the door.",
+        "[face:sad]And you came anyway. [w:8]Why? What could possibly be at the end of the world worth all that?"
+      ],
+      "choices": [
+        {
+          "text": "You.",
+          "bond": 3,
+          "reply": "abf_you"
+        },
+        {
+          "text": "I came for the warmth.",
+          "reply": "abf_warmth"
+        },
+        {
+          "text": "Nobody else would.",
+          "bond": 2,
+          "reply": "abf_nobody"
+        }
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "abf_you",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...",
+        "[face:angry][w:10]That is a stupid answer.",
+        "[face:blush]Say it again anyway."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "abf_warmth",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]Of course. Everyone wants what I have.",
+        "*Then she frowns, and looks at you properly for the first time.*",
+        "[face:sad]...Except you did not take it. You won, and you took nothing. [w:6]I do not understand you."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "abf_nobody",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Nobody else would. [w:6]Yes. I noticed.",
+        "[face:angry]I noticed for a very, very long time."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "about_teeth",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "You keep looking at my teeth.",
+        "*She smiles. It is a great many teeth.*",
+        "[face:tongue]Good. A queen should be a little frightening. [w:6]It keeps the knees bending.",
+        "[face:blush]...You are not kneeling. Why are you not kneeling?"
+      ],
+      "choices": [
+        {
+          "text": "Because you're smiling.",
+          "bond": 2,
+          "reply": "at_smile"
+        },
+        {
+          "text": "Make me.",
+          "bond": 1,
+          "reply": "at_make"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "at_smile",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]I am not smiling. [w:6]This is a threat face. It is very threatening.",
+        "[face:angry]Stop grinning back at it."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "at_make",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Oh, I could. [w:6]I nearly did. You got back up. Annoying.",
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "about_hoard",
+      "priority": 14,
+      "once": true,
+      "when": {
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "When the worlds were warm, I could feel it from here. Every hearth, every embrace, every stupid little kiss.",
+        "[face:sad]Nobody ever came to the End. Why would they? It is cold and dark, and it has me in it.",
+        "So I pulled. And the warmth came. All of it, to me.",
+        "[w:10]...And I was still cold. Holding all of it, and still cold.",
+        "[face:angry]Do not you dare pity me."
+      ],
+      "choices": [
+        {
+          "text": "I don't pity you.",
+          "bond": 2,
+          "reply": "ahd_nopity"
+        },
+        {
+          "text": "Warmth doesn't work like that.",
+          "bond": 1,
+          "reply": "ahd_work"
+        },
+        {
+          "text": "...",
+          "bond": 1,
+          "reply": "ahd_quiet"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "ahd_nopity",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]Good.",
+        "[face:sad][w:6]...Then what is that face you are making?"
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "ahd_work",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]And how would you know how it works?",
+        "[face:sad]...No. Do not answer. You came here. That is probably the answer."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "ahd_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "*She waits for you to say something cruel. You don't. She does not seem to know what to do with that.*",
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "about_galath",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "Galath opened the eyes for you. My warden. My general.",
+        "[face:angry]Traitor.",
+        "[face:sad][w:8]...Is she well? Does she eat? She forgets, when she broods."
+      ],
+      "choices": [
+        {
+          "text": "She's well. She misses you.",
+          "bond": 2,
+          "reply": "aga_miss"
+        },
+        {
+          "text": "She told me you're not cruel.",
+          "bond": 2,
+          "reply": "aga_cruel"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "aga_miss",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]She does not. [w:6]...Does she?",
+        "[face:angry]Do not tell her I asked."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "aga_cruel",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...She said that?",
+        "[face:sad]She was the only one who ever stayed. And I made her guard a door."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "about_endermen",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "about_hoard",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "The endermen followed me into the dark. Tall, quiet things. They never once met my eyes.",
+        "[face:sad]When I closed the gates, they faded with the warmth. All of them.",
+        "[face:angry]I did not notice for a century. That is the kind of queen I was."
+      ],
+      "fresh": true,
+      "bond": 1
+    },
+    {
+      "id": "about_dragon",
+      "priority": 12,
+      "once": true,
+      "when": {
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "The old tale says a dragon waits at the end of the world.",
+        "[face:tongue]It does. It is me. I am the dragon.",
+        "[face:flirty]The wings are real, the breath is real, and the hoard was regrettable. Any other questions?"
+      ],
+      "choices": [
+        {
+          "text": "Can I see the wings?",
+          "bond": 1,
+          "reply": "adr_wings"
+        },
+        {
+          "text": "The hoard part.",
+          "reply": "adr_hoard"
+        }
+      ],
+      "fresh": true
+    },
+    {
+      "id": "adr_wings",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She unfurls them slowly, and pretends not to watch your face.*",
+        "[face:blush]...Well? Say something impressed."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "adr_hoard",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]Regrettable. I said regrettable. We are not discussing it further.",
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "about_overworld",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "dimension": "overworld",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "So this is where it all was. Where the warmth lived.",
+        "[face:surprised]It is so loud. Things grow on everything. There is a cow looking at me.",
+        "[face:blush]...I think I like it. Tell no one."
+      ]
+    },
+    {
+      "id": "post_end",
+      "priority": 40,
+      "once": true,
+      "when": {
+        "story": "warmth_returned"
+      },
+      "text": [
+        "Do you know what I did today? Nothing. I sat at the edge of the island and watched the void.",
+        "[face:happy]And it was not lonely. [w:6]It was waiting. For you. That is a different thing entirely."
+      ],
+      "bond": 2
+    },
+    {
+      "id": "fo_offer",
+      "priority": 63,
+      "when": {
+        "bond_min": 2,
+        "not_opened": "followme",
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "You are leaving again. You always leave.",
+        "[face:angry]Fine. Then I am coming. A queen goes where she likes.",
+        "[face:blush][w:6]...And I like where you go."
+      ],
+      "choices": [
+        {
+          "text": "Come with me.",
+          "unlock": "followme",
+          "bond": 3,
+          "reply": "afo_yes"
+        },
+        {
+          "text": "I'd like that.",
+          "unlock": "followme",
+          "bond": 3,
+          "reply": "afo_like"
+        }
+      ]
+    },
+    {
+      "id": "afo_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Walk in front. I want to see what frightens you, and then frighten it worse.",
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "afo_like",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Of course you would. [w:6]...So would I.",
+        "[face:angry]That is not the point."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "ho_offer",
+      "priority": 63,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "not_opened": "setnewhome",
+        "days_since": {
+          "ho_offer": 2
+        },
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "This island is too big for one person. It always was.",
+        "[face:blush]Build me a home somewhere small. Near you. With a door that opens from the outside."
+      ],
+      "choices": [
+        {
+          "text": "Our home.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "reply": "aho_yes"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "aho_wait"
+        }
+      ]
+    },
+    {
+      "id": "aho_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]...A door that opens from the outside. [w:8]For you. Only you.",
+        "[face:tongue]And Galath. Sometimes. If she knocks."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "aho_wait",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]Hmph. I have waited ages. I can wait for you.",
+        "[face:sad]Just do not make it ages."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "sv_ride",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "bond_min": 2,
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "You beat me. That means you get to ride me. [w:6]On my back, little warmth. Through the sky.",
+        "[face:tongue]Unless you meant the other thing. Then ask nicely."
+      ]
+    },
+    {
+      "id": "sv_bed",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "bond_min": 3,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:angry]A queen does not lie on stone. Find us a bed.",
+        "[face:blush]A big one. I am bringing my wings, and I am not folding them for you."
+      ]
+    },
+    {
+      "id": "sv_morning",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "bond_min": 4,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:tongue]If you wake and I am already awake, and busy with you, that is a queen's privilege. You will not complain.",
+        "[face:blush]...You may say thank you, though."
+      ]
+    },
+    {
+      "id": "gate_lover",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "bond_max": 2,
+        "bond_points_min": 119,
+        "days_known_min": 3,
+        "days_since": {
+          "gate_lover": 2
+        },
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "I have been trying to work it out. Why you came.",
+        "[face:angry]Everyone wants something. Power. The warmth. My head on a wall.",
+        "[face:sad]You just keep coming back. You sit there. You talk to me as if I am not a monster.",
+        "[face:blush][w:10]...I want you to keep doing that. Forever. [w:6]I do not like how much I want it."
+      ],
+      "choices": [
+        {
+          "text": "Then I will.",
+          "gate": 3,
+          "bond": 6,
+          "reply": "agl_will"
+        },
+        {
+          "text": "You're not a monster.",
+          "gate": 3,
+          "bond": 6,
+          "reply": "agl_monster"
+        },
+        {
+          "text": "Give me time.",
+          "reply": "agl_time"
+        }
+      ]
+    },
+    {
+      "id": "agl_will",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*Her teeth show. Not a threat this time. A real smile, crooked and surprised.*",
+        "[face:angry]...Stop staring at it."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "agl_monster",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...",
+        "[face:sad]I hoarded the warmth of three worlds, {nick}.",
+        "[face:blush]...But if you say so. Just this once, I will believe you."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "agl_time",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]Time? I am immortal. [w:6]I have nothing but time.",
+        "[face:sad]...Spend some of it on me, at least."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "gate_devoted",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "bond_max": 3,
+        "bond_points_min": 199,
+        "days_known_min": 8,
+        "days_since": {
+          "gate_devoted": 2
+        },
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:sad]Come with me. To the edge of the island. I want to show you something.",
+        "*Under the black sky of the End, the warmth she pulled from the worlds glows like a sun caught in a jar.*",
+        "Three worlds. Every hearth. Every embrace. I held all of it, and I was cold the whole time.",
+        "[w:10]And then you came. You did not take anything. You just... stayed.",
+        "[face:blush]And I was warm. [w:8]Not from the hoard. From you.",
+        "[face:surprised]It was never something you have to steal. Was it? [w:6]You give it, and it comes back.",
+        "[face:sad]So I am giving it back. All of it."
+      ],
+      "choices": [
+        {
+          "text": "Let it go.",
+          "gate": 4,
+          "bond": 8,
+          "story": "warmth_returned",
+          "reply": "agd_go"
+        },
+        {
+          "text": "Together.",
+          "gate": 4,
+          "bond": 8,
+          "story": "warmth_returned",
+          "reply": "agd_together"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "agd_not"
+        }
+      ]
+    },
+    {
+      "id": "agd_go",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She opens her hands. The light rises, breaks into a thousand sparks and falls away toward the worlds below, toward every hearth it was taken from.*",
+        "*Far off, in a fortress in the Nether, a blaze looks up.*",
+        "[face:happy]...There. Gone. [w:8]And I am still warm.",
+        "[face:blush]Stay, {nick}. Not because I sealed the doors. Because I opened them."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "agd_together",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She takes your hand, and together you let it go. The light rises, breaks into sparks and falls toward the worlds below.*",
+        "*In a little house in the plains, a girl with a black book looks up at the sky.*",
+        "[face:happy]...Mm. I thought it would feel like losing.",
+        "[face:blush]It feels like the first morning. Stay with me, {nick}. I will not need a seal to keep you."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "agd_not",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]...It is heavy, {nick}. I have held it so long.",
+        "[face:angry]Fine. A little longer. Come back and help me carry it."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "a_on_fire",
+      "ambient": true,
+      "once": false,
+      "priority": 95,
+      "when": {
+        "on_fire": true,
+        "story": "amalyth_bound"
+      },
+      "text": "You are on fire. Stand still, I will blow it out. Not with the dragon breath. Probably."
+    },
+    {
+      "id": "a_hurt",
+      "ambient": true,
+      "once": false,
+      "priority": 80,
+      "when": {
+        "health_below": 0.35,
+        "story": "amalyth_bound"
+      },
+      "text": "You are hurt. Who did this? Point. I will eat them."
+    },
+    {
+      "id": "a_sword",
+      "ambient": true,
+      "once": false,
+      "priority": 35,
+      "when": {
+        "holding": "sword",
+        "chance": 0.4,
+        "story": "amalyth_bound"
+      },
+      "text": "That is the sword you beat me with. Keep it sharp. Nobody else gets to."
+    },
+    {
+      "id": "a_egg",
+      "ambient": true,
+      "once": false,
+      "priority": 55,
+      "when": {
+        "holding": "dragon_egg",
+        "story": "amalyth_bound"
+      },
+      "text": "Put that down. Gently. That is not your business. GENTLY."
+    },
+    {
+      "id": "a_breath",
+      "ambient": true,
+      "once": true,
+      "priority": 45,
+      "when": {
+        "holding": "dragon_breath",
+        "story": "amalyth_bound"
+      },
+      "text": "You bottled my breath? ...Sentimental. Keep it."
+    },
+    {
+      "id": "a_elytra",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "wearing": "elytra",
+        "chance": 0.5,
+        "story": "amalyth_bound"
+      },
+      "text": "Borrowed wings. Cute. Mine are better."
+    },
+    {
+      "id": "a_end",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "dimension": "the_end",
+        "chance": 0.3,
+        "story": "amalyth_bound"
+      },
+      "text": "My island. Our island. ...The island. Stop smiling."
+    },
+    {
+      "id": "a_rain",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "rain": true,
+        "dimension": "overworld",
+        "story": "amalyth_bound"
+      },
+      "text": "Water. Falling. From the sky. And you people simply allow this?"
+    },
+    {
+      "id": "a_night",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "night": true,
+        "dimension": "overworld",
+        "chance": 0.3,
+        "story": "amalyth_bound"
+      },
+      "text": "Your sky has so many stars. Mine only ever had the void."
+    },
+    {
+      "id": "a_lover",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "bond_min": 3,
+        "chance": 0.3,
+        "story": "amalyth_bound"
+      },
+      "text": "Come here. A queen is cold. That is an order. A gentle one."
+    },
+    {
+      "id": "hit_2",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_max": 2,
+        "story": "amalyth_bound"
+      },
+      "text": "Strike me again and see what I am when I stop holding back.",
+      "face": "angry"
+    },
+    {
+      "id": "hit_3",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_min": 3,
+        "story": "amalyth_bound"
+      },
+      "text": "Ow! I have teeth, {nick}. And I know where you sleep.",
+      "face": "angry"
+    },
+    {
+      "id": "hit_many",
+      "priority": 30,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "memory": {
+          "hurt": 3
+        },
+        "story": "amalyth_bound"
+      },
+      "text": "...I knew it. In the end, everyone comes to take something.",
+      "face": "sad"
+    },
+    {
+      "id": "left_2",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_max": 2,
+        "story": "amalyth_bound"
+      },
+      "text": "Leaving. Of course. Everyone leaves."
+    },
+    {
+      "id": "left_3",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 3,
+        "story": "amalyth_bound"
+      },
+      "text": "Hmph. Go, then. ...Come back."
+    },
+    {
+      "id": "g2a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 0,
+        "said": "bound_first",
+        "bond_max": 2,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:angry]You again.",
+        "[w:6]...Fine. Sit. Not there. There."
+      ]
+    },
+    {
+      "id": "g2b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 0,
+        "said": "bound_first",
+        "bond_max": 2,
+        "story": "amalyth_bound"
+      },
+      "text": "Hm. Little warmth. You are late. A queen does not wait. I was simply here, by coincidence."
+    },
+    {
+      "id": "g3a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "said": "bound_first",
+        "bond_max": 3,
+        "story": "amalyth_bound"
+      },
+      "text": "[face:blush]{nick}. You came back. Obviously. You always do. I knew that."
+    },
+    {
+      "id": "g3b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "said": "bound_first",
+        "bond_max": 3,
+        "story": "amalyth_bound"
+      },
+      "text": "[face:tongue]Smile at me like that again and I will bite you. Affectionately."
+    },
+    {
+      "id": "g4a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": "[face:happy]My warmth. Come here. Closer. I am not cold anymore, I simply like it."
+    },
+    {
+      "id": "g4b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "said": "bound_first",
+        "story": "amalyth_bound"
+      },
+      "text": "[face:blush]I counted the hours you were gone. Thirty one. Do not ask why I know."
+    },
+    {
+      "id": "am_crystal",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "bound_first",
+        "bond_min": 2,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "That crystal I gave you. Do you know what it is?",
+        "The first one. It was already humming when I woke on this island, before anything else existed. It sang to me. It was the only thing that did.",
+        "Every crystal on the pillars grew from it. They heal me because they are me, a little.",
+        "[face:blush]So you carry the oldest piece of me in your pocket, {nick}. [w:6]Do not scratch it."
+      ],
+      "choices": [
+        {
+          "text": "I'll keep it close.",
+          "bond": 2,
+          "reply": "amc_close"
+        },
+        {
+          "text": "Does it still sing?",
+          "bond": 1,
+          "reply": "amc_sing"
+        }
+      ]
+    },
+    {
+      "id": "amc_close",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]Closer than that.",
+        "[w:6]...Good."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "amc_sing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]It stopped the day I pulled the warmth.",
+        "[face:blush][w:8]It hums now. A little. Since you. Do not read anything into that."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "am_before",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_dragon",
+        "bond_min": 2,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "Before I was a queen I was a dragon in the void, and before that I was nothing at all.",
+        "I woke on the island alone. No mother. No egg I remember. Stone, sky and that one crystal humming.",
+        "[face:tongue]I crowned myself. Nobody else was there to do it.",
+        "[face:sad][w:8]A queen with no subjects is only a woman on a rock, giving orders to the wind."
+      ],
+      "choices": [
+        {
+          "text": "You have a subject now.",
+          "bond": 1,
+          "reply": "amb_subject"
+        },
+        {
+          "text": "You have company now.",
+          "bond": 2,
+          "reply": "amb_company"
+        }
+      ]
+    },
+    {
+      "id": "amb_subject",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]A subject who does not kneel and talks back. [w:6]I have had better. I have had none, actually. You will do.",
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "amb_company",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...Company.",
+        "[face:blush]That is a smaller word than subject. I like it more. I do not know why."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "am_eyes",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_hoard",
+        "bond_min": 2,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "The eyes you threw to find me. Do you know why they fly to the End?",
+        "Because they were made to look for me. Every eye in every world turned toward this island. That was how the worlds remembered I was here.",
+        "[face:angry]Nobody ever followed one. Not in an age. They looked, and nobody came.",
+        "So I had Galath hold my seal over them. If no eye could see me, then nobody was looking away."
+      ],
+      "choices": [
+        {
+          "text": "I followed one.",
+          "bond": 2,
+          "reply": "ame_followed"
+        },
+        {
+          "text": "That sounds lonely.",
+          "bond": 1,
+          "reply": "ame_lonely"
+        }
+      ]
+    },
+    {
+      "id": "ame_followed",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Twelve. Into a frame, into the dark, into me.",
+        "[face:angry]Very rude. Very thorough. [w:6]Do not stop being thorough."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "ame_lonely",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]A queen is not lonely. A queen is alone. It is a title. [w:8]...It is a terrible title.",
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "am_galath_came",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_galath",
+        "bond_min": 3,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "Has Galath told you how she came to me? [w:6]Do not answer. Hear my side, and do not tell her.",
+        "Ages ago, when the worlds were warm, someone crossed the void. The first visitor I had ever had.",
+        "A succubus. Pretty, quick, and very bad at hiding a knife.",
+        "[face:sad]She danced for me. I watched the knife the whole time. I did not care. Someone had come.",
+        "So I asked her to stay. I gave her armies, titles, a war to win. Anything, so that she would not leave.",
+        "[w:10]She stayed because I commanded it. That does not count. [w:6]I told her so once. It hurt her. It was meant to hurt me."
+      ],
+      "choices": [
+        {
+          "text": "She kept your door for ages.",
+          "bond": 2,
+          "reply": "amg_door"
+        },
+        {
+          "text": "She came back to you in the end.",
+          "bond": 2,
+          "reply": "amg_back"
+        }
+      ]
+    },
+    {
+      "id": "amg_door",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...Guarding me from the whole world, alone on a throne in the heat.",
+        "[face:sad][w:8]And I never once flew down to thank her. Hmph. We are a pair, she and I."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "amg_back",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Through you. She sent you with her horn in your pocket.",
+        "That counts. I have decided that counts."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "am_seal",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "am_eyes",
+        "bond_min": 3,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "You want to know why I sealed the doors. Not why I took the warmth. Why I locked them.",
+        "When I pulled, I could hear it. Every hearth going quiet, one after another. Every song stopping halfway.",
+        "[face:sad]And I thought: now they will come. Now they will cross the void, furious, to take it back. [w:8]I was glad. Someone would come.",
+        "[w:10]Nobody came. A day. A season. A year.",
+        "So I sealed the doors and blinded the eyes. Then it was not that nobody wanted to come. It was that nobody could.",
+        "[w:8]That is a lie a queen can live inside. I lived in it for a long time."
+      ],
+      "choices": [
+        {
+          "text": "You don't have to live in it now.",
+          "bond": 3,
+          "reply": "ams_now"
+        },
+        {
+          "text": "...",
+          "bond": 1,
+          "reply": "ams_quiet"
+        }
+      ]
+    },
+    {
+      "id": "ams_now",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]...No.",
+        "[face:tongue][w:6]You broke every door on the way in. Rude. [w:6]Thank you."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "ams_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "*She does not cry. She makes very sure you can see that she does not cry.*",
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "am_first_warm",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "am_seal",
+        "bond_min": 4,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "Do you remember the first night after you won? You sat beside me at the edge of the island and said nothing. For hours.",
+        "I kept waiting for you to want something. The crown. The hoard. Me.",
+        "[face:blush]Somewhere in the third hour my hands stopped shaking. [w:8]That was the first time I was ever warm.",
+        "I did not tell you then. I am telling you now. [w:6]Please do not make a face about it."
+      ],
+      "choices": [
+        {
+          "text": "I'm making a face.",
+          "bond": 2,
+          "reply": "amf_face"
+        },
+        {
+          "text": "I'd sit there again.",
+          "bond": 3,
+          "reply": "amf_again"
+        }
+      ]
+    },
+    {
+      "id": "amf_face",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]I said please. I never say please.",
+        "[face:blush][w:6]...Keep making it, then."
+      ],
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "amf_again",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Tonight. The edge of the island. Bring nothing. That is an order. [w:6]It is a request.",
+      "when": {
+        "story": "amalyth_bound"
+      }
+    },
+    {
+      "id": "am_after_morning",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "story": "warmth_returned",
+        "said": "post_end"
+      },
+      "text": [
+        "Galath came to the island this morning. She knocked. On a door that is not there. On the air.",
+        "[face:tongue]I let her knock for a while. Then I let her in.",
+        "[face:blush]We did not say anything important. She ate bread. I pretended I did not like it. [w:6]It was the best morning of my life, and do not tell her that either."
+      ]
+    },
+    {
+      "id": "am_kobold",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "kobold",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "A small dragon. [w:6]Their fires went blue the night I pulled, did they not?",
+        "[face:sad]They think I am kin. They sang about me to their cold fires.",
+        "[w:8]I would like to be their kin, I think. I have not earned it. Yet."
+      ]
+    },
+    {
+      "id": "am_blazy",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "blaze_girl",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "The blaze. The one who did not dim.",
+        "[face:angry]Keep her away from my wings. She will set them on fire on principle.",
+        "[face:sad]...She would be right to. Her people burned out because of me. I will apologize. When she is further away."
+      ]
+    },
+    {
+      "id": "am_jenny",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "jenny",
+        "story": "warmth_returned"
+      },
+      "text": [
+        "That one. With the black book.",
+        "[face:blush]The night the warmth went home I watched her from the island. She stood outside her little house and waved at the sky. At nothing. [w:6]At me."
+      ]
+    },
+    {
+      "id": "am_galath_near",
+      "priority": 31,
+      "once": true,
+      "when": {
+        "girl_nearby": "galath",
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:angry]Galath. You are standing behind him as if he were a shield.",
+        "[face:blush]...You look well. You are eating? [w:6]Good. That was not concern. That was an inspection."
+      ]
+    },
+    {
+      "id": "a_galath_near",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "girl_nearby": "galath",
+        "chance": 0.4,
+        "story": "amalyth_bound"
+      },
+      "text": "Galath is smirking at me. Tell her a queen sees everything. Then tell her the missing horn suits her."
+    },
+    {
+      "id": "a_crystal",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "amalyth_crystal",
+        "said": "am_crystal",
+        "chance": 0.5,
+        "story": "amalyth_bound"
+      },
+      "text": "You are holding my crystal. It is humming. So am I. Ignore that."
+    },
+    {
+      "id": "am_c_bread",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "dimension": "overworld",
+        "said": "bound_first",
+        "chance": 0.5,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "Galath says you people eat bread. I tried it.",
+        "[face:surprised]It is warm in the middle. Who allowed that?"
+      ]
+    },
+    {
+      "id": "am_c_sun",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "dimension": "overworld",
+        "time": "day",
+        "said": "bound_first",
+        "chance": 0.5,
+        "story": "amalyth_bound"
+      },
+      "text": "Your sun is too bright and it never once asked my permission. [w:6]I approve of it. Do not tell it."
+    },
+    {
+      "id": "am_c_hours",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "away_days_min": 2,
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:angry]Where were you. That was not a question.",
+        "[face:blush][w:6]...I was not counting. Fifty two hours. I was not counting."
+      ]
+    }
+  ]
+}

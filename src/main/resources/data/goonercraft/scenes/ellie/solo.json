@@ -1,0 +1,38 @@
+{
+	"order": 90,
+	"start": "start",
+	"undress": true,
+	"steps": {
+		"start": {
+			"action": "SOLO_START",
+			"animation": "animation.ellie.solo_start",
+			"next": "slow"
+		},
+		"slow": {
+			"action": "SOLO_SLOW",
+			"animation": "animation.ellie.solo_slow",
+			"loop": true,
+			"shift": "fast",
+			"finish": "cum"
+		},
+		"fast": {
+			"action": "SOLO_FAST",
+			"animation": "animation.ellie.solo_fast",
+			"loop": true,
+			"finish": "cum"
+		},
+		"cum": {
+			"action": "SOLO_CUM",
+			"animation": "animation.ellie.solo_cum",
+			"last": true,
+			"exit": true
+		}
+	},
+	"markers": {
+		"soloSquirt": [
+			{
+				"hook": "solo_squirt"
+			}
+		]
+	}
+}

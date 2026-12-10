@@ -1,0 +1,181 @@
+{
+  "menu": "action.names.blowjob",
+  "order": 0,
+  "start": "start",
+  "dialogue": "enderwoman.dialogue.",
+  "bed": true,
+  "partner_pose": [
+    0.0,
+    0.0,
+    -0.35,
+    0.0
+  ],
+  "undress": true,
+  "undress_at": {
+    "step": "start",
+    "seconds": 1.65
+  },
+  "steps": {
+    "start": {
+      "action": "STARTBLOWJOB",
+      "animation": "animation.ender.bj_start"
+    },
+    "slow": {
+      "action": "SUCKBLOWJOB",
+      "animation": "animation.ender.bj_slow",
+      "loop": true,
+      "shift": "fast",
+      "finish": "cum"
+    },
+    "fast": {
+      "action": "THRUSTBLOWJOB",
+      "animation": "animation.ender.bj_fast",
+      "jump_animation": "animation.ender.bj_hard",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "CUMBLOWJOB",
+      "animation": "animation.ender.bj_cum",
+      "last": true
+    }
+  },
+  "markers": {
+    "bjiMSG1": [
+      {
+        "say": "blowjobtext1",
+        "sound": "goonercraft:voice.enderwoman.mmm",
+        "horny_meter": "reset"
+      }
+    ],
+    "bjiMSG2": [
+      {
+        "say": "blowjobtext2",
+        "sound": "goonercraft:voice.enderwoman.breath"
+      }
+    ],
+    "bjiMSG3": [
+      {
+        "say": "blowjobtext3",
+        "sound": "goonercraft:voice.enderwoman.mmm"
+      },
+      {
+        "sound": "goonercraft:sfx.squish",
+        "volume": 0.35
+      }
+    ],
+    "bjiDone": [
+      {
+        "goto": "slow",
+        "horny_meter": "show"
+      }
+    ],
+    "bjiMSG11": [
+      {
+        "sound": "goonercraft:sfx.squish",
+        "horny": 0.02,
+        "volume": 0.35
+      }
+    ],
+    "bjiMSG12": [
+      {
+        "sound": "goonercraft:voice.enderwoman.mmm",
+        "chance": 0.35
+      },
+      {
+        "sound": "goonercraft:sfx.squish",
+        "volume": 0.25
+      }
+    ],
+    "bjtMSG1": [
+      {
+        "sound": "goonercraft:voice.enderwoman.mmm",
+        "chance": 0.6
+      },
+      {
+        "sound": "goonercraft:sfx.squish",
+        "horny": 0.04,
+        "volume": 0.35
+      }
+    ],
+    "bjtReady": [
+      {
+        "restart_if_jumping": true
+      }
+    ],
+    "bjtDone": [
+      {
+        "goto": "slow"
+      }
+    ],
+    "bjcMSG1": [
+      {
+        "sound": "goonercraft:voice.enderwoman.mmm"
+      },
+      {
+        "sound": "goonercraft:sfx.cum_in",
+        "volume": 0.7
+      }
+    ],
+    "bjcMSG2": [
+      {
+        "sound": "goonercraft:voice.enderwoman.mmm",
+        "horny_meter": "hide"
+      }
+    ],
+    "bjcMSG3": [
+      {
+        "sound": "goonercraft:voice.enderwoman.ahh"
+      }
+    ],
+    "bjcMSG4": [
+      {
+        "sound": "goonercraft:voice.enderwoman.breath"
+      }
+    ],
+    "bjcMSG5": [
+      {
+        "sound": "goonercraft:voice.enderwoman.breath"
+      }
+    ],
+    "bjcDone": [
+      {
+        "end": true
+      }
+    ],
+    "bjBlinkOut": [
+      {
+        "sound": "minecraft:entity.enderman.teleport",
+        "volume": 0.6,
+        "hook": "blink"
+      }
+    ],
+    "bjBlinkIn": [
+      {
+        "sound": "minecraft:entity.enderman.teleport",
+        "volume": 0.4,
+        "hook": "blink"
+      }
+    ],
+    "sexUiOn": [
+      {
+        "horny_meter": "show"
+      }
+    ],
+    "bjcBlackScreen": [
+      {
+        "black_screen": true
+      }
+    ],
+    "aimBack": [
+      {
+        "hook": "aim:5"
+      }
+    ],
+    "aimHer": [
+      {
+        "hook": "aim:48"
+      }
+    ]
+  }
+}

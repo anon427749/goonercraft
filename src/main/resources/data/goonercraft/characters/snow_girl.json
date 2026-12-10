@@ -1,0 +1,16 @@
+{
+  "name": "character.snow_girl.name",
+  "scale": 0.3,
+  "animation_group": "snow",
+  "index": {
+    "order": 7,
+    "description": "character.snow_girl.description",
+    "location": "character.snow_girl.location",
+    "chapter": 1
+  },
+  "services": {
+    "goonercraft:snow_girl/doggy": {}
+  },
+  "babies": true,
+  "fertility": 0.15
+}

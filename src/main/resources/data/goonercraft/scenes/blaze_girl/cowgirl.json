@@ -1,0 +1,174 @@
+{
+  "menu": "action.names.cowgirl",
+  "order": 4,
+  "start": "start",
+  "partner_pose": [
+    0.0,
+    -0.62,
+    1.8125,
+    180.0
+  ],
+  "undress": true,
+  "vaginal": true,
+  "dialogue": "blaze.dialogue.",
+  "xray": {
+    "position": "cowgirl",
+    "steps": {
+      "start": "start",
+      "slow": "slow",
+      "fast": "fast",
+      "cum": "finish"
+    },
+    "thrust": [
+      "cowgirlStartMSG2",
+      "cowgirlcumMSG1",
+      "cowgirlcumMSG2",
+      "cowgirlcumMSG3",
+      "cowgirlfastMSG1"
+    ]
+  },
+  "steps": {
+    "start": {
+      "action": "COWGIRLSTART",
+      "animation": "animation.blaze.cowgirlstart"
+    },
+    "slow": {
+      "action": "COWGIRLSLOW",
+      "animation": "animation.blaze.cowgirlslow2",
+      "loop": true,
+      "shift": "fast",
+      "finish": "cum"
+    },
+    "fast": {
+      "action": "COWGIRLFAST",
+      "animation": "animation.blaze.cowgirlfast",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "COWGIRLCUM",
+      "animation": "animation.blaze.cowgirlcum",
+      "last": true
+    }
+  },
+  "markers": {
+    "cowgirlStartMSG0": [
+      {
+        "sound": "goonercraft:voice.blaze_girl.giggle",
+        "volume": 1.0
+      }
+    ],
+    "cowgirlStartMSG1": [
+      {
+        "say": "like",
+        "horny_meter": "reset"
+      }
+    ],
+    "cowgirlStartMSG2": [
+      {
+        "sound": "goonercraft:voice.blaze_girl.ahh",
+        "volume": 1.0
+      },
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.75,
+        "horny": 0.02
+      },
+      {
+        "sound": "goonercraft:sfx.plap_wet",
+        "volume": 0.6
+      }
+    ],
+    "cowgirlStartDone": [
+      {
+        "goto": "slow",
+        "horny_meter": "show",
+        "partner_only": true
+      }
+    ],
+    "cowgirlfastMSG1": [
+      {
+        "sound": "goonercraft:voice.blaze_girl.ahh",
+        "volume": 1.0
+      },
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.75,
+        "horny": 0.04
+      },
+      {
+        "sound": "goonercraft:sfx.plap_wet",
+        "volume": 0.6
+      }
+    ],
+    "cowgirlfastDone": [
+      {
+        "goto": "slow",
+        "unless_jumping": true
+      }
+    ],
+    "cowgirlcumMSG1": [
+      {
+        "sound": "goonercraft:voice.blaze_girl.ahh",
+        "volume": 1.0
+      },
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.75
+      }
+    ],
+    "cowgirlcumMSG2": [
+      {
+        "sound": "goonercraft:voice.blaze_girl.moan",
+        "volume": 1.0
+      },
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.75
+      }
+    ],
+    "cowgirlcumMSG3": [
+      {
+        "sound": "goonercraft:misc.pounding",
+        "volume": 0.75
+      },
+      {
+        "sound": "goonercraft:sfx.cum_in",
+        "volume": 0.8
+      }
+    ],
+    "cowgirlcumMSG4": [
+      {
+        "horny_meter": "hide"
+      }
+    ],
+    "cowgirlcumMSG5": [
+      {
+        "say": "goodboy",
+        "sound": "goonercraft:voice.blaze_girl.aftersessionmoan",
+        "volume": 1.0
+      }
+    ],
+    "cowgirlcumMSG6": [
+      {
+        "black_screen": true
+      }
+    ],
+    "cowgirlcumDone": [
+      {
+        "end": true
+      }
+    ],
+    "cowgirlfastReady": [
+      {
+        "restart_if_jumping": true
+      }
+    ],
+    "cowgirlfastdomDone": [
+      {
+        "goto": "slow",
+        "unless_jumping": true
+      }
+    ]
+  }
+}

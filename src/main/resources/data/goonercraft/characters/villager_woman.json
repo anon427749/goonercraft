@@ -1,0 +1,33 @@
+{
+  "name": "character.villager_woman.name",
+  "scale": 0.4,
+  "animation_group": "villager",
+  "babies": true,
+  "index": {
+    "order": 6,
+    "description": "character.villager_woman.description",
+    "location": "character.villager_woman.location",
+    "chapter": 1
+  },
+  "services": {
+    "goonercraft:villager_woman/thighjob": {
+      "price": {
+        "item": "minecraft:emerald",
+        "count": 5
+      }
+    },
+    "goonercraft:villager_woman/blowjob_kneel": {
+      "price": {
+        "item": "minecraft:emerald",
+        "count": 6
+      }
+    },
+    "goonercraft:villager_woman/missionary_bed": {
+      "price": {
+        "item": "minecraft:emerald",
+        "count": 8
+      }
+    }
+  },
+  "fertility": 0.25
+}

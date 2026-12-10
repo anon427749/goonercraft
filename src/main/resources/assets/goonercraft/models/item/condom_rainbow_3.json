@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "goonercraft:item/condom_latex_rainbow_3",
+    "layer1": "goonercraft:item/condom_rest_3"
+  }
+}

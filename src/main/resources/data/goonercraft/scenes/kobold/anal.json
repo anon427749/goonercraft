@@ -1,0 +1,119 @@
+{
+  "anal": true,
+  "menu": "action.names.anal",
+  "order": 1,
+  "start": "start",
+  "dialogue": "kobold.dialogue.",
+  "xray": {"position": "doggy", "steps": {"start": "start", "slow": "slow", "fast": "fast", "cum": "finish"}, "thrust": ["pounding"]},
+  "steps": {
+    "start": {
+      "action": "KOBOLD_ANAL_START",
+      "animation": "animation.kobold.analStart"
+    },
+    "slow": {
+      "action": "KOBOLD_ANAL_SLOW",
+      "animation": "animation.kobold.analSoft",
+      "loop": true,
+      "shift": "fast",
+      "finish": "cum"
+    },
+    "fast": {
+      "action": "KOBOLD_ANAL_FAST",
+      "animation": "animation.kobold.analHard",
+      "loop": true,
+      "finish": "cum"
+    },
+    "cum": {
+      "action": "KOBOLD_ANAL_CUM",
+      "animation": "animation.kobold.analCum",
+      "last": true
+    }
+  },
+  "markers": {
+    "pounding": [
+      {
+        "sound": "goonercraft:misc.pounding"
+      }
+    ],
+    "giggle": [{"say": "analtext1"}, 
+      {
+        "sound": "goonercraft:girls.kobold.giggle"
+      }
+    ],
+    "moan": [
+      {
+        "sound": "goonercraft:girls.kobold.moan"
+      }
+    ],
+    "orgasm": [{"say": "analtext4"}, 
+      {
+        "sound": "goonercraft:girls.kobold.orgasm"
+      }
+    ],
+    "breath": [
+      {
+        "sound": "goonercraft:girls.kobold.lightbreathing",
+        "volume": 0.5
+      }
+    ],
+    "blackScreen": [{"say": "analtext5"}, 
+      {
+        "black_screen": true
+      }
+    ],
+    "analStartCam": [
+      {
+        "hook": "anal_camera"
+      }
+    ],
+    "analStartDone": [
+      {
+        "goto": "slow",
+        "horny_meter": "show"
+      }
+    ],
+    "analSoft": [{"say": "analtext2"}, 
+      {
+        "horny": 0.02
+      }
+    ],
+    "analHard": [{"say": "analtext3"}, 
+      {
+        "horny": 0.04
+      }
+    ],
+    "analHardMSG1": [
+      {
+        "sound": "goonercraft:girls.kobold.moan",
+        "chance": 0.25
+      }
+    ],
+    "analFastRapid": [
+      {
+        "restart_if_jumping": true,
+        "in_step": "fast"
+      },
+      {
+        "goto": "fast",
+        "if_jumping": true
+      }
+    ],
+    "analDone": [
+      {
+        "goto": "slow",
+        "in_step": "fast"
+      }
+    ],
+    "cum": [
+      {
+        "sound": "goonercraft:misc.smallinserts",
+        "volume": 3.0
+      }
+    ],
+    "analCumDone": [
+      {
+        "end": true
+      }
+    ]
+  }
+}

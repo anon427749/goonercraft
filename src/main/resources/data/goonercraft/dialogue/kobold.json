@@ -1,0 +1,1962 @@
+{
+  "profile": {
+    "hook": "A small dragon woman who keeps her tribe's blue fire and treats every kind word like something she still has to earn.",
+    "archetype": "earnest, proud, hardworking fire keeper; a grown woman of a small people, spiteful when it counts",
+    "backstory": "The last and smallest egg of her clutch; the elders said a small egg by a blue fire won't hatch, and her grandmother Ama Ashka, the fire keeper, kept it in her lap a whole winter, singing, until she hatched out of spite. Ashka gave her the fire stick and died the next winter asking her to keep singing the orange songs. Three winters ago a mine collapse broke her arm and she sat thirty nights at the cold end of the fire, which is why she never stops working. Her favourite button came from the one tall one who ever gave instead of took.",
+    "want": "To be wanted for who she is, not for how much ore she can carry; one day an egg that hatches warm.",
+    "fear": "Being useless. A kobold who can't work sits at the cold end of the fire.",
+    "contradiction": "Calls you sir and offers to carry everything, but bosses her whole tribe around and will bite anyone who calls her hoard junk. Says she doesn't know what the button is for; she knows exactly where it came from.",
+    "quirks": "Her tail thumps when she's happy and she pretends it doesn't; sneezes little blue sparks; a hoard of shiny odds and ends (the button is her favorite); 'Hmph'; counts everything because counting is a kind of work; hums Ashka's songs off key; hates the word lizard and houses with corners; has kept the tribe fire for eleven winters.",
+    "opinions": "Jenny: spelled her name wrong, a nice wrong. Blaze Girl: the first warm fire she ever felt. Galath: where is the other horn, is it in a hoard. Amalyth: the big dragon, family to be ashamed of, then proud of. Tikk the spear holder: asleep standing up.",
+    "never_says": "Dashes or middle dots; anything childish, she is an adult and her tribe's fire keeper; 'I love you' before devoted (she says treasure); her fire name out loud.",
+    "pattern_break": "The blue fire, Ashka, the cold end and the gates: she drops 'sir', no 'Hmph', speaks slowly.",
+    "memories": "Acquaintance: the hoard, the tribe, her hatching. Friend: the fire's story, Ashka, the button, the sea. Lover: the fire was never what went cold, the winter at the cold end. Devoted: her fire name, an egg by an orange fire.",
+    "nicknames": "tall one, sir, his name, treasure (lover), my treasure (devoted)",
+    "story": "Every kobold fire turned blue the night the gates closed and never warmed again. Sets story flag heard_blue_fire; the fire burns red again once the Nether is linked (seal_broken) and warm like the songs once amalyth_bound."
+  },
+  "voice": {
+    "cps": 36,
+    "pitch": 1.25,
+    "nick": [
+      "tall one",
+      "sir",
+      "{player}",
+      "treasure",
+      "my treasure"
+    ]
+  },
+  "gates": {
+    "3": true,
+    "4": true
+  },
+  "lines": [
+    {"id": "staff_chief_1", "when": {"holding": "dragon_staff", "her_master": true, "bond_min": 0, "kind": "any"}, "text": ["[face:surprised]The staff! You hold it like a real chief now, sir.", "[face:happy]*Her tail thumps against the ground. She steps on it.*", "Point it and the tribe walks with you. I'll carry the heavy end."], "once": false, "priority": 79},
+    {"id": "staff_chief_2", "when": {"holding": "dragon_staff", "her_master": true, "bond_min": 0, "kind": "any"}, "text": ["[face:happy]Chief. Hmph. It sounds good when I say it to you.", "Staff out, we follow. Staff away, we go back to work. That's the rule, sir."], "once": false, "priority": 79},
+    {"id": "staff_chief_3", "when": {"holding": "dragon_staff", "her_master": true, "bond_min": 2, "kind": "any"}, "text": ["[face:blush]You brought the staff just to talk to me? A chief doesn't have to do that.", "...I'm glad you did, {nick}."], "once": false, "priority": 79},
+    {"id": "staff_other_chief", "when": {"holding": "dragon_staff", "her_master": false, "following": true, "kind": "any"}, "text": ["[face:angry]That staff isn't pointed at my tribe, tall one.", "We already have a chief. Hmph. Put it away before somebody bites you."], "once": false, "priority": 79},
+    {
+      "id": "a_on_fire",
+      "when": {
+        "on_fire": true,
+        "kind": "any"
+      },
+      "text": "You're burning! Sir! Real fire, on you! ...Put it out, sir!",
+      "ambient": true,
+      "once": false,
+      "priority": 95
+    },
+    {
+      "id": "a_cold_shoulder",
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": "Hmph. Kobolds don't hurt the soft villagers. Go away for a while.",
+      "ambient": true,
+      "once": false,
+      "priority": 90
+    },
+    {
+      "id": "a_hurt",
+      "when": {
+        "health_below": 0.35,
+        "kind": "any"
+      },
+      "text": "Sir! You're bleeding. Sit down, that's an order. A polite order.",
+      "ambient": true,
+      "once": false,
+      "priority": 80
+    },
+    {
+      "id": "a_staff",
+      "when": {
+        "holding": "dragon_staff",
+        "chance": 0.7,
+        "kind": "any"
+      },
+      "text": "The dragon staff... you hold it like a real chief. My tail is not thumping. It isn't.",
+      "ambient": true,
+      "once": false,
+      "priority": 50
+    },
+    {
+      "id": "a_egg",
+      "when": {
+        "holding": "tribe_egg",
+        "kind": "any"
+      },
+      "text": "A tribe egg! Keep it warm, sir. Warmer than our fire, at least.",
+      "ambient": true,
+      "once": false,
+      "priority": 50
+    },
+    {
+      "id": "a_heart",
+      "when": {
+        "holding": "lewd_heart",
+        "kind": "any"
+      },
+      "text": "Sniff, sniff. That's warm. Real warm. Where did you find real warm?",
+      "ambient": true,
+      "once": false,
+      "priority": 55
+    },
+    {
+      "id": "a_gold",
+      "when": {
+        "holding": "gold",
+        "chance": 0.6,
+        "kind": "any"
+      },
+      "text": "Is that gold? For the hoard? Just asking. Just asking twice.",
+      "ambient": true,
+      "once": false,
+      "priority": 45
+    },
+    {
+      "id": "a_pick",
+      "when": {
+        "holding": "pickaxe",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Nice pickaxe. I'd carry it for you, if you let me. I carry everything.",
+      "ambient": true,
+      "once": false,
+      "priority": 30
+    },
+    {
+      "id": "a_snow",
+      "when": {
+        "biome": "snowy",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Cold, cold, cold. Dragons are not made for snow, sir.",
+      "ambient": true,
+      "once": false,
+      "priority": 25
+    },
+    {
+      "id": "a_rain",
+      "when": {
+        "rain": true,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "Achoo! ...Sorry. Rain makes me sneeze sparks.",
+      "ambient": true,
+      "once": false,
+      "priority": 15
+    },
+    {
+      "id": "a_night",
+      "when": {
+        "night": true,
+        "bond_min": 1,
+        "chance": 0.3,
+        "not_story": "amalyth_bound",
+        "kind": "any"
+      },
+      "text": "Stay near the fire tonight. It doesn't warm much, but it keeps the zombies honest.",
+      "ambient": true,
+      "once": false,
+      "priority": 20
+    },
+    {
+      "id": "a_wave",
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "{player}! Over here! I mined you something! Well. I mined. You can look at it.",
+      "ambient": true,
+      "once": false,
+      "priority": 5
+    },
+    {
+      "id": "a_orange",
+      "when": {
+        "story": "seal_broken",
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "The fire is still red! Did you see? Still red!",
+      "ambient": true,
+      "once": false,
+      "priority": 30
+    },
+    {
+      "id": "hit_0",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "Ow! Tall AND rude!",
+      "on": "hurt",
+      "once": false,
+      "priority": 20,
+      "face": "angry"
+    },
+    {
+      "id": "hit_1",
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Sir?! What did I do wrong?",
+      "on": "hurt",
+      "once": false,
+      "priority": 20,
+      "face": "sad"
+    },
+    {
+      "id": "left_0",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "Oh. Leaving. Okay. More work for me, then.",
+      "on": "left",
+      "once": false,
+      "priority": 20
+    },
+    {
+      "id": "left_2",
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": "Hmph. I'll tell you the rest at the fire tonight.",
+      "on": "left",
+      "once": false,
+      "priority": 20
+    },
+    {
+      "id": "villager_killed",
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:angry]The tribe saw what you did to that villager.",
+        "Kobolds work for a chief who protects things. Not one who breaks them."
+      ],
+      "priority": 95,
+      "once": false,
+      "bond": -5,
+      "forget": "villager_killed"
+    },
+    {
+      "id": "hurt_me",
+      "when": {
+        "memory": {
+          "hurt": 1
+        },
+        "kind": "any"
+      },
+      "text": "You hit me. A kobold remembers every scale that gets knocked loose.",
+      "priority": 90,
+      "once": false,
+      "forget": "hurt",
+      "face": "sad",
+      "choices": [
+        {
+          "text": "I'm sorry. That was wrong of me.",
+          "bond": 1,
+          "reply": "hm_sorry"
+        },
+        {
+          "text": "Say nothing.",
+          "reply": "hm_silent"
+        }
+      ]
+    },
+    {
+      "id": "hm_sorry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:sad]...Hmph. Fine. Don't do it again, sir."
+    },
+    {
+      "id": "hm_silent",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:angry]*She turns her back on you and starts sorting a chest very loudly.*"
+    },
+    {
+      "id": "away_long",
+      "when": {
+        "away_days_min": 3,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]You're alive! The tribe made a bet. I won.",
+        "[face:angry]...Don't tell them I was the only one betting you'd come back."
+      ],
+      "priority": 60,
+      "once": false
+    },
+    {
+      "id": "pregnant",
+      "when": {
+        "pregnant": true,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "[face:blush]Careful, sir. There's an egg on the way. A tough one, like her mother.",
+      "priority": 55,
+      "once": false
+    },
+    {
+      "id": "follow_hello",
+      "when": {
+        "following": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "[face:happy]Spear ready, shield up. Lead on!",
+      "priority": 6,
+      "once": false
+    },
+    {
+      "id": "c_nether",
+      "when": {
+        "dimension": "the_nether",
+        "kind": "any"
+      },
+      "text": [
+        "It's hot here. So hot. But it isn't warm, do you feel that?",
+        "[face:sad]Hot, but not warm. Like our fire. I don't like it."
+      ],
+      "priority": 8,
+      "once": false
+    },
+    {
+      "id": "first_meeting",
+      "when": {
+        "first_meeting": true,
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]Halt! Stop right there, tall one!",
+        "*A small dragon woman with a spear twice her height plants herself in your path. Her tail is very stiff.*",
+        "[face:angry]This is tribe ground. State your business. Quickly. I have eleven chests to sort."
+      ],
+      "priority": 100,
+      "once": true,
+      "choices": [
+        {
+          "text": "Just passing through.",
+          "set": {
+            "first_answer": 1
+          },
+          "reply": "fm_pass"
+        },
+        {
+          "text": "I came to trade.",
+          "bond": 1,
+          "set": {
+            "first_answer": 2
+          },
+          "reply": "fm_trade"
+        },
+        {
+          "text": "You're kind of cute when you're angry.",
+          "set": {
+            "first_answer": 3
+          },
+          "reply": "fm_cute"
+        }
+      ]
+    },
+    {
+      "id": "fm_pass",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Passing is allowed. Passing quietly is preferred.",
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_trade",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]Trade? Nobody trades with kobolds. They take the ore and run.",
+        "[face:happy]...You can stay. For now."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_cute",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:blush]C-cute?! I am a dragon. A fierce one. A grown one! I have kept the tribe fire for eleven winters!",
+        "[face:angry]...Hmph. You can stay. Don't say cute in front of the others."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:happy]I'm {name}. Fire keeper. Also ore sorter, wood counter, and spear holder when the spear holder is lazy.",
+        "If you need something carried, mined or chopped, ask. Kobolds are good at work.",
+        "*She turns to go, then turns back.*",
+        "And if you see anything shiny... I'm just saying. I'm a dragon."
+      ]
+    },
+    {
+      "id": "second_visit",
+      "when": {
+        "said": "first_meeting",
+        "days_since": {
+          "first_meeting": 1
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]The tall one came back! On purpose?",
+        "*Her tail thumps against a chest. She sits on it.*"
+      ],
+      "priority": 92,
+      "once": true,
+      "choices": [
+        {
+          "text": "On purpose.",
+          "bond": 1,
+          "reply": "sv_purpose"
+        },
+        {
+          "text": "Your tail is wagging.",
+          "reply": "sv_tail"
+        }
+      ]
+    },
+    {
+      "id": "sv_purpose",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Good. Good! Sit by the fire. It's blue, don't mind that."
+    },
+    {
+      "id": "sv_tail",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:angry]It is not. It's... adjusting. Dragons adjust."
+    },
+    {
+      "id": "about_hoard",
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Do you want to see the hoard? Nobody ever asks. I'll show you anyway.",
+        "This is a gold nugget. This is a glass shard that looks like a diamond. This is a button.",
+        "[face:happy]The button is my favorite. I don't know what it's for. That's why."
+      ],
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "choices": [
+        {
+          "text": "It's a great hoard.",
+          "bond": 2,
+          "reply": "ah_great"
+        },
+        {
+          "text": "It's... mostly junk?",
+          "reply": "ah_junk"
+        }
+      ]
+    },
+    {
+      "id": "ah_great",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]...Nobody ever said great before. You're going in the hoard. As a memory."
+    },
+    {
+      "id": "ah_junk",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:angry]It is NOT junk! [w:6]...The button is a little junk. I still love it."
+    },
+    {
+      "id": "about_tribe",
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "My tribe digs, chops and fights. That's what kobolds are for, the elders say.",
+        "[face:sad]A kobold who can't work sits at the cold end of the fire.",
+        "[w:6]I work very hard, sir."
+      ],
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "choices": [
+        {
+          "text": "You're more than your work.",
+          "bond": 3,
+          "reply": "at_more"
+        },
+        {
+          "text": "I can tell. You're amazing at it.",
+          "bond": 1,
+          "reply": "at_good"
+        }
+      ]
+    },
+    {
+      "id": "at_more",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]...",
+        "[face:blush]Don't say things like that so easily. I'll start believing them."
+      ]
+    },
+    {
+      "id": "at_good",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]I am! Best sorter in four camps. Hmph~"
+    },
+    {
+      "id": "about_fire",
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "Can I tell you about our fire? The real story. Not the one for the hatchlings.",
+        "In the old songs it was orange. Gold, like a hoard. It warmed you down to the scales.",
+        "[face:sad]Then one night, long before me, every kobold fire in the world turned blue. All at once. In every camp.",
+        "[w:8]It still burns. It still cooks. It just doesn't warm anymore. We sleep in a pile now, to keep warm."
+      ],
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "choices": [
+        {
+          "text": "What happened that night?",
+          "reply": "af_what"
+        },
+        {
+          "text": "Is that why you keep it?",
+          "reply": "af_keep"
+        }
+      ]
+    },
+    {
+      "id": "af_what",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "The elders say a dragon took the color. A big one, far away, at the edge of everything.",
+        "[face:sad]We're dragons too. Small ones. [w:6]So we feel... ashamed. Like it was family."
+      ],
+      "next": "af_end"
+    },
+    {
+      "id": "af_keep",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "Someone has to. If it goes out, we forget it was ever orange.",
+        "[face:happy]I sing the old songs to it. Every night. It doesn't listen yet."
+      ],
+      "next": "af_end"
+    },
+    {
+      "id": "af_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "*She pokes the blue flames with a stick. They don't crackle. They hum.*",
+      "set": {
+        "fire_told": 1
+      },
+      "story": "heard_blue_fire"
+    },
+    {
+      "id": "about_blue_heart",
+      "when": {
+        "bond_min": 3,
+        "flag": {
+          "fire_told": 1
+        },
+        "kind": "any"
+      },
+      "text": [
+        "I've thought about the fire a lot. Since the coal.",
+        "Coal can't fix it. Because the fire was never the thing that went cold.",
+        "[face:sad]We did. Every kobold, that night. Something got taken out of us, and the fire just shows it.",
+        "[face:blush][w:10]...But when you sit by it with me, my chest is warm. So whatever it was, it isn't all gone."
+      ],
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "choices": [
+        {
+          "text": "Then I'll keep sitting with you.",
+          "bond": 3,
+          "reply": "abh_sit"
+        },
+        {
+          "text": "Maybe we can get it back.",
+          "bond": 2,
+          "reply": "abh_back"
+        }
+      ]
+    },
+    {
+      "id": "abh_sit",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]Every night? [w:6]That's a lot of nights. I'll count them. For the hoard."
+    },
+    {
+      "id": "abh_back",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:surprised]From a big dragon? [w:6]...With you, I think I'd try. Hmph. Small dragons are brave."
+    },
+    {
+      "id": "about_us",
+      "when": {
+        "bond_min": 4,
+        "kind": "any"
+      },
+      "text": [
+        "The elders asked what you are to me. Master? Chief?",
+        "[face:blush]I said treasure. The best one in the hoard. They laughed. I didn't."
+      ],
+      "priority": 12,
+      "once": true,
+      "fresh": true
+    },
+    {
+      "id": "hd_ask",
+      "when": {
+        "said": "first_meeting",
+        "bond_max": 1,
+        "quest": {
+          "goonercraft:kobold_hoard": "none"
+        },
+        "kind": "any"
+      },
+      "text": [
+        "Sir, a question. A business question.",
+        "The hoard is small. Embarrassing, for a dragon. Twelve gold nuggets would make it... respectable."
+      ],
+      "priority": 50,
+      "choices": [
+        {
+          "text": "Twelve nuggets, coming up.",
+          "quest": "goonercraft:kobold_hoard=active",
+          "bond": 1,
+          "reply": "hd_yes"
+        },
+        {
+          "text": "What's in it for me?",
+          "quest": "goonercraft:kobold_hoard=active",
+          "reply": "hd_what"
+        }
+      ]
+    },
+    {
+      "id": "hd_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Respectable! Thank you, sir. I'll clear them a special corner."
+    },
+    {
+      "id": "hd_what",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:tongue]My gratitude. Which is very rare. And a surprise. Also rare."
+    },
+    {
+      "id": "hd_done",
+      "when": {
+        "quest": {
+          "goonercraft:kobold_hoard": "active"
+        },
+        "has": "minecraft:gold_nugget*12",
+        "kind": "any"
+      },
+      "text": "Are those twelve? Twelve shiny ones?",
+      "priority": 80,
+      "once": false,
+      "face": "surprised",
+      "choices": [
+        {
+          "text": "For the hoard.",
+          "take": "minecraft:gold_nugget*12",
+          "quest": "goonercraft:kobold_hoard=done",
+          "bond": 12,
+          "reply": "hd_thanks"
+        }
+      ]
+    },
+    {
+      "id": "hd_thanks",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "*She lays them out in a circle, then a spiral, then a circle again.*",
+        "[face:blush]Here. From the hoard. A real piece. Don't tell anyone a kobold gave something away."
+      ],
+      "give": "minecraft:emerald*1"
+    },
+    {
+      "id": "q_hoard",
+      "when": {
+        "quest": {
+          "goonercraft:kobold_hoard": "active"
+        },
+        "days_since": {
+          "q_hoard": 1
+        },
+        "kind": "any"
+      },
+      "text": "Twelve gold nuggets, sir. One gold ingot breaks into nine, if that helps.",
+      "priority": 10,
+      "once": false,
+      "face": "happy"
+    },
+    {
+      "id": "sh_ask",
+      "when": {
+        "bond_min": 1,
+        "not_opened": "followme",
+        "quest": {
+          "goonercraft:kobold_shield": "none"
+        },
+        "kind": "any"
+      },
+      "text": [
+        "You go out alone a lot. Into caves. Without a kobold.",
+        "[face:angry]That's very dangerous, and also very rude to kobolds.",
+        "Give me a shield, and I'll guard you. Spear in front, shield at the side. Proper."
+      ],
+      "priority": 63,
+      "choices": [
+        {
+          "text": "A shield it is.",
+          "quest": "goonercraft:kobold_shield=active",
+          "reply": "sh_yes"
+        },
+        {
+          "text": "Can you even lift a shield?",
+          "quest": "goonercraft:kobold_shield=active",
+          "reply": "sh_lift"
+        }
+      ]
+    },
+    {
+      "id": "sh_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]A proper shield! I'll paint something fierce on it."
+    },
+    {
+      "id": "sh_lift",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:angry]I lift ore all day! I could lift you! [w:6]...Probably. Just bring the shield."
+    },
+    {
+      "id": "sh_done",
+      "when": {
+        "quest": {
+          "goonercraft:kobold_shield": "active"
+        },
+        "has": "minecraft:shield",
+        "kind": "any"
+      },
+      "text": "A shield! For me?",
+      "priority": 80,
+      "once": false,
+      "face": "surprised",
+      "choices": [
+        {
+          "text": "Guard me well.",
+          "take": "minecraft:shield",
+          "quest": "goonercraft:kobold_shield=done",
+          "unlock": "followme",
+          "bond": 12,
+          "reply": "sh_thanks"
+        }
+      ]
+    },
+    {
+      "id": "sh_thanks",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "*She straps it on. It covers most of her. She looks extremely pleased about that.*",
+        "[face:happy]Done. Say follow me, and I follow. I'll guard your back. And your front. Everything."
+      ]
+    },
+    {
+      "id": "q_shield",
+      "when": {
+        "quest": {
+          "goonercraft:kobold_shield": "active"
+        },
+        "days_since": {
+          "q_shield": 1
+        },
+        "kind": "any"
+      },
+      "text": "A shield, sir. Planks and one iron ingot. Then I can guard you properly.",
+      "priority": 10,
+      "once": false,
+      "face": "happy"
+    },
+    {
+      "id": "co_ask",
+      "when": {
+        "bond_min": 2,
+        "flag": {
+          "fire_told": 1
+        },
+        "quest": {
+          "goonercraft:kobold_coal": "none"
+        },
+        "kind": "any"
+      },
+      "text": [
+        "I have an idea about the fire. A smart idea. Maybe a stupid one.",
+        "If I feed it real coal, the best coal, a lot of it... maybe it remembers how to be orange.",
+        "Sixteen pieces? I'd dig them myself, but the tribe needs me at the chests."
+      ],
+      "priority": 62,
+      "choices": [
+        {
+          "text": "I'll bring sixteen coal.",
+          "quest": "goonercraft:kobold_coal=active",
+          "bond": 1,
+          "reply": "co_yes"
+        },
+        {
+          "text": "It's worth a try.",
+          "quest": "goonercraft:kobold_coal=active",
+          "reply": "co_yes"
+        }
+      ]
+    },
+    {
+      "id": "co_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Sixteen! I'll clean out the fire pit. Twice."
+    },
+    {
+      "id": "co_done",
+      "when": {
+        "quest": {
+          "goonercraft:kobold_coal": "active"
+        },
+        "has": "minecraft:coal*16",
+        "kind": "any"
+      },
+      "text": "[face:surprised]Sixteen coal. The good black kind. Quick, quick, to the fire!",
+      "priority": 80,
+      "once": false,
+      "choices": [
+        {
+          "text": "Let's try it.",
+          "take": "minecraft:coal*16",
+          "quest": "goonercraft:kobold_coal=done",
+          "bond": 14,
+          "reply": "co_try"
+        }
+      ]
+    },
+    {
+      "id": "co_try",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "*She feeds the coal in, piece by piece. The fire roars up, tall and bright.*",
+        "[w:10]*Blue. Still blue.*",
+        "[face:sad]...Oh.",
+        "[face:happy][w:8]The whole tribe came to look at it, though. Nobody ever did that for our fire before.",
+        "Thank you, {player}. Really."
+      ]
+    },
+    {
+      "id": "q_coal",
+      "when": {
+        "quest": {
+          "goonercraft:kobold_coal": "active"
+        },
+        "days_since": {
+          "q_coal": 1
+        },
+        "kind": "any"
+      },
+      "text": "Sixteen coal for the fire, sir. It shows in the stone like black spots.",
+      "priority": 10,
+      "once": false,
+      "face": "happy"
+    },
+    {
+      "id": "st_ask",
+      "when": {
+        "bond_min": 1,
+        "not_opened": "strip",
+        "kind": "any"
+      },
+      "text": [
+        "Sir. Do you think kobolds are... pretty? Under the scales and straps?",
+        "[face:blush]The tribe says tall ones only like tall ones. I'm checking. For science."
+      ],
+      "priority": 65,
+      "choices": [
+        {
+          "text": "I think you're beautiful.",
+          "bond": 2,
+          "reply": "st_yes"
+        },
+        {
+          "text": "Show me, and I'll tell you.",
+          "reply": "st_show"
+        }
+      ]
+    },
+    {
+      "id": "st_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:blush]B-beautiful. Hmph.",
+        "Then ask me sometime when nobody's at the fire, and I'll take the straps off. You can look all you want."
+      ],
+      "unlock": "strip",
+      "bond": 3
+    },
+    {
+      "id": "st_show",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:tongue]Bold! Fine. When it's just us, ask, and I'll show you. Then you answer properly.",
+      "unlock": "strip",
+      "bond": 2
+    },
+    {
+      "id": "hm_ask",
+      "when": {
+        "bond_min": 3,
+        "not_opened": "setnewhome",
+        "kind": "any"
+      },
+      "text": [
+        "The tribe would be fine without me. Somebody else can keep the fire. I taught three of them.",
+        "[face:sad]But kobolds don't leave the camp. Not for anyone. That's the rule.",
+        "[w:8]...Would you be worth breaking a rule for? I think you would."
+      ],
+      "priority": 63,
+      "choices": [
+        {
+          "text": "Make a home with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "reply": "hm_yes"
+        },
+        {
+          "text": "Your tribe needs you.",
+          "reply": "hm_tribe"
+        }
+      ]
+    },
+    {
+      "id": "hm_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]Then pick a place. Somewhere with room for a chest for the hoard. That's my only rule now."
+    },
+    {
+      "id": "hm_tribe",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]...They do. Hmph. You're a good one, tall one. Ask me another time."
+    },
+    {
+      "id": "gt_ask",
+      "when": {
+        "bond_min": 4,
+        "not_opened": "garter",
+        "memory": {
+          "scenes": 3
+        },
+        "kind": "any"
+      },
+      "text": [
+        "Dragons keep what's precious. That's the whole point of a dragon.",
+        "[face:blush]So the used ones. From us. I want them on a band around my thigh. My hoard, on me, where you can see it."
+      ],
+      "priority": 63,
+      "choices": [
+        {
+          "text": "Then wear your hoard.",
+          "unlock": "garter",
+          "bond": 5,
+          "reply": "gt_yes"
+        },
+        {
+          "text": "Maybe keep them in a chest?",
+          "reply": "gt_no"
+        }
+      ]
+    },
+    {
+      "id": "gt_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:tongue]The best hoard any kobold ever had. Hehe."
+    },
+    {
+      "id": "gt_no",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:angry]A chest? Hmph. [w:6]...Fine. For now."
+    },
+    {
+      "id": "kb_offer",
+      "when": {
+        "bond_min": 2,
+        "not_opened": "blowjob",
+        "kind": "any"
+      },
+      "text": [
+        "Sir, you've helped the tribe so much. A kobold pays her debts.",
+        "[face:blush]Not with ore. With me. My mouth. If you want that. I want that."
+      ],
+      "priority": 64,
+      "choices": [
+        {
+          "text": "If you want to, I'd love it.",
+          "reply": "kb_yes"
+        },
+        {
+          "text": "You don't owe me anything.",
+          "bond": 2,
+          "reply": "kb_owe"
+        }
+      ]
+    },
+    {
+      "id": "kb_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:happy]Then ask me. And don't laugh if my tail thumps.",
+        "Bring the tribe one iron pickaxe and I'm yours, sir."
+      ],
+      "unlock": "blowjob",
+      "bond": 3
+    },
+    {
+      "id": "kb_owe",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:blush]...Then it isn't a debt. It's a gift. Even better. Ask me sometime.",
+        "Then bring the tribe one iron pickaxe and I'll owe you. Kobolds like owing."
+      ],
+      "unlock": "blowjob",
+      "bond": 3
+    },
+    {
+      "id": "ka_offer",
+      "when": {
+        "bond_min": 3,
+        "opened": "blowjob",
+        "not_opened": "anal",
+        "kind": "any"
+      },
+      "text": [
+        "{player}. I've been thinking about something at the fire. Too much.",
+        "[face:blush]From behind. The tribe would gasp. I don't care about the tribe right now."
+      ],
+      "priority": 64,
+      "choices": [
+        {
+          "text": "Only if you're sure.",
+          "bond": 2,
+          "reply": "ka_sure"
+        },
+        {
+          "text": "I've been thinking about it too.",
+          "reply": "ka_too"
+        }
+      ]
+    },
+    {
+      "id": "ka_sure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:happy]I'm a dragon. Dragons are always sure. Ask me, and go slow.",
+        "Three gold ingots for the hoard, sir. The tribe must think it was trade."
+      ],
+      "unlock": "anal",
+      "bond": 3
+    },
+    {
+      "id": "ka_too",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:tongue]Good! Then we agree. Kobolds like agreeing.",
+        "Three gold ingots for the hoard. Then the tribe won't ask."
+      ],
+      "unlock": "anal",
+      "bond": 3
+    },
+    {
+      "id": "km_offer",
+      "when": {
+        "bond_min": 4,
+        "opened": "anal",
+        "not_opened": "matingpress",
+        "kind": "any"
+      },
+      "text": [
+        "Hold the dragon staff for me, {player}. Be my chief. Properly.",
+        "[face:blush]Then I'm yours the old way. Pinned down, all of me. A dragon only gives that to her chief."
+      ],
+      "priority": 64,
+      "choices": [
+        {
+          "text": "I'll be your chief.",
+          "reply": "km_yes"
+        },
+        {
+          "text": "Are you sure about the old way?",
+          "reply": "km_sure"
+        }
+      ]
+    },
+    {
+      "id": "km_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Then take up the staff. And then take me~",
+      "unlock": "matingpress",
+      "bond": 4
+    },
+    {
+      "id": "km_sure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]Very sure. I've been sure for weeks. Ask me with the staff in hand.",
+      "unlock": "matingpress",
+      "bond": 4
+    },
+    {
+      "id": "gate_lover",
+      "when": {
+        "bond_min": 2,
+        "bond_max": 2,
+        "bond_points_min": 119,
+        "days_known_min": 4,
+        "time": "night",
+        "days_since": {
+          "gate_lover": 2
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:blush]{player}. Sit. Not as sir. As you.",
+        "Every kobold is useful. That's how we earn a place by the fire.",
+        "[w:8]But with you I forget to be useful. I just sit here. Happy. Doing nothing.",
+        "[face:sad]Is that allowed? To be wanted for doing nothing?"
+      ],
+      "priority": 72,
+      "once": false,
+      "choices": [
+        {
+          "text": "You're wanted just for being you.",
+          "gate": 3,
+          "bond": 6,
+          "set": {
+            "chose_her": 1
+          },
+          "reply": "kl_yes"
+        },
+        {
+          "text": "Let's figure it out slowly.",
+          "gate": 3,
+          "bond": 3,
+          "reply": "kl_slow"
+        },
+        {
+          "text": "I don't know.",
+          "inc": "unsure",
+          "reply": "kl_unsure"
+        }
+      ]
+    },
+    {
+      "id": "kl_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "...[w:12]",
+        "[face:blush]Then I'm putting you in the hoard. The middle of it. Where the button was.",
+        "*Her tail thumps against the ground three times. She doesn't stop it.*"
+      ]
+    },
+    {
+      "id": "kl_slow",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Slow is fine. Dragons live a long time."
+    },
+    {
+      "id": "kl_unsure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:sad]Right. Of course. [w:6]I'll go sort the chests.",
+        "*She picks up her spear and doesn't look back.*"
+      ]
+    },
+    {
+      "id": "gate_devoted",
+      "when": {
+        "bond_min": 3,
+        "bond_max": 3,
+        "bond_points_min": 199,
+        "days_known_min": 10,
+        "days_since": {
+          "gate_devoted": 2
+        },
+        "kind": "any"
+      },
+      "text": [
+        "The elders say a kobold's heart burns like her fire. Ours burn blue now, like everything.",
+        "[face:sad]I looked once. Inside. I was scared mine would be blue too.",
+        "[face:blush][w:10]It isn't. Not since you. It's orange, {player}. Like the old songs.",
+        "I want you to have it. All of it. The whole hoard of me."
+      ],
+      "priority": 72,
+      "once": false,
+      "choices": [
+        {
+          "text": "I'll guard it like a dragon.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "kd_guard"
+        },
+        {
+          "text": "I'll keep it warm.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "kd_warm"
+        },
+        {
+          "text": "Give me a little time.",
+          "reply": "kd_time"
+        }
+      ]
+    },
+    {
+      "id": "kd_guard",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]...Ha. You'd make a terrible dragon. Too nice. Keep it anyway."
+    },
+    {
+      "id": "kd_warm",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]It's already warm. Keep it that way. That's your only task."
+    },
+    {
+      "id": "kd_time",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Dragons wait for treasure all the time. I'll wait."
+    },
+    {
+      "id": "st_five_hearts",
+      "when": {
+        "hearts_min": 5,
+        "not_story": "seal_broken",
+        "kind": "any"
+      },
+      "text": [
+        "Five hearts, sir. I can smell every one of them. Warm, like the old songs.",
+        "[face:blush]None of them is mine. Kobolds don't make those. Our fire belongs to the whole tribe, not to one of us.",
+        "[face:happy]So light the old gate for us, yes? We'll sing when it opens."
+      ],
+      "priority": 69,
+      "once": true
+    },
+    {
+      "id": "st_four_hearts",
+      "when": {
+        "bond_min": 1,
+        "hearts_min": 4,
+        "hearts_max": 4,
+        "not_story": "seal_broken",
+        "kind": "any"
+      },
+      "text": [
+        "You carry four hearts. I can smell them. Warm, like the old songs.",
+        "[face:sad]The gate needs five, doesn't it. [w:6]I can't give you one. A kobold's fire is the tribe's fire.",
+        "[face:happy]But I know you'll find the last one. Big folk like you."
+      ],
+      "priority": 68,
+      "once": true
+    },
+    {
+      "id": "st_seal",
+      "when": {
+        "story": "seal_broken",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Something happened last night. Far away, a door opened. The whole tribe woke up at once.",
+        "[face:surprised]The fire turned. Red! Orange and red, like the old songs, in every camp at once!",
+        "[face:happy]It's warmer too. Not warm like the songs yet. But warmer. I felt it, {player}."
+      ],
+      "priority": 75,
+      "once": true
+    },
+    {
+      "id": "st_galath",
+      "when": {
+        "story": "galath_bound",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "The tribe says you beat the ruler of the hot place. And then you... kept her?",
+        "[face:tongue]Typical tall one. Collecting. You're worse than a dragon."
+      ],
+      "priority": 74,
+      "once": true
+    },
+    {
+      "id": "st_eyes",
+      "when": {
+        "story": "eyes_awakened",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Your green eyes look around now. Like they're hunting.",
+        "[face:sad]They're hunting the big dragon, aren't they. [w:6]Be careful with her. Dragons bite when they're scared."
+      ],
+      "priority": 74,
+      "once": true
+    },
+    {
+      "id": "st_amalyth",
+      "when": {
+        "story": "amalyth_bound",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]{player}! The fire! Come, look!",
+        "*In the middle of the camp the tribe fire burns orange. Gold, like a hoard. Every kobold is sitting around it, and nobody is working.*",
+        "[face:happy]It's warm. Warm down to the scales. Just like the songs.",
+        "[w:8]The big dragon gave it back. [w:6]You made her give it back by being kind to her. I know you. That's how you'd do it."
+      ],
+      "priority": 76,
+      "once": true
+    },
+    {
+      "id": "kb_mem_egg",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_tribe",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "I was the last egg of my clutch. The smallest. The elders said a small egg by a blue fire doesn't hatch.",
+        "My grandmother didn't listen. Ama Ashka. She was fire keeper then.",
+        "She kept my egg in her lap a whole winter, under her shawl, singing to it.",
+        "[face:happy]I hatched out of spite. That's what she said. Spite and singing.",
+        "[face:blush]...I'm still small. The spite stayed too."
+      ],
+      "choices": [
+        {
+          "text": "Spite looks good on you.",
+          "bond": 2,
+          "reply": "kbe_spite"
+        },
+        {
+          "text": "Your grandmother sounds wonderful.",
+          "bond": 2,
+          "reply": "kbe_ashka"
+        }
+      ]
+    },
+    {
+      "id": "kbe_spite",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:tongue]Hmph. Of course it does. I've had it my whole life."
+    },
+    {
+      "id": "kbe_ashka",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]She was. She bit the chief once. For me. The camp still talks about it."
+    },
+    {
+      "id": "kb_mem_ashka",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "kb_mem_egg",
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "bond": 1,
+      "text": [
+        "Ama Ashka kept the fire for forty winters before me.",
+        "When her claws got too stiff to hold the stick, she gave it to me. The smallest kobold in camp. Everyone laughed.",
+        "[face:sad]She died the next winter, in the pile. Warm. She asked me to sing her the orange songs, so the fire wouldn't forget them.",
+        "[w:8]I sing them every night. I don't know if the fire listens.",
+        "[w:6]I think she does."
+      ]
+    },
+    {
+      "id": "kb_mem_button",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_hoard",
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "I told you I don't know what the button is for. That's true.",
+        "[face:blush]But I know where it came from. I didn't tell you that part.",
+        "When I was very new, a tall one walked through the camp. Everyone hid. Tall ones take the ore and run.",
+        "I didn't hide. I was too new to know to. I'd torn my strap on a root and I was crying about it.",
+        "He sat down in the dirt, pulled a button off his own coat and fixed my strap with it. Then he left. He didn't take anything.",
+        "[w:8]You're the second tall one who didn't take anything, sir."
+      ],
+      "choices": [
+        {
+          "text": "And I'm not leaving.",
+          "bond": 3,
+          "reply": "kbb_stay"
+        },
+        {
+          "text": "That's why it's your favorite.",
+          "bond": 1,
+          "reply": "kbb_why"
+        }
+      ]
+    },
+    {
+      "id": "kbb_stay",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]...Good. I don't have a second button."
+    },
+    {
+      "id": "kbb_why",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]That's why. It was the only thing in the hoard somebody gave me. [w:6]Now there's you."
+    },
+    {
+      "id": "kb_mem_sea",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "first_meeting",
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "Can I tell you a secret wish? A small one.",
+        "The traders talk about the big water. The one that goes past where you can look.",
+        "They say it's salty.",
+        "[face:angry]I don't believe them. Why would anyone make water salty?",
+        "[face:sad]Kobolds don't leave the camp. So I'll never know. [w:6]Hmph. It's probably fine water."
+      ]
+    },
+    {
+      "id": "kb_mem_cold_end",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "kb_mem_ashka",
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": [
+        "Can I tell you about the worst winter? Not because it's a good story.",
+        "Three winters ago the mine came down on me. My arm broke in two places. I couldn't dig. I couldn't carry. I couldn't hold the stick.",
+        "So I sat at the cold end of the fire. That's the rule. Nobody was mean about it. [w:6]Nobody came, either.",
+        "[face:sad][w:10]Thirty nights. I counted them. I counted everything, because counting is a kind of work.",
+        "[w:8]That's why I carry everything, {player}. That's why I sort the chests twice. If I stop, I go back to the cold end."
+      ],
+      "choices": [
+        {
+          "text": "You'll never sit there again. Not with me.",
+          "bond": 3,
+          "reply": "kbc_never"
+        },
+        {
+          "text": "You don't have to earn a place with me.",
+          "bond": 3,
+          "reply": "kbc_earn"
+        }
+      ]
+    },
+    {
+      "id": "kbc_never",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:sad]You can't promise that.",
+        "[face:blush][w:8]Promise it anyway."
+      ]
+    },
+    {
+      "id": "kbc_earn",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]...Then what do I do with my hands?",
+        "[face:blush][w:6]Hold yours? Hmph. Fine. That's a kind of work too."
+      ]
+    },
+    {
+      "id": "kb_mem_fire_name",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "kb_mem_cold_end",
+        "bond_min": 4,
+        "kind": "any"
+      },
+      "bond": 2,
+      "text": [
+        "Every kobold has two names. A work name for the camp, and a fire name.",
+        "The fire name is only for your keeper and your mate. Ashka knew mine. Nobody since.",
+        "[face:blush]Come here. Lower. You're very tall.",
+        "*She cups her claws around your ear and whispers a word. It sounds like a small fire catching.*",
+        "[w:8]Don't ever say it out loud. Just know it. That's enough."
+      ]
+    },
+    {
+      "id": "kb_mem_clutch",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "kb_mem_fire_name",
+        "bond_min": 4,
+        "kind": "any"
+      },
+      "text": [
+        "When the fire is orange again, I want to keep an egg by it.",
+        "One that hatches warm. The first time. No spite needed.",
+        "[face:blush]Ours. Only if you want. A dragon can ask."
+      ],
+      "choices": [
+        {
+          "text": "I want that.",
+          "bond": 3,
+          "reply": "kbcl_yes"
+        },
+        {
+          "text": "One day.",
+          "bond": 1,
+          "reply": "kbcl_day"
+        }
+      ]
+    },
+    {
+      "id": "kbcl_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": [
+        "*Her tail thumps so hard a chest lid bangs shut.*",
+        "[face:angry]That wasn't me. [w:6]Hmph."
+      ]
+    },
+    {
+      "id": "kbcl_day",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:happy]Dragons wait. I'm good at it. I waited a whole winter in an egg."
+    },
+    {
+      "id": "kb_sea_seen",
+      "priority": 40,
+      "once": true,
+      "when": {
+        "said": "kb_mem_sea",
+        "biome": "ocean",
+        "following": true,
+        "kind": "any"
+      },
+      "text": [
+        "*She stands at the edge of the water for a long time without saying anything.*",
+        "[face:surprised]It goes past where you can look. It really does.",
+        "*She dips a claw in and licks it.*",
+        "[face:angry]Salty. They were right. Hmph.",
+        "[face:blush][w:6]...It's beautiful, {player}. Thank you for bringing me past the rule."
+      ]
+    },
+    {
+      "id": "kb_sing",
+      "priority": 20,
+      "once": true,
+      "when": {
+        "said": "kb_mem_ashka",
+        "night": true,
+        "not_story": "seal_broken",
+        "kind": "any"
+      },
+      "text": [
+        "*She is crouched by the blue fire, humming something old and off key. She stops when she sees you.*",
+        "[face:blush]That was Ashka's song. The orange one. [w:6]You can sit. Don't sing along, you don't know the words."
+      ]
+    },
+    {
+      "id": "kb_jenny",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "jenny",
+        "kind": "any"
+      },
+      "text": [
+        "The tall woman with the black book wrote my name down.",
+        "[face:happy]She spelled it wrong. I didn't tell her. It's a nice wrong."
+      ]
+    },
+    {
+      "id": "kb_blazy",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "blaze_girl",
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]Sir. Sir! That fire girl is WARM. Real warm, orange warm! I can feel it from here!",
+        "[face:blush]Can I stand next to her? Just for a little? I won't touch. Much."
+      ]
+    },
+    {
+      "id": "kb_galath",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "girl_nearby": "galath",
+        "kind": "any"
+      },
+      "text": [
+        "The ruler of the hot place. She only has one horn.",
+        "[face:surprised]Where's the other one? Is it in a hoard? Can I see the hoard?"
+      ]
+    },
+    {
+      "id": "kb_amalyth",
+      "priority": 31,
+      "once": true,
+      "when": {
+        "girl_nearby": "amalyth",
+        "story": "amalyth_bound",
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]...The big dragon.",
+        "*She plants her spear and stands very straight. Her tail is perfectly stiff.*",
+        "[face:blush]She said our fire is ours again. She said sorry. To a kobold.",
+        "[w:6]Big dragons don't say sorry. She did. I'm telling everyone. Twice."
+      ]
+    },
+    {
+      "id": "kb_c_lizard",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": [
+        "Somebody called me a lizard today.",
+        "[face:angry]I'm a DRAGON. Lizards don't have hoards. Lizards don't have opinions."
+      ]
+    },
+    {
+      "id": "kb_c_corners",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Why do tall ones build houses with corners? Dirt collects in corners. Round is better. Round is correct."
+    },
+    {
+      "id": "kb_c_count",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": [
+        "I counted the ore today. Four hundred and six.",
+        "[face:happy]Then I counted it again. Four hundred and six. Very relaxing."
+      ]
+    },
+    {
+      "id": "kb_c_tikk",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Tikk fell asleep holding the spear again. Standing up. I'm impressed and angry at the same time."
+    }
+  ]
+}

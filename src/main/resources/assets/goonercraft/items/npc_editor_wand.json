@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "goonercraft:port_editor_target",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "goonercraft:item/npc_editor_wand_active"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "goonercraft:item/npc_editor_wand"
+    }
+  }
+}

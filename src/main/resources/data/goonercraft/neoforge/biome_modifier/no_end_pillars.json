@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "minecraft:the_end",
+  "features": "minecraft:end_spike",
+  "steps": "surface_structures"
+}

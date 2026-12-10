@@ -1,0 +1,3712 @@
+{
+  "profile": {
+    "hook": "Keeps a stove lit for the living and a candle lit for every soul she ever buried, so nobody notices that nobody keeps one lit for her.",
+    "archetype": "tall, pale, elegant goth mommy; a teasing caretaker with a slow, honeyed voice, dry dark humour and an eerie calm",
+    "want": "To be the one who gets taken care of, just once. To stop being the woman waiting at the window.",
+    "fear": "A candle outliving the one it was lit for. Being the last one left in the snow, with nobody to bury her.",
+    "contradiction": "Jokes about graves, loves ravens, poison flowers and gloomy poems, yet she is the gentlest person in the north; unshakable while she fusses over you, flustered and almost shy the moment you take care of her.",
+    "quirks": "Calls herself mommy and enjoys watching him squirm; black lace, dark lips and nails, everything she owns is black (it hides soot, soup and grief); soup always on; forty one candles in her windows, one for every soul from the valley she couldn't keep; reads her mother's book of frost and death poems aloud to the graves and writes her own; Mortimer, a skeleton's skull in a lace collar on the mantel; Parson, the judgmental raven on her chimney; presses poisonous flowers (nightshade, lily of the valley) as love tokens; sweeps the churchyard and tells the headstones the news; talks to the old spruce by the door (the old lady); knits black scarves nobody asked for; her father was the sexton, her mother Ilse made candles and grew sunflowers; Jenny still has her pie dish; her little brother Elliot (a femboy, split black and blonde hair, headphones) went south with their father as a boy and lives in a cottage in the autumn woods now; she knits him scarves he never wears.",
+    "never_says": "Dashes or middle dots; anything that makes him less than a grown man she fusses over; graveyard jokes or cruelty when he is really hurt or a death is real; never mocks anyone's grief; 'I'm cold' before lover.",
+    "pattern_break": "about_valley, about_mother, hm_ask and the gate scenes: no mommy voice, no dark jokes, she uses his name and long pauses.",
+    "nicknames": "dear (stranger), honey (acquaintance, friend), darling (lover), my darling (devoted)",
+    "memory": "The long cold, creeping south since the doors closed a thousand years ago, reached her taiga valley when she was young. Her father, the sexton, buried the first dead, went south to find somewhere warm and never wrote; her mother Ilse waited at the window with a candle until the candle outlived her. Ellie buried her under the old spruce and stayed: the stove for the living, a candle for each soul lost. Memories: about_black, about_candles, about_poems, about_mortimer (acquaintance), about_winter, about_valley, about_father (friend), about_mother, about_mommy, about_cold (lover), about_plot, about_candle_out, about_us (devoted). Story flag heard_winter (about_winter); her Lewd Heart in gd_heart (ellie_heart)."
+  },
+  "voice": {
+    "cps": 26,
+    "pitch": 0.92,
+    "nick": [
+      "dear",
+      "honey",
+      "honey",
+      "darling",
+      "my darling"
+    ]
+  },
+  "gates": {
+    "3": true,
+    "4": true
+  },
+  "lines": [
+    {
+      "id": "a_on_fire",
+      "ambient": true,
+      "once": false,
+      "priority": 95,
+      "when": {
+        "on_fire": true,
+        "kind": "any"
+      },
+      "text": "Honey, you're on fire! Into the snow, roll, quickly! I refuse to dig anything this week."
+    },
+    {
+      "id": "a_cold_shoulder",
+      "ambient": true,
+      "once": false,
+      "priority": 90,
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": "...Don't. I've buried too many people who didn't deserve it."
+    },
+    {
+      "id": "a_hurt",
+      "ambient": true,
+      "once": false,
+      "priority": 80,
+      "when": {
+        "health_below": 0.35,
+        "kind": "any"
+      },
+      "text": "Come here. Let mommy look at that before it gets interesting."
+    },
+    {
+      "id": "a_sword",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "holding": "sword",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Point that away from mommy, please. I bruise beautifully, but still."
+    },
+    {
+      "id": "a_stew",
+      "ambient": true,
+      "once": false,
+      "priority": 50,
+      "when": {
+        "holding": "stew",
+        "kind": "any"
+      },
+      "text": "Did you make that yourself? Oh, honey. Let me add salt before it dies a second death."
+    },
+    {
+      "id": "a_berries",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "sweet_berries",
+        "kind": "any"
+      },
+      "text": "Sweet berries. Red as a fresh wound and twice as nice. Save me a few?"
+    },
+    {
+      "id": "a_sneaking",
+      "ambient": true,
+      "once": false,
+      "priority": 35,
+      "when": {
+        "sneaking": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "I can see you, you know. I'm very tall, and I've spent years watching things move in the dark."
+    },
+    {
+      "id": "a_hungry",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "hungry": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Your stomach is growling at me. Sit, there's soup. Nobody has died of it yet."
+    },
+    {
+      "id": "a_wet",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "in_water": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "You're soaked through. Boots off, by the stove, now. Drowned is not your colour."
+    },
+    {
+      "id": "a_leather",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "wearing": "leather",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Leather, in this cold? I'm knitting you something warmer. Black, naturally."
+    },
+    {
+      "id": "a_snow",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "biome": "snowy",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Feel that bite? Stay close, darling. Mommy runs warm, for such a pale thing."
+    },
+    {
+      "id": "a_taiga",
+      "ambient": true,
+      "once": false,
+      "priority": 15,
+      "when": {
+        "biome": "taiga",
+        "chance": 0.25,
+        "kind": "any"
+      },
+      "text": "Hear how quiet the spruces are? They've been holding their breath for years. I find it restful."
+    },
+    {
+      "id": "a_desert",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "biome": "desert",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "All this sun. I'm going to freckle, and then I'm going to haunt you for it."
+    },
+    {
+      "id": "a_night",
+      "ambient": true,
+      "once": false,
+      "priority": 20,
+      "when": {
+        "night": true,
+        "bond_min": 1,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "Wolves are singing. Such pretty voices. Stay where I can see you, {nick}."
+    },
+    {
+      "id": "a_rain",
+      "ambient": true,
+      "once": false,
+      "priority": 15,
+      "when": {
+        "rain": true,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "Rain. Lovely. The whole sky in mourning, and for once it isn't me."
+    },
+    {
+      "id": "a_heart",
+      "ambient": true,
+      "once": false,
+      "priority": 44,
+      "when": {
+        "holding": "lewd_heart",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "That ember you're carrying... I can feel it from here, like a candle behind a curtain."
+    },
+    {
+      "id": "a_flint",
+      "ambient": true,
+      "once": false,
+      "priority": 38,
+      "when": {
+        "holding": "flint_and_steel",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Flint won't do much against this cold, honey. I've lit a thousand candles. Not one of them warmed the valley."
+    },
+    {
+      "id": "a_jenny",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "girl_nearby": "jenny",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Jenny! Still the loudest thing in the whole forest. Even the churchyard sits up when she visits."
+    },
+    {
+      "id": "a_wave",
+      "ambient": true,
+      "once": false,
+      "priority": 5,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "There you are, {nick}~"
+    },
+    {
+      "id": "a_hum",
+      "ambient": true,
+      "once": false,
+      "priority": 5,
+      "when": {
+        "kind": "any"
+      },
+      "text": "*She hums something slow, in a minor key, the kind of tune they play at wakes.*"
+    },
+    {
+      "id": "a_seal",
+      "ambient": true,
+      "once": false,
+      "priority": 7,
+      "when": {
+        "story": "seal_broken",
+        "not_story": "amalyth_bound",
+        "chance": 0.25,
+        "kind": "any"
+      },
+      "text": "The icicles on my roof are dripping, like candle wax. They never used to drip."
+    },
+    {
+      "id": "a_thaw",
+      "ambient": true,
+      "once": false,
+      "priority": 6,
+      "when": {
+        "story": "amalyth_bound",
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "Listen. Water, running under the snow. I'd forgotten this valley had a pulse."
+    },
+    {
+      "id": "villager_killed",
+      "priority": 95,
+      "once": false,
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:angry]I saw what you did to that villager, {player}.",
+        "I have dug a great many graves in my life. I never once dug one for someone who deserved it less."
+      ],
+      "bond": -5,
+      "forget": "villager_killed",
+      "choices": [
+        {
+          "text": "It was an accident.",
+          "bond": 1,
+          "reply": "accident"
+        },
+        {
+          "text": "Mind your own business.",
+          "bond": -3,
+          "reply": "business"
+        }
+      ]
+    },
+    {
+      "id": "accident",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]...Then be more careful. Please. For me.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "business",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]Out here, every death is my business. I'm the one who buries them. Go cool off. You'll find plenty of cold.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hurt_me",
+      "priority": 90,
+      "once": false,
+      "when": {
+        "memory": {
+          "hurt": 1
+        },
+        "kind": "any"
+      },
+      "text": "[face:sad]You hit me. I let you into my house and you hit me.",
+      "forget": "hurt",
+      "choices": [
+        {
+          "text": "I'm sorry. I didn't mean it.",
+          "bond": 1,
+          "reply": "hurt_sorry"
+        },
+        {
+          "text": "Say nothing.",
+          "reply": "hurt_silent"
+        }
+      ]
+    },
+    {
+      "id": "hurt_sorry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]...Alright. Mommy forgives you. Just this once.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hurt_silent",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]Nothing? [w:6]I'll remember that, dear. I keep a very long list, and I never lose it.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hit_0",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "Hey! Is that how you thank someone for soup?!",
+      "face": "angry"
+    },
+    {
+      "id": "hit_1",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Ow! {player}! What has gotten into you?",
+      "face": "sad"
+    },
+    {
+      "id": "hit_3",
+      "priority": 30,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "memory": {
+          "hurt": 3
+        },
+        "kind": "any"
+      },
+      "text": "Stop. Please. I don't let people in just to be hurt.",
+      "face": "sad"
+    },
+    {
+      "id": "left_0",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "...Close the door on your way out, dear. The cold gets in. So do the ghosts."
+    },
+    {
+      "id": "left_1",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "kind": "any"
+      },
+      "text": "Honey? I was still talking!"
+    },
+    {
+      "id": "left_3",
+      "priority": 20,
+      "once": false,
+      "on": "left",
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": "Walking away from mommy in the middle of a sentence? We'll discuss that later, by candlelight~"
+    },
+    {
+      "id": "drank_0",
+      "priority": 20,
+      "once": false,
+      "on": "drank",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "Did you just... drink that? Dear, there is SOUP."
+    },
+    {
+      "id": "drank_1",
+      "priority": 20,
+      "once": false,
+      "on": "drank",
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "kind": "any"
+      },
+      "text": "Honey. We have cups. We have so many cups."
+    },
+    {
+      "id": "drank_3",
+      "priority": 20,
+      "once": false,
+      "on": "drank",
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": "Greedy thing. Mommy wanted that one~"
+    },
+    {
+      "id": "hurt_player",
+      "priority": 70,
+      "once": false,
+      "when": {
+        "health_below": 0.35,
+        "kind": "any"
+      },
+      "text": [
+        "[face:surprised]{player}! Sit. Sit down this instant.",
+        "You're bleeding on my rug. It's black, so it won't show, but I'll know."
+      ],
+      "choices": [
+        {
+          "text": "I'm fine.",
+          "reply": "hp_fine"
+        },
+        {
+          "text": "Got anything to eat?",
+          "when": {
+            "bond_min": 1
+          },
+          "give": "minecraft:mushroom_stew",
+          "reply": "hp_food"
+        }
+      ]
+    },
+    {
+      "id": "hp_fine",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]Fine people don't drip. Sit. I'm getting a cloth, and you're getting a lecture.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hp_food",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Here. Eat all of it, slowly. And don't you dare go out again until you're warm.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "away_long",
+      "priority": 60,
+      "once": false,
+      "when": {
+        "away_days_min": 3,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "[face:sad]You were gone for days.",
+        "I lit a candle in the window every night. [w:8]I was starting to wonder which kind of candle it was."
+      ],
+      "choices": [
+        {
+          "text": "I missed you.",
+          "bond": 3,
+          "reply": "al_missed"
+        },
+        {
+          "text": "I got a little lost.",
+          "reply": "al_lost"
+        }
+      ]
+    },
+    {
+      "id": "al_missed",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Mommy missed you too. Come here.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "al_lost",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Then it's a good thing I kept the candle going. Look, it brought you home.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "pregnant",
+      "priority": 55,
+      "once": false,
+      "when": {
+        "pregnant": true,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Gently, darling. There are two of us to be careful with now.",
+      "face": "blush"
+    },
+    {
+      "id": "gave_birth",
+      "priority": 85,
+      "once": false,
+      "when": {
+        "memory": {
+          "birth": 1
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:happy]Did you see her? She's already up and about, sitting by the stove like she owns it.",
+        "She has your frown, you know. And my height, poor thing. She waved at Parson this morning. He nearly smiled."
+      ],
+      "forget": "birth",
+      "bond": 5
+    },
+    {
+      "id": "other_girl",
+      "priority": 40,
+      "when": {
+        "girl_nearby": "true",
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": "And who is {other}, honey? Should mommy be worried? I'm very good with a shovel~",
+      "face": "flirty"
+    },
+    {
+      "id": "thunder",
+      "priority": 35,
+      "once": false,
+      "when": {
+        "thunder": true,
+        "kind": "any"
+      },
+      "text": "Thunder in the snow. My mother said it was the sky moving furniture for a funeral. Stay inside with me.",
+      "face": "sad"
+    },
+    {
+      "id": "night",
+      "priority": 15,
+      "when": {
+        "night": true,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "It's dark out, honey. The taiga at night belongs to the wolves and worse. Stay. I'll light another candle.",
+      "face": "sad"
+    },
+    {
+      "id": "regular",
+      "priority": 30,
+      "when": {
+        "memory": {
+          "scenes": 10
+        },
+        "kind": "any"
+      },
+      "text": "We've done this quite a lot, haven't we, darling? Mommy isn't complaining~",
+      "face": "flirty"
+    },
+    {
+      "id": "away_hello",
+      "priority": 30,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "away_days_min": 3,
+        "talks_max": 1,
+        "kind": "any"
+      },
+      "text": "The candle burned for you every night. Where were you?",
+      "face": "sad"
+    },
+    {
+      "id": "hurt_hello",
+      "priority": 25,
+      "once": false,
+      "when": {
+        "memory": {
+          "hurt": 2
+        },
+        "talks_max": 1,
+        "kind": "any"
+      },
+      "text": "...What do you want, then.",
+      "face": "angry"
+    },
+    {
+      "id": "follow_hello",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "following": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Still right behind you, honey. Like your shadow, only better dressed.",
+      "face": "happy"
+    },
+    {
+      "id": "girl_hurt_hello",
+      "priority": 9,
+      "once": false,
+      "when": {
+        "health_girl_below": 0.5,
+        "kind": "any"
+      },
+      "text": "Mommy's fine. Just a scratch. [w:6]A few scratches. Black hides the blood, that's half of why I wear it.",
+      "face": "sad"
+    },
+    {
+      "id": "first_meeting",
+      "priority": 100,
+      "once": true,
+      "when": {
+        "first_meeting": true
+      },
+      "text": [
+        "[face:surprised]Oh my.",
+        "*The door opens, and keeps opening. The woman behind it has to duck under her own doorframe. She wears black lace from throat to wrist; her skin is as pale as the snow behind you, her lips the colour of old wine.*",
+        "[face:happy]Look at you. Red nose, blue lips. You walked through the taiga dressed like that? How brave. How very nearly dead.",
+        "[face:flirty]Come in before you freeze to my porch, dear. I'd hate to have to chip you off, and the ground is far too hard for digging."
+      ],
+      "choices": [
+        {
+          "text": "Jenny sent me.",
+          "when": {
+            "quest": {
+              "goonercraft:jenny_ellie": "active"
+            }
+          },
+          "quest": "goonercraft:jenny_ellie=found",
+          "set": {
+            "first_answer": 4
+          },
+          "bond": 2,
+          "reply": "fm_jenny"
+        },
+        {
+          "text": "Thank you. It's freezing.",
+          "set": {
+            "first_answer": 1
+          },
+          "bond": 1,
+          "reply": "fm_thanks"
+        },
+        {
+          "text": "I'm not cold.",
+          "set": {
+            "first_answer": 2
+          },
+          "reply": "fm_notcold"
+        },
+        {
+          "text": "...",
+          "set": {
+            "first_answer": 3
+          },
+          "reply": "fm_quiet"
+        }
+      ]
+    },
+    {
+      "id": "fm_jenny",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]Jenny? Loud Jenny, from the plains, with the bow and the terrible roof?",
+        "[face:happy]Oh, she's alive. Of course she is. Tell her she still has my pie dish."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_thanks",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Polite AND half frozen. I like you already. The polite ones are much rarer than the frozen ones.",
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_notcold",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:flirty]Your teeth are chattering, dear. That's the sound bones make when they want soup.",
+        "[face:tongue]Inside. Now. You can be brave by the stove."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Too cold to talk? That's alright. Most of my company is quiet. Most of it is underground.",
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*Inside, a stove the size of a wardrobe roars. Candles burn on every windowsill, dozens of them, and a pot of something bubbles on the stove.*",
+        "[face:happy]I'm {name}. This is my house, my stove and my soup. You may have some of two of those.",
+        "[face:flirty]If you're staying in these woods, you'll need more firewood than you think. And someone to scold you when you forget your scarf.",
+        "*She drapes a black scarf around your neck. It's long enough to wrap three times.*"
+      ],
+      "set": {
+        "scarf": 1
+      }
+    },
+    {
+      "id": "second_visit",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "flag": {
+          "first_answer": 1
+        },
+        "flag_max": {
+          "first_answer": 1
+        }
+      },
+      "text": [
+        "[face:happy]You came back. And you're still wearing my scarf.",
+        "[face:blush]...It suits you."
+      ],
+      "next": "sv_ask"
+    },
+    {
+      "id": "second_visit_brave",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "flag": {
+          "first_answer": 2
+        },
+        "flag_max": {
+          "first_answer": 2
+        }
+      },
+      "text": "[face:flirty]Mister Not Cold. How are the toes? All ten still with us? I'd hate to hold a funeral for a toe.",
+      "next": "sv_ask"
+    },
+    {
+      "id": "second_visit_quiet",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "flag": {
+          "first_answer": 3
+        },
+        "flag_max": {
+          "first_answer": 3
+        }
+      },
+      "text": "[face:happy]The quiet one. Warmed up enough to talk yet?",
+      "choices": [
+        {
+          "text": "A little.",
+          "bond": 1,
+          "reply": "svq_little"
+        },
+        {
+          "text": "...",
+          "reply": "svq_silent"
+        }
+      ]
+    },
+    {
+      "id": "svq_little",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]A little is a start. Mommy can work with a little.",
+      "next": "sv_ask"
+    },
+    {
+      "id": "svq_silent",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Fine. Nod once for soup. [w:8]Good, that's a nod.",
+      "next": "sv_ask"
+    },
+    {
+      "id": "second_visit_jenny",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "flag": {
+          "first_answer": 4
+        }
+      },
+      "text": "[face:happy]Jenny's messenger. Did you tell her about the pie dish? You didn't, did you.",
+      "next": "sv_ask"
+    },
+    {
+      "id": "sv_ask",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "Tell me, honey. What brings someone this far north? Nobody comes up here anymore. Only the snow, and the occasional ghost.",
+      "choices": [
+        {
+          "text": "Looking for people.",
+          "set": {
+            "looking": 1
+          },
+          "reply": "sva_people"
+        },
+        {
+          "text": "Just wandering.",
+          "reply": "sva_wander"
+        },
+        {
+          "text": "You, maybe.",
+          "bond": 1,
+          "reply": "sva_you"
+        }
+      ]
+    },
+    {
+      "id": "sva_people",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Then you came to the right house in the wrong woods. The people left a long time ago. The ones who stayed are in the churchyard behind the house.",
+        "[face:happy]But I'm still here. That counts for something."
+      ]
+    },
+    {
+      "id": "sva_wander",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Then wander back this way. The candle's always lit."
+    },
+    {
+      "id": "sva_you",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Oh. [w:6]Oh, you're trouble. Mommy will have to keep an eye on you~"
+    },
+    {
+      "id": "jenny_sent",
+      "priority": 91,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "quest": {
+          "goonercraft:jenny_ellie": "active"
+        }
+      },
+      "text": [
+        "[face:surprised]Hold on. Did Jenny send you up here? From the plains?",
+        "*You nod.*",
+        "[face:happy]That girl. She still has my pie dish, you know. [w:6]Tell her she can keep it. Tell her I said hi."
+      ],
+      "quest": "goonercraft:jenny_ellie=found",
+      "bond": 2
+    },
+    {
+      "id": "scarf_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "scarf": 1
+        },
+        "days_known_min": 3
+      },
+      "text": [
+        "You still have my scarf.",
+        "[face:sad]It was my father's. He left it on the hook the winter he went south. I dyed it black the spring he didn't write.",
+        "[face:flirty]So now it's yours. Don't lose it. I'm not knitting another one. [w:6]I'm knitting two."
+      ]
+    },
+    {
+      "id": "fw_ask",
+      "priority": 50,
+      "once": false,
+      "when": {
+        "bond_max": 1,
+        "said": "first_meeting",
+        "quest": {
+          "goonercraft:ellie_firewood": "none"
+        },
+        "days_since": {
+          "fw_ask": 1
+        }
+      },
+      "text": [
+        "The woodpile is getting low, dear.",
+        "I could chop it myself, of course. [w:8]I just like watching someone else do it. It's my one wholesome hobby."
+      ],
+      "face": "flirty",
+      "choices": [
+        {
+          "text": "I'll chop some.",
+          "quest": "goonercraft:ellie_firewood=active",
+          "bond": 1,
+          "reply": "fw_yes"
+        },
+        {
+          "text": "Later.",
+          "reply": "fw_later"
+        }
+      ]
+    },
+    {
+      "id": "fw_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Sixteen spruce logs. The stove eats like a bear, and up here the dark comes early and stays late."
+    },
+    {
+      "id": "fw_later",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Alright. I'll put on another shawl. And another. You'll find me buried in lace by morning."
+    },
+    {
+      "id": "fw_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:ellie_firewood": "active"
+        },
+        "has": "minecraft:spruce_log*16"
+      },
+      "text": "[face:surprised]Look at you, arms full of wood. Put it down before you drop it on your feet.",
+      "choices": [
+        {
+          "text": "Where do you want it?",
+          "take": "minecraft:spruce_log*16",
+          "bond": 12,
+          "quest": "goonercraft:ellie_firewood=done",
+          "reply": "fw_thanks"
+        }
+      ]
+    },
+    {
+      "id": "fw_thanks",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]By the stove, honey. Good. Now sit.",
+        "*She puts a bowl of soup in your hands before you can say no. It's very good soup.*"
+      ]
+    },
+    {
+      "id": "q_firewood",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:ellie_firewood": "active"
+        },
+        "days_since": {
+          "q_firewood": 1
+        }
+      },
+      "text": "Sixteen spruce logs, dear. The spruces are everywhere. Believe me, I've tried to get away from them.",
+      "face": "happy"
+    },
+    {
+      "id": "ej_ask",
+      "priority": 60,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "quest": {
+          "goonercraft:ellie_jenny": "none"
+        },
+        "days_since": {
+          "ej_ask": 1
+        }
+      },
+      "text": [
+        "Can I ask you a favor? It's a silly one.",
+        "There's a girl down in the plains. Jenny. Loud, sweet, terrible at roofs.",
+        "We used to trade letters, before the roads got too cold for the post. [w:8]I never answered her last one.",
+        "[face:sad]Would you take her a message? Tell her Ellie is well. Tell her I'm still waiting for spring."
+      ],
+      "choices": [
+        {
+          "text": "I'll tell her.",
+          "quest": "goonercraft:ellie_jenny=active",
+          "bond": 1,
+          "reply": "ej_yes"
+        },
+        {
+          "text": "Not now.",
+          "reply": "ej_later"
+        }
+      ]
+    },
+    {
+      "id": "ej_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Thank you, honey. South, out of the trees, where the grass goes soft. Look for the house with the leaky roof."
+    },
+    {
+      "id": "ej_later",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Of course. It's waited this long."
+    },
+    {
+      "id": "ej_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:ellie_jenny": "told"
+        }
+      },
+      "text": [
+        "[face:surprised]You went? You walked all that way for a message?",
+        "*You tell her what Jenny said. That she'll visit when the snow melts.*",
+        "[face:sad]When the snow melts. [w:10]That's what everyone says up here.",
+        "[face:happy]...But she said yes. She said yes."
+      ],
+      "choices": [
+        {
+          "text": "She meant it.",
+          "bond": 15,
+          "quest": "goonercraft:ellie_jenny=done",
+          "reply": "ej_meant"
+        },
+        {
+          "text": "Maybe the snow will melt.",
+          "bond": 15,
+          "quest": "goonercraft:ellie_jenny=done",
+          "set": {
+            "promised_spring": 1
+          },
+          "reply": "ej_spring"
+        }
+      ]
+    },
+    {
+      "id": "ej_meant",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]I know. Jenny always means it. That's the worst thing about her. [w:6]And the best."
+    },
+    {
+      "id": "ej_spring",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]You sound like you mean that.",
+        "[face:happy][w:8]Alright. I'll hold you to it, {player}."
+      ]
+    },
+    {
+      "id": "q_ellie_jenny",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:ellie_jenny": "active"
+        },
+        "days_since": {
+          "q_ellie_jenny": 1
+        }
+      },
+      "text": "Jenny, honey. South, in the plains. Tell her Ellie is well.",
+      "face": "happy"
+    },
+    {
+      "id": "sf_ask",
+      "priority": 60,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "quest": {
+          "goonercraft:ellie_sunflowers": "none"
+        },
+        "days_since": {
+          "sf_ask": 1
+        }
+      },
+      "text": [
+        "Do you know what I miss most? It's a silly thing, for a woman who dresses like a funeral.",
+        "Sunflowers. My mother grew a whole wall of them behind the house. They turned their faces after the sun all day long.",
+        "[face:sad]They died the first winter that didn't end. I pressed the last one in her book of poems. It's still there, between two sad ones.",
+        "If you ever pass through warm fields... bring me a few? Three would be plenty."
+      ],
+      "choices": [
+        {
+          "text": "I'll find you some.",
+          "quest": "goonercraft:ellie_sunflowers=active",
+          "bond": 1,
+          "reply": "sf_yes"
+        },
+        {
+          "text": "Maybe.",
+          "reply": "sf_later"
+        }
+      ]
+    },
+    {
+      "id": "sf_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]They grow in the warm plains, honey, in big yellow patches. Look where the sun is brightest. So will they."
+    },
+    {
+      "id": "sf_later",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]It's alright. They wouldn't last up here anyway."
+    },
+    {
+      "id": "sf_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:ellie_sunflowers": "active"
+        },
+        "has": "minecraft:sunflower*3"
+      },
+      "text": [
+        "[face:surprised]Oh. [w:10]Oh, {player}.",
+        "*She holds out both hands for them, very carefully, like they might break.*"
+      ],
+      "choices": [
+        {
+          "text": "They're for you.",
+          "take": "minecraft:sunflower*3",
+          "bond": 15,
+          "quest": "goonercraft:ellie_sunflowers=done",
+          "reply": "sf_thanks"
+        }
+      ]
+    },
+    {
+      "id": "sf_thanks",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She stands them in a black glass vase by the window, where the light comes in.*",
+        "[face:sad]Look. Even in this light, they're turning toward the window.",
+        "[face:blush]Don't look at me. I'm not crying. Mascara simply runs in this family.",
+        "[face:happy][w:8]Nobody has brought me anything warm in a very long time."
+      ]
+    },
+    {
+      "id": "q_sunflowers",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:ellie_sunflowers": "active"
+        },
+        "days_since": {
+          "q_sunflowers": 1
+        }
+      },
+      "text": "Three sunflowers, honey. Warm plains. They follow the sun, so you follow it too.",
+      "face": "happy"
+    },
+    {
+      "id": "sf_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "quest": {
+          "goonercraft:ellie_sunflowers": "done"
+        },
+        "days_since": {
+          "sf_done": 3
+        }
+      },
+      "text": [
+        "The sunflowers are still alive.",
+        "[face:happy]I talk to them in the mornings. The old lady is jealous. They're the only yellow thing I own."
+      ]
+    },
+    {
+      "id": "s_offer",
+      "priority": 65,
+      "when": {
+        "bond_min": 1,
+        "not_opened": "strip",
+        "kind": "any"
+      },
+      "text": [
+        "You've been staring at mommy again, honey.",
+        "[face:flirty]Oh, I don't mind. I'm only wondering when you'll finally ask what's under all this lace."
+      ],
+      "choices": [
+        {
+          "text": "Ask what?",
+          "reply": "s_what"
+        },
+        {
+          "text": "I wasn't staring.",
+          "reply": "s_liar"
+        }
+      ]
+    },
+    {
+      "id": "s_what",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Whether I'm this pale everywhere.",
+        "[face:flirty]Ask me when it's just us. Mommy will show you. Slowly, by candlelight~"
+      ],
+      "unlock": "strip",
+      "bond": 3,
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "s_liar",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Of course not, dear. You were admiring the candles.",
+        "[face:flirty]When you're done with the candles, ask. I'll take off more than my scarf."
+      ],
+      "unlock": "strip",
+      "bond": 2,
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ff_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 2,
+        "not_opened": "followme",
+        "kind": "any"
+      },
+      "text": [
+        "Where are you off to today, {nick}?",
+        "[face:angry]Into the woods? Alone? With the wolves and the cold and whatever else walks out there after dark?",
+        "[face:flirty]No. Absolutely not. Mommy is coming with you. I look wonderful against snow."
+      ],
+      "choices": [
+        {
+          "text": "I can handle myself.",
+          "reply": "ff_handle"
+        },
+        {
+          "text": "I'd love that.",
+          "bond": 1,
+          "reply": "ff_love"
+        }
+      ]
+    },
+    {
+      "id": "ff_handle",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]I'm sure you can, honey. I'll handle everything else.",
+        "Ask me when you're leaving. I'll get my axe."
+      ],
+      "unlock": "followme",
+      "bond": 2,
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ff_love",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Oh. [w:6]Well. That was easier than I thought. Just ask, and I'll follow you anywhere.",
+      "unlock": "followme",
+      "bond": 3,
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hm_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 3,
+        "not_opened": "setnewhome",
+        "kind": "any"
+      },
+      "text": [
+        "Can I tell you something, {player}? Without the mommy voice?",
+        "[w:8]I've kept this house through every winter. The stove for travelers, and a candle in the window for every soul I couldn't keep.",
+        "[face:sad]But nobody comes anymore. Only you. [w:8]You're the first person I ever wanted to light a candle for while they were still alive.",
+        "[face:blush]So if you have a home somewhere... somewhere warmer... [w:8]I think I'd like to keep a stove lit there instead."
+      ],
+      "choices": [
+        {
+          "text": "Come live with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "reply": "hm_yes"
+        },
+        {
+          "text": "I'll visit more often.",
+          "remember": "lonely",
+          "reply": "hm_visit"
+        }
+      ]
+    },
+    {
+      "id": "hm_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]Just like that?",
+        "[face:happy]Then show me where. I'll bring the soup pot, the candles and the scarves. All of them. And Mortimer, he'd sulk."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hm_visit",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Of course, honey. The stove will be lit.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hm_again",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "memory": {
+          "lonely": 1
+        },
+        "not_opened": "setnewhome",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "[face:blush]I packed a bag last night. Then I unpacked it. Then I packed it again. [w:8]Was there an offer? I think there was an offer.",
+      "choices": [
+        {
+          "text": "Come live with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "forget": "lonely",
+          "reply": "hm_yes"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "hm_wait"
+        }
+      ]
+    },
+    {
+      "id": "hm_wait",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Then I'll keep it packed.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gt_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 4,
+        "not_opened": "garter",
+        "memory": {
+          "scenes": 3
+        },
+        "kind": "any"
+      },
+      "text": [
+        "Darling. I have a confession, and you're going to make a face.",
+        "Those little rubber things we used to use... [w:6]I kept them. The full ones. In a jar, like something in a curiosity cabinet.",
+        "[face:blush]I want to wear them on a garter. Up here, on my thigh, over the lace. So all these empty woods know mommy is taken."
+      ],
+      "choices": [
+        {
+          "text": "Wear them proudly.",
+          "unlock": "garter",
+          "bond": 5,
+          "reply": "gt_yes"
+        },
+        {
+          "text": "That's a lot.",
+          "remember": "garter_no",
+          "reply": "gt_no"
+        }
+      ]
+    },
+    {
+      "id": "gt_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Mm. Then you'd better keep mommy's garter full, darling~",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gt_no",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]...Too much? Alright. Forget mommy said anything.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gt_again",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "memory": {
+          "garter_no": 1
+        },
+        "not_opened": "garter",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "[face:blush]I still have them, you know. In a little jar on the mantel, next to Mortimer. Let me wear them, darling?",
+      "choices": [
+        {
+          "text": "Alright, wear them.",
+          "unlock": "garter",
+          "bond": 3,
+          "forget": "garter_no",
+          "reply": "gt_yes"
+        },
+        {
+          "text": "Still no.",
+          "reply": "gt_no"
+        }
+      ]
+    },
+    {
+      "id": "ffk_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 1,
+        "opened": "strip",
+        "not_opened": "facefuck",
+        "kind": "any"
+      },
+      "text": [
+        "You're so tense, honey. Shoulders all the way up to your ears.",
+        "[face:flirty]Mommy knows a way to help with that. On her knees, with her mouth.",
+        "[w:6]You just hold on to my hair and let me take care of you."
+      ],
+      "choices": [
+        {
+          "text": "Show me.",
+          "bond": 2,
+          "reply": "ffk_show"
+        },
+        {
+          "text": "I'm fine, really.",
+          "bond": 1,
+          "reply": "ffk_fine"
+        }
+      ]
+    },
+    {
+      "id": "ffk_show",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Not out here, where the ravens can see. Ask me inside, darling~",
+        "Six iron ingots for mommy's pantry, honey, and I'll take care of you."
+      ],
+      "unlock": "facefuck",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ffk_fine",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Of course you are. The offer stays on the table, honey. Just ask.",
+        "[face:flirty]Six iron ingots, and you can stop being fine."
+      ],
+      "unlock": "facefuck",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "cg_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 2,
+        "opened": "facefuck",
+        "not_opened": "cowgirl",
+        "kind": "any"
+      },
+      "text": [
+        "Come sit with me by the stove, honey. Closer. [w:6]Closer.",
+        "[face:flirty]Mm. You know, I've been thinking about sitting on something warmer than this bench.",
+        "[face:happy]Bring protection, though. Mommy's rules, until you've earned more than that."
+      ],
+      "choices": [
+        {
+          "text": "Yes, mommy.",
+          "bond": 2,
+          "reply": "cg_yes"
+        },
+        {
+          "text": "Only if you want to.",
+          "bond": 3,
+          "reply": "cg_sweet"
+        }
+      ]
+    },
+    {
+      "id": "cg_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Oh, you said it. [w:8]Good. Ask me when you're ready, and I'll do all the work~",
+        "Two diamonds, honey. Mommy has expensive taste."
+      ],
+      "unlock": "cowgirl",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "cg_sweet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Asking what I want... careful, honey, I could get used to that. Just ask me.",
+        "Two diamonds and a condom, and I'm all yours."
+      ],
+      "unlock": "cowgirl",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ms_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 3,
+        "opened": "cowgirl",
+        "not_opened": "missionary",
+        "kind": "any"
+      },
+      "text": [
+        "I'm always the one on top, aren't I? Always the one in charge.",
+        "[face:blush][w:8]Just once, I'd like to lie back and let someone else hold me.",
+        "Would you, {player}? Hold me down somewhere warm and not let go?"
+      ],
+      "choices": [
+        {
+          "text": "I won't let go.",
+          "bond": 3,
+          "reply": "ms_yes"
+        },
+        {
+          "text": "You sure, mommy?",
+          "bond": 2,
+          "reply": "ms_tease"
+        }
+      ]
+    },
+    {
+      "id": "ms_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]...Good. [w:6]Ask me tonight. And don't forget the condom, darling. Not yet.",
+        "Two diamonds, and you can hold me as long as you like."
+      ],
+      "unlock": "missionary",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ms_tease",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Don't you mommy me right now. [w:6]...Alright, do. Just ask me when you're ready.",
+        "[face:flirty]Two diamonds, smartass. Then we'll see who's sure."
+      ],
+      "unlock": "missionary",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gate_lover",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "bond_max": 2,
+        "bond_points_min": 119,
+        "days_known_min": 4,
+        "time": "night",
+        "days_since": {
+          "gate_lover": 2
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:sad]Sit with me a moment. No soup. Just sit.",
+        "*The stove ticks. Every candle in the room leans the same way, toward the door, as if someone just left.*",
+        "I take care of everyone who comes through that door. I fed the living and I buried the dead. It's what I do. It's easy.",
+        "[w:8]Nobody ever asks who takes care of me.",
+        "[face:blush]And then you started chopping my wood without being asked. Fixing my scarf when it slips. [w:6]I didn't know what to do with that.",
+        "So tell me honestly, {player}. Am I just a warm house on your way somewhere?"
+      ],
+      "choices": [
+        {
+          "text": "You're the reason I come north.",
+          "gate": 3,
+          "bond": 6,
+          "reply": "gl_yes"
+        },
+        {
+          "text": "Let me take care of you for once.",
+          "gate": 3,
+          "bond": 6,
+          "set": {
+            "cares": 1
+          },
+          "reply": "gl_care"
+        },
+        {
+          "text": "I don't know yet.",
+          "inc": "unsure",
+          "reply": "gl_unsure"
+        }
+      ]
+    },
+    {
+      "id": "gl_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[w:10]...Oh.",
+        "[face:blush]Then come here, darling. [w:6]I'm a little cold tonight."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gl_care",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]For once?",
+        "*She laughs, a soft surprised sound, and lets you pull the blanket around her shoulders.*",
+        "[face:blush]Alright. Just this once. [w:8]And maybe every night after."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gl_unsure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]That's fair. That's honest.",
+        "[face:happy]The candle will be lit when you do know."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gate_devoted",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "bond_max": 3,
+        "bond_points_min": 199,
+        "days_known_min": 10,
+        "days_since": {
+          "gate_devoted": 2
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:sad]Do you know what the cold does, {player}? It doesn't hurt. Not after a while.",
+        "It just makes you forget what warm was. A little more every winter. I watched it take the whole valley, one face at a time.",
+        "[w:10]I had forgotten. Truly. I thought this was simply how a heart felt. Quiet, like a churchyard after snow.",
+        "[face:blush]And then you kept coming back. And now my hands are warm even when the stove is out.",
+        "So I want to give you all of it. Everything I kept safe through all those winters. [w:8]Will you have me?"
+      ],
+      "choices": [
+        {
+          "text": "All of you. Always.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "gd_yes"
+        },
+        {
+          "text": "I'll keep you warm.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "gd_warm"
+        },
+        {
+          "text": "Give me a little time.",
+          "reply": "gd_time"
+        }
+      ]
+    },
+    {
+      "id": "gd_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Always is a very long time up here. [w:6]Good.",
+      "next": "gd_heart",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gd_warm",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]You already do, darling.",
+      "next": "gd_heart",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gd_heart",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*She takes your hand and holds it to her chest, under the lace. Under your palm, something is warm. Warmer than she has been in years.*",
+        "My mother used to say we all still carry a spark of the old warmth. The cold never got that part of us.",
+        "[w:8]I thought mine went out the night hers did. It didn't. It was only waiting for someone to knock.",
+        "[w:8]Here. [w:6]This one is mine.",
+        "*When she opens your fingers, a small ember glows in your hand, beating slowly, like a heart.*",
+        "[face:happy]Keep it close, my darling. It's the warmest thing in the whole taiga. I'm almost jealous of it."
+      ],
+      "story": "ellie_heart",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gd_time",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Of course. I've waited out longer winters than you.",
+        "[face:flirty]Don't make it a long one, honey."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "about_stove",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "text": [
+        "You've noticed I never let the stove go out.",
+        "[face:happy]Not once in all these years. Not even in summer. [w:6]Well. What we call summer.",
+        "[face:flirty]It's mommy's one rule. The fire stays lit, so anyone lost out there can find the smoke. The candles are for the ones who won't."
+      ],
+      "choices": [
+        {
+          "text": "That's kind.",
+          "bond": 1,
+          "reply": "ast_kind"
+        },
+        {
+          "text": "That must take a lot of wood.",
+          "reply": "ast_wood"
+        },
+        {
+          "text": "Who are you waiting for?",
+          "set": {
+            "asked_waiting": 1
+          },
+          "reply": "ast_who"
+        }
+      ]
+    },
+    {
+      "id": "ast_kind",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]It's practical, dear. Kindness is just practical with a scarf on."
+    },
+    {
+      "id": "ast_wood",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]It does. Which is why you're going to help me."
+    },
+    {
+      "id": "ast_who",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]...Nobody in particular. Anybody.",
+        "[face:happy]You, apparently."
+      ]
+    },
+    {
+      "id": "about_spruce",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "See the old spruce by the door? The big one.",
+        "I call her the old lady. She was here before the house, and before the churchyard behind it. She'll be here after both.",
+        "[face:tongue]I tell her everything. She's very discreet. Like the headstones, only taller."
+      ],
+      "choices": [
+        {
+          "text": "What do you tell her about me?",
+          "bond": 1,
+          "reply": "asp_me"
+        },
+        {
+          "text": "Talking to trees, huh?",
+          "reply": "asp_trees"
+        }
+      ]
+    },
+    {
+      "id": "asp_me",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]That you have nice hands and terrible taste in coats."
+    },
+    {
+      "id": "asp_trees",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Jenny talks to her cat. I talk to a tree and several headstones. We all have someone."
+    },
+    {
+      "id": "about_knit",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "I've knitted forty scarves this year. I counted. All of them black.",
+        "[face:sad]I only know four people. [w:8]Five, now.",
+        "[face:flirty]You're getting several. Don't argue. Black goes with everything, including grief."
+      ]
+    },
+    {
+      "id": "about_winter",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "said": "about_stove"
+      },
+      "text": [
+        "You want to know why it's always winter here? Sit. It isn't a cozy story. I don't really have cozy stories.",
+        "When I was young, this valley had summers. Real ones. Berries everywhere, a river you could swim in, my mother singing in the garden while my father rang the chapel bell.",
+        "[face:sad]Then one year the snow came in the middle of summer. Out of a clear blue sky. It buried the sunflowers overnight.",
+        "[w:10]It never left. Not the next spring. Not the one after.",
+        "The old folks said something far away closed a door, long before any of us. The cold had been walking toward us ever since, and that year it arrived."
+      ],
+      "choices": [
+        {
+          "text": "A door?",
+          "reply": "aw_door"
+        },
+        {
+          "text": "I'm sorry.",
+          "bond": 2,
+          "reply": "aw_sorry"
+        },
+        {
+          "text": "Is that when the people left?",
+          "reply": "aw_people"
+        }
+      ],
+      "story": "heard_winter"
+    },
+    {
+      "id": "aw_door",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]That's what they said. A door to some other place, a warm one, that went cold the same night.",
+        "[face:sad]Jenny's grandmother told the same story down in the plains. I always thought it was just something old people said to keep everyone indoors."
+      ]
+    },
+    {
+      "id": "aw_sorry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Don't be. You didn't do it. [w:6]And you're here now, eating my soup. That helps."
+    },
+    {
+      "id": "aw_people",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Not yet. That came later. Ask me another night."
+    },
+    {
+      "id": "about_valley",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_winter"
+      },
+      "text": [
+        "You asked about the people. Here's the rest of it.",
+        "The first winter took the old ones. My father dug their graves; he was the sexton, it was his work. I held the lantern for him. I was eleven.",
+        "Every winter after, a few more families packed up and went south. Then my father went too, to find a place for us. [w:8]He left his scarf on the hook. The one you're wearing.",
+        "[face:sad]My mother waited for him at the window with a candle, every night. The fourth winter, the candle outlived her.",
+        "[w:10]I dug her grave myself, under the old lady, where the ground stays soft. And I decided that if I couldn't leave, I would be the light someone else could find."
+      ],
+      "choices": [
+        {
+          "text": "You stayed for strangers.",
+          "bond": 2,
+          "reply": "av_strangers"
+        },
+        {
+          "text": "Do you know what happened to them?",
+          "reply": "av_happened"
+        },
+        {
+          "text": "...",
+          "reply": "av_quiet"
+        }
+      ]
+    },
+    {
+      "id": "av_strangers",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Strangers are just people who haven't had soup yet.",
+        "[face:blush]...You were one, once. Look at you now."
+      ]
+    },
+    {
+      "id": "av_happened",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]No. [w:8]I like to think they found somewhere warm and just... got comfortable.",
+        "That's a nicer story. Let me keep it."
+      ]
+    },
+    {
+      "id": "av_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "*She doesn't say anything else. She refills your bowl, then hers, and sits closer than before.*"
+    },
+    {
+      "id": "about_cold",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3,
+        "said": "about_valley"
+      },
+      "text": [
+        "I've been thinking about the cold for a long time. Longer than is healthy, and I say that as a woman with a skull on her mantel.",
+        "[face:sad]A winter this long isn't weather. Weather changes its mind.",
+        "This is grief. I know grief, I've worn it for years. Someone, somewhere, is so cold inside that it spilled out over everything.",
+        "[w:8]I used to hate whoever it was. Now I mostly feel sorry for them. [face:happy]Isn't that silly?"
+      ],
+      "choices": [
+        {
+          "text": "Not silly. Kind.",
+          "bond": 2,
+          "reply": "ac_kind"
+        },
+        {
+          "text": "Maybe I'll find them.",
+          "set": {
+            "find_cold": 1
+          },
+          "reply": "ac_find"
+        }
+      ]
+    },
+    {
+      "id": "ac_kind",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]There you go again, being nice to mommy. It's very distracting."
+    },
+    {
+      "id": "ac_find",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]And do what? Scold them?",
+        "[face:flirty]...Bring them some soup, honey. From me. Nobody stays that cold after soup."
+      ]
+    },
+    {
+      "id": "about_us",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4
+      },
+      "text": [
+        "I used to count time in winters, {player}. And in candles. Now I count it in the days you come home.",
+        "[face:blush]The snow on my porch melts where you stand. I noticed. [w:8]I think I'm the warm thing now. How terribly unfashionable."
+      ]
+    },
+    {
+      "id": "spark_guess",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_winter",
+        "holding": "lewd_heart"
+      },
+      "text": [
+        "Is that what I think it is? Let me see.",
+        "*She doesn't take it. She just holds her hands near it, the way you would by a fire.*",
+        "[face:sad]My mother used to say we all still carry a spark. I never thought you could hold one."
+      ]
+    },
+    {
+      "id": "st_lighter",
+      "priority": 84,
+      "once": true,
+      "when": {
+        "has": "goonercraft:lewd_lighter",
+        "not_story": "seal_broken"
+      },
+      "text": [
+        "[face:surprised]What are you carrying? The whole room just got warmer.",
+        "My mother's stories had a fire in them that the cold couldn't refuse.",
+        "[face:happy][w:6]That's it, isn't it? In your hand. Go on, honey. Go open a door."
+      ]
+    },
+    {
+      "id": "st_seal",
+      "priority": 90,
+      "once": true,
+      "when": {
+        "story": "seal_broken"
+      },
+      "text": [
+        "[face:surprised]{player}! Come and look at the roof!",
+        "*Water is dripping from the eaves. Icicles as long as your arm drop into the snow, one after another.*",
+        "It started last night. All at once. Like the whole forest let out a breath.",
+        "[w:8]You did something, didn't you. You opened one of those doors.",
+        "[face:happy]...They said a door closed and the warm got shut out. [w:6]Maybe some of it is finding its way back in."
+      ],
+      "choices": [
+        {
+          "text": "Your spark helped.",
+          "when": {
+            "bond_min": 4
+          },
+          "bond": 3,
+          "reply": "sts_spark"
+        },
+        {
+          "text": "It's only the first door.",
+          "reply": "sts_first"
+        }
+      ]
+    },
+    {
+      "id": "sts_spark",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Mine? [w:8]Then a piece of me is out there, melting things. Good. It's about time I went somewhere."
+    },
+    {
+      "id": "sts_first",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Then go open the rest, honey.",
+        "[face:flirty]And dress warm. I don't care if it's a fire world. Wear the scarf."
+      ]
+    },
+    {
+      "id": "st_galath",
+      "priority": 89,
+      "once": true,
+      "when": {
+        "story": "galath_bound"
+      },
+      "text": [
+        "Who is this lady with the horns I keep hearing about?",
+        "[face:flirty]A warden of fire, beaten and bound to a horn? Honey. [w:6]You have a type. Dark, dramatic, a little dangerous. I'm not complaining, I'm in it.",
+        "[face:happy]Bring her north sometime. I'd love to know where she gets her black."
+      ]
+    },
+    {
+      "id": "st_eyes",
+      "priority": 88,
+      "once": true,
+      "when": {
+        "story": "eyes_awakened"
+      },
+      "text": [
+        "You have that look. The one my father had the morning he went south.",
+        "[face:sad]You're going somewhere far, aren't you? Farther than the fire world.",
+        "[w:8]Go. I mean it. Just... [face:blush]come back and tell me if it was worth it."
+      ]
+    },
+    {
+      "id": "st_end",
+      "priority": 95,
+      "once": true,
+      "when": {
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:surprised]{player}. {player}, come outside. Now. Forget the scarf.",
+        "*Outside, the snow is soft and wet and sliding off the spruce branches. Somewhere under it, water is running.*",
+        "The old lady is dripping. Listen to her. She sounds like she's laughing.",
+        "[face:sad][w:10]Spring. It's spring. I'd forgotten the smell of it.",
+        "*She looks down at you. Her eyes are wet, and she doesn't pretend it's the stove.*",
+        "[face:happy]You found whoever was so cold. Didn't you."
+      ],
+      "choices": [
+        {
+          "text": "I brought her your soup.",
+          "when": {
+            "flag": {
+              "find_cold": 1
+            }
+          },
+          "bond": 5,
+          "reply": "sen_soup"
+        },
+        {
+          "text": "She was just lonely.",
+          "bond": 3,
+          "reply": "sen_lonely"
+        },
+        {
+          "text": "You're crying, mommy.",
+          "reply": "sen_tease"
+        }
+      ]
+    },
+    {
+      "id": "sen_soup",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]You did NOT.",
+        "[face:happy]...You did. [w:8]Oh, honey. Of course you did."
+      ],
+      "next": "sen_end"
+    },
+    {
+      "id": "sen_lonely",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]I know. [w:8]I know exactly how that is. I hope someone keeps her stove lit now.",
+      "next": "sen_end"
+    },
+    {
+      "id": "sen_tease",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Hush. Let mommy have this one.",
+      "next": "sen_end"
+    },
+    {
+      "id": "sen_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]I'm going to plant sunflowers. A whole wall of them. Along the churchyard, so everyone gets to see.",
+        "[face:blush]And you're going to help me, {player}. And then we'll sit right here and watch them turn toward the sun. All summer. [w:6]I might even wear grey."
+      ]
+    },
+    {
+      "id": "spring_jenny",
+      "priority": 30,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "story": "amalyth_bound",
+        "quest": {
+          "goonercraft:ellie_jenny": "done"
+        }
+      },
+      "text": [
+        "The snow is melting.",
+        "[face:tongue]Which means Jenny has to keep her promise now. I've already started baking. She's bringing back my pie dish."
+      ]
+    },
+    {
+      "id": "near_jenny",
+      "priority": 46,
+      "once": true,
+      "when": {
+        "girl_nearby": "jenny"
+      },
+      "text": [
+        "[face:surprised]Jenny? Jenny from the plains?",
+        "[face:happy]Look at you, so far from your little house. Come here, let me hug you. Both of you."
+      ]
+    },
+    {
+      "id": "f_stranger_a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "first_meeting": false,
+        "kind": "any"
+      },
+      "text": [
+        "Back again, dear? You'll wear a path through my snow.",
+        "[face:flirty]Not that I mind the company. The living kind is so rare up here."
+      ]
+    },
+    {
+      "id": "f_stranger_b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "first_meeting": false,
+        "kind": "any"
+      },
+      "text": "Hungry? Cold? Lost? Pick one, {nick}. I can fix all three.",
+      "choices": [
+        {
+          "text": "Hungry.",
+          "reply": "fsb_hungry"
+        },
+        {
+          "text": "Cold.",
+          "reply": "fsb_cold"
+        },
+        {
+          "text": "Lost.",
+          "reply": "fsb_lost"
+        }
+      ]
+    },
+    {
+      "id": "fsb_hungry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Soup. Sit.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fsb_cold",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Then stand a little closer to mommy. I run warm~",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fsb_lost",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Not anymore. You're here.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_soup",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "I made a new soup today. Mushroom and something.",
+        "[face:tongue]I'm not telling you what the something is. Eat it first."
+      ],
+      "choices": [
+        {
+          "text": "What's the something?",
+          "reply": "fso_what"
+        },
+        {
+          "text": "It's delicious.",
+          "bond": 1,
+          "reply": "fso_good"
+        }
+      ]
+    },
+    {
+      "id": "fso_what",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Love, honey. And a little rabbit.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fso_good",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Good. Seconds are mandatory.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_wolf",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "A wolf sat on my porch all last night.",
+        "[face:happy]I gave him a bone. Now he visits every evening. [w:6]He reminds me of someone."
+      ]
+    },
+    {
+      "id": "f_snowman",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Someone built a snowman by the trail. It wasn't me.",
+        "[w:8]...I gave it a black scarf and a sprig of yew. Now it looks like it's in mourning. Much better."
+      ]
+    },
+    {
+      "id": "f_tall",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "You keep looking up at me. Is it the height?",
+        "[face:flirty]It's the height. Everyone looks. [w:6]You're welcome to keep looking, honey."
+      ],
+      "choices": [
+        {
+          "text": "You're really tall.",
+          "reply": "ft_tall"
+        },
+        {
+          "text": "I like looking up at you.",
+          "bond": 1,
+          "reply": "ft_like"
+        }
+      ]
+    },
+    {
+      "id": "ft_tall",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]I know. I bump my head in other people's houses. Not in mine. I built mine tall.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ft_like",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Oh, you're bold today. Keep that up~",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_lap",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "Come here and lie down. Head in mommy's lap.",
+        "*She doesn't wait for an answer. Her black nails comb through your hair, slow and absent.*",
+        "[face:happy]There. Isn't that better than fighting zombies? They're only the dead with bad manners."
+      ]
+    },
+    {
+      "id": "f_tell",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": "Sit down and tell mommy about your day, honey. Did you eat? Did you wear the scarf?",
+      "choices": [
+        {
+          "text": "I ate.",
+          "reply": "fte_ate"
+        },
+        {
+          "text": "I wore the scarf.",
+          "bond": 1,
+          "reply": "fte_scarf"
+        },
+        {
+          "text": "I fought a creeper.",
+          "reply": "fte_creeper"
+        }
+      ]
+    },
+    {
+      "id": "fte_ate",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Liar. I can hear your stomach.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fte_scarf",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Good. That's all I ask.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fte_creeper",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:angry]A CREEPER? Up close?",
+        "[face:flirty]Come here. I'm checking you for burns. All of you. Thoroughly~"
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_dream",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": [
+        "I dreamt of green last night. Grass, leaves, all of it.",
+        "[face:blush]You were in it. You weren't wearing a coat. [w:6]It was a very warm dream."
+      ]
+    },
+    {
+      "id": "f_hands",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": [
+        "Give me your hands. They're freezing again.",
+        "*She tucks them under her sweater, against her stomach, and holds them there.*",
+        "[face:happy]Better. Mommy's a furnace."
+      ]
+    },
+    {
+      "id": "f_stay_in",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "kind": "any"
+      },
+      "text": "Stay in today, darling. The snow can fall without us watching it. I'll read you something gloomy.",
+      "choices": [
+        {
+          "text": "Deal.",
+          "bond": 1,
+          "reply": "fsi_deal"
+        },
+        {
+          "text": "Just a short walk?",
+          "reply": "fsi_walk"
+        }
+      ]
+    },
+    {
+      "id": "fsi_deal",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Good. Blankets, soup, you. In that order. [w:6]Well. You first.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fsi_walk",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Fine. Scarf. Twice around.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_counting",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "kind": "any"
+      },
+      "text": [
+        "Do you know, I stopped counting winters the day you started staying the night?",
+        "[face:blush]I count other things now."
+      ]
+    },
+    {
+      "id": "f_follow",
+      "priority": 3,
+      "once": false,
+      "when": {
+        "following": true,
+        "kind": "any"
+      },
+      "text": [
+        "Lead on, honey. Mommy's right behind you, like a very tall shadow.",
+        "[face:flirty]Enjoying the view, too."
+      ]
+    },
+    {
+      "id": "f_follow_cold",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "following": true,
+        "biome": "snowy",
+        "kind": "any"
+      },
+      "text": [
+        "Stop. Scarf. Up over your nose.",
+        "[face:happy][w:6]There. Now you may keep adventuring."
+      ]
+    },
+    {
+      "id": "c_morning",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "time": "morning",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Good morning, honey. Did you sleep?",
+        "[face:flirty]You have pillow lines on your face. Adorable. I don't do mornings, but I'll make an exception for that face."
+      ]
+    },
+    {
+      "id": "c_evening",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "time": "evening",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "The light goes early up here. This is my favourite hour, when the snow turns blue and the candles wake up.",
+        "[face:happy]Stay for supper? It's already on the stove. It's always on the stove."
+      ]
+    },
+    {
+      "id": "c_late",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "time": "night",
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": "It's the middle of the night, {nick}. The witching hour. Why are you still awake?",
+      "choices": [
+        {
+          "text": "Couldn't sleep.",
+          "reply": "cl_sleep"
+        },
+        {
+          "text": "Thinking about you.",
+          "bond": 1,
+          "reply": "cl_you"
+        }
+      ]
+    },
+    {
+      "id": "cl_sleep",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Come sit by the stove. I'll warm some milk. Don't laugh, it works.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "cl_you",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Well. Then come and think about me a little closer.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "c_snow",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "biome": "snowy",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": [
+        "Look at you, snow in your hair.",
+        "*She brushes it off with her long black nails, slowly, taking much longer than it needs.*"
+      ]
+    },
+    {
+      "id": "c_desert",
+      "priority": 7,
+      "once": false,
+      "when": {
+        "biome": "desert",
+        "kind": "any"
+      },
+      "text": [
+        "So much sand. So much sun.",
+        "[face:blush]I took off my scarf, my gloves and one layer of lace. Don't tell anyone up north. I have a reputation."
+      ]
+    },
+    {
+      "id": "c_nether",
+      "priority": 8,
+      "once": false,
+      "when": {
+        "dimension": "the_nether",
+        "kind": "any"
+      },
+      "text": [
+        "So this is what warm looks like? [w:6]It's too much. It's all at once. And so very red. Red is such a loud colour.",
+        "[face:sad]I spent my whole life wanting heat, honey. Not this kind."
+      ],
+      "choices": [
+        {
+          "text": "Want to go home?",
+          "bond": 1,
+          "reply": "cn_home"
+        },
+        {
+          "text": "You're sweating, mommy.",
+          "reply": "cn_sweat"
+        }
+      ]
+    },
+    {
+      "id": "cn_home",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Not without you. Finish what you came for. I'll stay close.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "cn_sweat",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Mommy GLOWS, thank you very much. Like a ghost, only damp.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "c_armor",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "wearing": "true",
+        "bond_min": 1,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": [
+        "All that metal and no scarf. Honestly.",
+        "[face:flirty]You look very handsome. Very cold, but very handsome."
+      ]
+    },
+    {
+      "id": "out_0",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "talks_min": 5,
+        "kind": "any"
+      },
+      "text": [
+        "You talk a lot for a frozen stranger.",
+        "[face:happy]Go on. Come back when you've thawed."
+      ]
+    },
+    {
+      "id": "out_1",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "talks_min": 6,
+        "kind": "any"
+      },
+      "text": [
+        "Mommy's all talked out, honey.",
+        "[face:happy]Sit with me anyway. The stove can do the talking, and the candles can listen."
+      ]
+    },
+    {
+      "id": "out_3",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "talks_min": 6,
+        "kind": "any"
+      },
+      "text": [
+        "I've run out of words, darling.",
+        "[face:flirty]Let's find something else to do with our mouths~"
+      ]
+    },
+    {
+      "id": "a_raven",
+      "ambient": true,
+      "once": false,
+      "priority": 12,
+      "when": {
+        "bond_min": 1,
+        "chance": 0.25
+      },
+      "text": "Parson is on the chimney again. He says you're late. I told him you're worth the wait."
+    },
+    {
+      "id": "a_bone",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "holding": "bone",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "A bone! For the wolf, or for my collection? Don't answer. Both."
+    },
+    {
+      "id": "a_skull",
+      "ambient": true,
+      "once": false,
+      "priority": 46,
+      "when": {
+        "holding": "skull",
+        "kind": "any"
+      },
+      "text": "Oh, where did you find him? Bring him inside, he looks like he could use a lace collar."
+    },
+    {
+      "id": "a_lily",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "lily_of_the_valley",
+        "kind": "any"
+      },
+      "text": "Lily of the valley. My mother put them on every grave. Pretty, and poisonous. My favourite kind of thing."
+    },
+    {
+      "id": "a_candle",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "candle",
+        "kind": "any"
+      },
+      "text": "A candle. Give it here, darling, I know exactly which window it belongs in."
+    },
+    {
+      "id": "a_moon",
+      "ambient": true,
+      "once": false,
+      "priority": 14,
+      "when": {
+        "time": "night",
+        "rain": false,
+        "bond_min": 2,
+        "chance": 0.3
+      },
+      "text": "Look at that moon. Perfect light for a walk through the graves. Come with me, {nick}?"
+    },
+    {
+      "id": "a_soul",
+      "ambient": true,
+      "once": false,
+      "priority": 20,
+      "when": {
+        "biome": "soul",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Blue fire, and sand that sighs when you step on it. Oh, I could live here. I won't. But I could."
+    },
+    {
+      "id": "about_black",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "choices": [
+        {
+          "text": "It suits you.",
+          "bond": 1,
+          "reply": "abl_suits"
+        },
+        {
+          "text": "Do you ever wear colours?",
+          "reply": "abl_colour"
+        }
+      ],
+      "text": [
+        "You keep looking at the dress. Everyone does. The wolves did, too, before they got used to me.",
+        "I put on black the first winter, for the valley. Then for the neighbours, one by one. Then for my mother.",
+        "[face:tongue]By the time I'd buried the last of them, it simply suited me. And it hides soot. And soup."
+      ]
+    },
+    {
+      "id": "abl_suits",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Flatterer. [w:6]Keep going, mommy is listening."
+    },
+    {
+      "id": "abl_colour",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:flirty]Once. A purple ribbon, the summer I was nineteen.",
+        "[face:tongue]I'm still recovering."
+      ]
+    },
+    {
+      "id": "about_candles",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "said": "about_stove"
+      },
+      "choices": [
+        {
+          "text": "That's beautiful.",
+          "bond": 1,
+          "reply": "acn_beautiful"
+        },
+        {
+          "text": "Who was the first?",
+          "set": {
+            "asked_marta": 1
+          },
+          "reply": "acn_first"
+        }
+      ],
+      "text": [
+        "Count the candles in my windows sometime.",
+        "Forty one. One for every soul from this valley I couldn't keep. I light them every night, so nobody has to sit in the dark.",
+        "[face:happy]The stove is for the living. The candles are for everyone else. It's a very full house, if you think about it."
+      ]
+    },
+    {
+      "id": "acn_beautiful",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]It's practical, dear. Ghosts are hopeless at finding their way."
+    },
+    {
+      "id": "acn_first",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Old Marta, who taught me my letters. She went in her sleep, the first week of the snow.",
+        "[w:8]She was smiling. I've always held that against the cold. It doesn't deserve to have been her last sight."
+      ]
+    },
+    {
+      "id": "about_poems",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "choices": [
+        {
+          "text": "Read me another?",
+          "bond": 1,
+          "set": {
+            "poems": 1
+          },
+          "reply": "apo_more"
+        },
+        {
+          "text": "That's grim.",
+          "reply": "apo_grim"
+        }
+      ],
+      "text": [
+        "My mother left me a book of poems. Every one of them is about frost, or death, or lovers who waited too long.",
+        "[face:happy]I read one aloud every night. The graves seem to like it. Nobody has complained.",
+        "Here's my favourite. *She closes her eyes.*",
+        "The frost writes letters on the glass, to those who cannot read them. I answer every one by candle, and leave them where the dead can find them."
+      ]
+    },
+    {
+      "id": "apo_more",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Every night, if you stay for them. I do the voices."
+    },
+    {
+      "id": "apo_grim",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Grim is just honest, dear, with better clothes on."
+    },
+    {
+      "id": "poem_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "poems": 1
+        },
+        "days_since": {
+          "about_poems": 2
+        }
+      },
+      "text": [
+        "I found one for you. Well. I wrote one for you. *She reads it softly, not quite looking at you.*",
+        "Come in, come in, the night is long, and I have kept a chair. The candle learned your face by heart, from watching you walk there.",
+        "[face:blush]...Don't tell my mother's book. It's very jealous of new poems."
+      ]
+    },
+    {
+      "id": "about_mortimer",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "choices": [
+        {
+          "text": "Hello, Mortimer.",
+          "bond": 1,
+          "set": {
+            "greeted_mortimer": 1
+          },
+          "reply": "amo_hello"
+        },
+        {
+          "text": "That's a skull.",
+          "reply": "amo_skull"
+        }
+      ],
+      "text": [
+        "Have you been introduced to Mortimer? On the mantel. Say hello.",
+        "*It is a skeleton's skull, very clean, wearing a tiny black lace collar.*",
+        "[face:happy]He walked into my snowbank three winters ago and never walked out. I gave him a home. He's an excellent listener."
+      ]
+    },
+    {
+      "id": "amo_hello",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Oh, you're sweet. He likes you. He's grinning. He's always grinning, but this is his special grin."
+    },
+    {
+      "id": "amo_skull",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]That's decor, darling. Very old decor. Show some respect."
+    },
+    {
+      "id": "mortimer_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "greeted_mortimer": 1
+        },
+        "days_known_min": 6
+      },
+      "text": [
+        "Mortimer asked about you today.",
+        "[face:tongue]I'm joking. He doesn't talk. [w:8]He did tilt a little toward the door when you left, though."
+      ]
+    },
+    {
+      "id": "about_father",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_valley"
+      },
+      "choices": [
+        {
+          "text": "Maybe he found somewhere warm.",
+          "reply": "afa_warm"
+        },
+        {
+          "text": "*Take her hand.*",
+          "bond": 2,
+          "reply": "afa_hand"
+        }
+      ],
+      "text": [
+        "My father was the sexton. The bell in the morning, the shovel in the afternoon, his pipe on the porch at night.",
+        "He taught me a grave should be dug square and deep and with a little kindness. Nobody sees the bottom, he said, except the one who sleeps there.",
+        "[face:sad]He went south to find us somewhere warm. He promised to write.",
+        "[w:8]I still check the post. There hasn't been a post in nineteen years."
+      ]
+    },
+    {
+      "id": "about_amber",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Has anyone told you about my friend Amber yet? Freckles, orange hair, a bow she sleeps next to.",
+        "She lives in a little cottage in the autumn woods, where the leaves never stop falling. Comes up here twice a winter with rabbit hides and leaves with soup.",
+        "[face:happy]She'll like you, honey. Shoot a few things for her and she'll like you a lot.",
+        "[face:blush]And if you ever wander south to the cherry blossom hills, look for a pretty young man with headphones. That's my little brother, Elliot. [w:6]...I'll tell you about him another night."
+      ],
+      "choices": [
+        {
+          "text": "I'll go find Amber.",
+          "bond": 1,
+          "reply": "aam_go"
+        },
+        {
+          "text": "Your brother?",
+          "reply": "aam_brother"
+        }
+      ]
+    },
+    {
+      "id": "aam_go",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Bring a scarf. She never does."
+    },
+    {
+      "id": "aam_brother",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Another night, dear.",
+        "[w:6]It's a long story, and the soup's not done."
+      ]
+    },
+    {
+      "id": "about_brother",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_father"
+      },
+      "text": [
+        "There's one more grave I never had to dig, and I thank the old lady for it every night.",
+        "My little brother. Elliot. He was six when my father took him south. [w:8]Black hair on one side, mine on the other, we used to say we were one person cut in half.",
+        "[face:happy]A trader told me he's grown. Lives in a pink little cottage down in the cherry blossom hills, petals all over the porch. Headphones on, always, he never could stand silence.",
+        "[face:blush]If you ever find him... tell him his sister still knits his scarves. [w:6]He has eleven he's never worn."
+      ],
+      "choices": [
+        {
+          "text": "I'll find him for you.",
+          "bond": 2,
+          "reply": "abr_find"
+        },
+        {
+          "text": "Why didn't you go with them?",
+          "reply": "abr_why"
+        }
+      ]
+    },
+    {
+      "id": "abr_find",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Thank you, honey. Bring him a scarf. Bring him home, if he wants to come.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "abr_why",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Someone had to keep the candles lit. [w:8]And mother couldn't leave the window.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "afa_warm",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]That's the story I tell the old lady. A little house, a big fire, a wife who scolds him about the pipe. Let me keep it."
+    },
+    {
+      "id": "afa_hand",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "*Her fingers are long and cold, and they close around yours slowly, as if she's afraid you'll notice.*",
+        "[face:blush]...You're warm. [w:6]Of course you're warm."
+      ]
+    },
+    {
+      "id": "f_raven",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "There's a raven who sits on my chimney. I call him Parson. He disapproves of everything.",
+        "[face:happy]He brought me a silver button yesterday. I think we're courting. [w:6]Don't be jealous, he can't cook."
+      ]
+    },
+    {
+      "id": "f_neighbours",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Do you know the best thing about living next to a churchyard? The neighbours never borrow sugar.",
+        "[face:tongue]Mommy's little joke. I've been saving it for years. There was nobody to tell it to."
+      ]
+    },
+    {
+      "id": "f_lace",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "I've been mending my lace again. The brambles keep taking bites out of my skirts.",
+        "[face:flirty]Everything out here wants a piece of mommy. You'll have to wait your turn."
+      ]
+    },
+    {
+      "id": "f_churchyard",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "I swept the churchyard this morning. Every stone.",
+        "[face:happy]Nobody visits them but me, so I tell them the news. Lately the news is mostly you."
+      ]
+    },
+    {
+      "id": "f_nightshade",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "choices": [
+        {
+          "text": "I'll keep it forever.",
+          "bond": 1,
+          "reply": "fns_keep"
+        },
+        {
+          "text": "Is it poisonous?",
+          "reply": "fns_poison"
+        }
+      ],
+      "text": [
+        "I pressed a flower for you. Nightshade. In my mother's book, between two very sad poems.",
+        "[face:blush]Up here, a poisonous flower means you're serious about someone."
+      ]
+    },
+    {
+      "id": "fns_keep",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]Forever is my favourite length of time. Just don't eat it."
+    },
+    {
+      "id": "fns_poison",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:tongue]Very. That's the romantic part, honey."
+    },
+    {
+      "id": "f_wake",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "When I go, I want a proper wake. Candles, black lace, terrible poetry, everyone crying into the soup.",
+        "[face:flirty]You'll give the speech. Make it long. Make it flattering. [w:6]Not soon, though, I've far too much to do."
+      ]
+    },
+    {
+      "id": "about_mother",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3,
+        "said": "about_valley"
+      },
+      "choices": [
+        {
+          "text": "You're not waiting anymore.",
+          "bond": 3,
+          "set": {
+            "not_waiting": 1
+          },
+          "reply": "amt_waiting"
+        },
+        {
+          "text": "Tell me about her.",
+          "bond": 2,
+          "reply": "amt_tell"
+        }
+      ],
+      "text": [
+        "{player}. Will you walk with me? To the churchyard.",
+        "*The snow creaks under your boots. Behind the house, under the old spruce, a small stone stands free of frost. She keeps it brushed.*",
+        "This is my mother. Ilse. She made candles, sang flat and grew sunflowers where nothing should grow.",
+        "She waited for my father every night with a candle in the window. She never said she was waiting. She said she was reading.",
+        "[w:10]One night I came down and the candle was still burning, and she wasn't.",
+        "[face:sad]I've been her ever since, haven't I. The woman at the window with the light on. [w:8]I didn't mean to be. It just fit me, like the black."
+      ]
+    },
+    {
+      "id": "amt_waiting",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised][w:10]...No.",
+        "[face:blush]No, I suppose I'm not. You came. And you keep coming."
+      ]
+    },
+    {
+      "id": "amt_tell",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]She laughed at funerals. Quietly, at the back. She said the dead had earned a little cheer.",
+        "[w:8]I got that from her. The black I got from my father. The height, from nobody knows."
+      ]
+    },
+    {
+      "id": "about_mommy",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3
+      },
+      "text": [
+        "You've never asked why I call myself mommy.",
+        "[face:tongue]Partly because it makes you squirm. That part is purely for me.",
+        "[face:sad]But the rest... after the parents went south, the children stayed with whoever was left. I was what was left. I fed them, scolded them, sewed them black for every funeral. Two of them I buried.",
+        "[w:8]They called me mommy because there was nobody else to call it. It stuck.",
+        "[face:flirty]And then I found out how very red grown men turn when I say it. Some gifts you don't give back."
+      ]
+    },
+    {
+      "id": "f_reading",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3
+      },
+      "text": [
+        "*She has a book open in her lap and isn't reading it. She's watching you over the top of it.*",
+        "[face:flirty]Don't mind me. I'm only memorizing you. For the poem."
+      ]
+    },
+    {
+      "id": "about_plot",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "said": "about_mother"
+      },
+      "choices": [
+        {
+          "text": "Carve my name in.",
+          "bond": 3,
+          "reply": "apl_carve"
+        },
+        {
+          "text": "That's so dark.",
+          "reply": "apl_dark"
+        }
+      ],
+      "text": [
+        "I have a confession, and it's a morbid one. You'll love it.",
+        "When I was young I chose my own plot. Beside my mother, under the old lady. I even carved half of my stone.",
+        "[face:blush]Last night I went out with a lantern and carved a second space beside mine.",
+        "[w:8]Don't look at me like that. Up here it's the most romantic thing a woman can do."
+      ]
+    },
+    {
+      "id": "apl_carve",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Not yet. Not for a very, very long time.",
+        "[w:8]But I'll keep the space. Some promises are better made in stone."
+      ]
+    },
+    {
+      "id": "apl_dark",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]I'm a dark woman, darling. You knew that the first time you kissed me. You kissed me anyway."
+    },
+    {
+      "id": "about_candle_out",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "said": "about_candles",
+        "days_known_min": 12
+      },
+      "text": [
+        "Something happened last night. I let one of the candles go out.",
+        "Old Marta's. The first one. I sat with it until it was only smoke.",
+        "[face:sad]It felt like letting her go, after all these years.",
+        "[face:happy][w:8]And then it felt like she'd have scolded me for waiting so long. Ellie, she'd say, you've a living one to keep warm now. Stop fussing over us."
+      ]
+    },
+    {
+      "id": "near_luna",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "luna"
+      },
+      "text": [
+        "[face:happy]So you're the little cat who keeps a lantern lit for people who aren't coming home.",
+        "[face:sad][w:6]I keep forty one. Come up north sometime, dear. We'll sit in the dark together and not say anything. I think we'd both like that."
+      ]
+    },
+    {
+      "id": "near_allie",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "allie"
+      },
+      "text": [
+        "[face:flirty]A genie. A thousand years old, and still wearing purple? How brave.",
+        "[face:happy]You must have outlived everyone you ever knew. Come sit with me, sweetheart. I know a little about that."
+      ]
+    },
+    {
+      "id": "near_bia",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "bia"
+      },
+      "text": [
+        "Oh, the little sheep. Come here, lamb, let mommy fix your collar.",
+        "[face:happy]Nobody should look that frightened in a house that smells of soup."
+      ]
+    },
+    {
+      "id": "near_kobold",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "kobold"
+      },
+      "text": "[face:flirty]A kobold! Mind the candles, sweetheart. Your tail is very close to my curtains, and they're the good lace."
+    },
+    {
+      "id": "near_blaze",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "blaze_girl"
+      },
+      "text": [
+        "[face:surprised]Oh, you're warm. You're very warm.",
+        "[face:happy]Stand by the window, dear. You'll save me a fortune in firewood."
+      ]
+    },
+    {
+      "id": "near_galath",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "galath"
+      },
+      "text": [
+        "[face:flirty]So you're the one with the horns. [w:6]Lovely boots.",
+        "[face:tongue]Tall, dark, dramatic. I see why he brought you home. We're going to get along terribly well."
+      ]
+    }
+  ]
+}

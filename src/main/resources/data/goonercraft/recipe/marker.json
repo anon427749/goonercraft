@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:stick",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "goonercraft:marker",
+    "count": 1
+  }
+}

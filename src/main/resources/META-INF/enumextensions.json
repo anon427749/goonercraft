@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "GOONERCRAFT_RAISE_CRYSTAL",
+      "constructor": "(ZZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/goonercraft/client/ArtifactPoses",
+        "field": "RAISE_CRYSTAL"
+      }
+    }
+  ]
+}

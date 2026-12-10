@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.goonercraft.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PortInventoryMenuMixin", "PortCreativeSlotPacketMixin"],
+  "client": ["PortLocalPlayerMixin", "PortCreativeInventoryMixin", "PortCameraMixin", "PortCameraZoomMixin", "PortWalkAnimationAccessor", "PortInventoryEntityMixin", "PortFastClockMixin", "PortQuietSoundMixin", "PortLivingFluidMixin", "PortModelPartAccessor", "PortTitleLogoMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

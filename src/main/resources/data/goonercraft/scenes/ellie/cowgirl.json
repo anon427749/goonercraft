@@ -1,0 +1,29 @@
+{
+  "vaginal": true,
+  "menu": "action.names.cowgirl",
+  "order": 1,
+  "start": "start",
+  "dialogue": "ellie.dialogue.",
+  "xray": {"position": "cowgirl", "sync": "model", "steps": {"start": "start", "slow": "slow", "fast": "fast", "cum": "finish"}, "thrust": ["cowgirlStartMSG2", "cowgirlcumMSG1", "cowgirlcumMSG2", "cowgirlcumMSG3", "cowgirlfastMSG1"]},
+  "steps": {
+    "start": {"action": "COWGIRLSTART", "animation": "animation.ellie.cowgirlstart"},
+    "slow": {"action": "COWGIRLSLOW", "animation": "animation.ellie.cowgirlslow2", "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "COWGIRLFAST", "animation": "animation.ellie.cowgirlfast", "loop": true, "finish": "cum"},
+    "cum": {"action": "COWGIRLCUM", "animation": "animation.ellie.cowgirlcum", "last": true}
+  },
+  "markers": {
+    "cowgirlStartMSG0": [{"sound": "goonercraft:girls.ellie.giggle#4", "volume": 6.0}],
+    "cowgirlStartMSG1": [{"say": "like", "horny_meter": "reset"}],
+    "cowgirlStartMSG2": [{"say": "cowgirltext1"}, {"sound": "goonercraft:girls.ellie.ahh", "volume": 6.0}, {"sound": "goonercraft:misc.pounding", "volume": 0.75, "horny": 0.02}],
+    "cowgirlStartDone": [{"goto": "slow", "horny_meter": "show", "partner_only": true}],
+    "cowgirlfastMSG1": [{"say": "cowgirltext2"}, {"sound": "goonercraft:girls.ellie.ahh", "volume": 6.0}, {"sound": "goonercraft:misc.pounding", "volume": 0.75, "horny": 0.04}],
+    "cowgirlfastDone": [{"goto": "slow", "unless_jumping": true}],
+    "cowgirlcumMSG1": [{"say": "cowgirltext3"}, {"sound": "goonercraft:girls.ellie.ahh", "volume": 6.0}, {"sound": "goonercraft:misc.pounding", "volume": 0.75}],
+    "cowgirlcumMSG2": [{"sound": "goonercraft:girls.ellie.moan#5", "volume": 3.0}, {"sound": "goonercraft:misc.pounding", "volume": 0.75}],
+    "cowgirlcumMSG3": [{"sound": "goonercraft:misc.pounding", "volume": 0.75}],
+    "cowgirlcumMSG4": [{"horny_meter": "hide"}],
+    "cowgirlcumMSG5": [{"say": "cowgirltext4", "sound": "goonercraft:girls.ellie.goodboy", "volume": 0.5}],
+    "cowgirlcumMSG6": [{"black_screen": true}],
+    "cowgirlcumDone": [{"end": true}]
+  }
+}

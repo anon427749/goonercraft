@@ -1,0 +1,260 @@
+{
+ "girl": "snow_girl",
+ "position": "doggy",
+ "hole": "anal",
+ "frameW": 96,
+ "frameH": 166,
+ "actions": {
+  "start": {
+   "bare": {
+    "file": "snow_girl_doggy_anal_start_bare.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom": {
+    "file": "snow_girl_doggy_anal_start_condom.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom1": {
+    "file": "snow_girl_doggy_anal_start_condom1.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom2": {
+    "file": "snow_girl_doggy_anal_start_condom2.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom3": {
+    "file": "snow_girl_doggy_anal_start_condom3.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom4": {
+    "file": "snow_girl_doggy_anal_start_condom4.png",
+    "frames": 46,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  },
+  "slow": {
+   "bare": {
+    "file": "snow_girl_doggy_anal_slow_bare.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom": {
+    "file": "snow_girl_doggy_anal_slow_condom.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom1": {
+    "file": "snow_girl_doggy_anal_slow_condom1.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom2": {
+    "file": "snow_girl_doggy_anal_slow_condom2.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom3": {
+    "file": "snow_girl_doggy_anal_slow_condom3.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom4": {
+    "file": "snow_girl_doggy_anal_slow_condom4.png",
+    "frames": 24,
+    "fps": 21.8182,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "fast": {
+   "bare": {
+    "file": "snow_girl_doggy_anal_fast_bare.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom": {
+    "file": "snow_girl_doggy_anal_fast_condom.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom1": {
+    "file": "snow_girl_doggy_anal_fast_condom1.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom2": {
+    "file": "snow_girl_doggy_anal_fast_condom2.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom3": {
+    "file": "snow_girl_doggy_anal_fast_condom3.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   },
+   "condom4": {
+    "file": "snow_girl_doggy_anal_fast_condom4.png",
+    "frames": 24,
+    "fps": 53.3333,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "cycle"
+   }
+  },
+  "finish": {
+   "bare": {
+    "file": "snow_girl_doggy_anal_finish_bare.png",
+    "frames": 94,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   },
+   "condom": {
+    "file": "snow_girl_doggy_anal_finish_condom.png",
+    "frames": 94,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   },
+   "condom2": {
+    "file": "snow_girl_doggy_anal_finish_condom2.png",
+    "frames": 94,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   },
+   "torn3": {
+    "file": "snow_girl_doggy_anal_finish_torn3.png",
+    "frames": 94,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "hold"
+   }
+  },
+  "pullout": {
+   "bare": {
+    "file": "snow_girl_doggy_anal_pullout_bare.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom": {
+    "file": "snow_girl_doggy_anal_pullout_condom.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "condom2": {
+    "file": "snow_girl_doggy_anal_pullout_condom2.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   },
+   "torn3": {
+    "file": "snow_girl_doggy_anal_pullout_torn3.png",
+    "frames": 81,
+    "fps": 24,
+    "cols": 12,
+    "frameW": 96,
+    "frameH": 166,
+    "loop": "once"
+   }
+  }
+ },
+ "action_map": {
+  "ANAL_START": "start",
+  "ANAL_SLOW": "slow",
+  "ANAL_FAST": "fast",
+  "ANAL_CUM": "finish"
+ },
+ "after_finish": "pullout"
+}

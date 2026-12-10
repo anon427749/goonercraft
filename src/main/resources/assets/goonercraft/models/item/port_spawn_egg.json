@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "goonercraft:item/port_spawn_egg",
+    "layer1": "goonercraft:item/port_spawn_egg_overlay"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "goonercraft_condom_rainbow",
+  "ingredients": [
+    "goonercraft:condom",
+    "minecraft:red_dye",
+    "minecraft:orange_dye",
+    "minecraft:yellow_dye",
+    "minecraft:lime_dye",
+    "minecraft:light_blue_dye",
+    "minecraft:purple_dye"
+  ],
+  "result": {
+    "id": "goonercraft:condom",
+    "count": 1,
+    "components": {
+      "goonercraft:condom_kind": "rainbow"
+    }
+  }
+}

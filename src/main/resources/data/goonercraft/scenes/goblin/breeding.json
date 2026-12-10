@@ -1,0 +1,27 @@
+{
+  "vaginal": true,
+  "order": 2,
+  "start": "intro",
+  "dialogue": "goblin.dialogue.",
+  "xray": {"position": "cowgirl", "steps": {"intro": "start", "slow": "slow", "fast": "fast", "cum": "finish"}},
+  "steps": {
+    "intro": {"action": "BREEDING_INTRO_0", "animation": "animation.goblin.breeding_intro_1", "loop": true},
+    "slow": {"action": "BREEDING_SLOW_0", "animation": "animation.goblin.breeding_slow_1l", "variants": ["animation.goblin.breeding_slow_1l", "animation.goblin.breeding_slow_1r"], "loop": true, "shift": "fast", "finish": "cum"},
+    "fast": {"action": "BREEDING_FAST_0", "animation": "animation.goblin.breeding_fast_1s", "jump_animation": "animation.goblin.breeding_fast_1c", "loop": true, "finish": "cum"},
+    "cum": {"action": "BREEDING_CUM_0", "animation": "animation.goblin.breeding_cum_1", "loop": true, "last": true, "exit": true}
+  },
+  "markers": {
+    "breedingHmm": [{"hook": "breeding_cam_front"}, {"say": "breeding_hmm"}],
+    "breedingFound": [{"say": "breeding_found"}],
+    "breedingEnough": [{"say": "breeding_enough"}],
+    "breedingCam2": [{"hook": "breeding_cam_side"}, {"goto": "slow", "horny_meter": "show"}],
+    "breedingIntroDone": [{"goto": "slow", "horny_meter": "show"}],
+    "pound": [{"sound": "goonercraft:misc.pounding", "horny": 0.04}],
+    "breeding_slow1Done": [{"say": "breedingtext1"}, {"reroll": true, "chance": 0.5}, {"goto": "fast", "if_jumping": true}],
+    "breeding_fast1Ready": [{"restart_if_jumping": true, "in_step": "fast"}],
+    "breeding_fast1Done": [{"goto": "slow", "in_step": "fast"}],
+    "breeding_cumCam": [{"hook": "breeding_cam_front"}],
+    "cum": [{"say": "breedingtext2"}, {"sound": "goonercraft:misc.smallinserts", "volume": 3.0}],
+    "blackScreen": [{"say": "breedingtext3"}, {"black_screen": true}]
+  }
+}

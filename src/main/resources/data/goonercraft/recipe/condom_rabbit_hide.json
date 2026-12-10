@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBS"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "B": "minecraft:rabbit_hide"
+  },
+  "result": {
+    "id": "goonercraft:condom",
+    "count": 1
+  },
+  "group": "goonercraft_condom_base"
+}

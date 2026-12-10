@@ -1,0 +1,40 @@
+{
+  "name": "character.blaze_girl.name",
+  "scale": 0.5,
+  "animation_group": "blaze",
+  "babies": true,
+  "index": {
+    "order": 0,
+    "description": "character.blaze_girl.description",
+    "location": "character.blaze_girl.location",
+    "chapter": 2
+  },
+  "services": {
+    "goonercraft:blaze_girl/cowgirl": {
+      "price": {
+        "item": "minecraft:gold_ingot",
+        "count": 4
+      }
+    },
+    "goonercraft:blaze_girl/spooning": {
+      "price": {
+        "item": "minecraft:quartz",
+        "count": 16
+      }
+    },
+    "goonercraft:blaze_girl/anal": {
+      "price": {
+        "item": "minecraft:gold_ingot",
+        "count": 5
+      }
+    },
+    "goonercraft:blaze_girl/rod_play": {
+      "price": {
+        "item": "minecraft:magma_cream",
+        "count": 3
+      }
+    }
+  },
+  "fertility": 0.2,
+  "deep": true
+}

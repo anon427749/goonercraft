@@ -1,0 +1,45 @@
+{
+  "name": "character.enderwoman.name",
+  "scale": 0.7,
+  "animation_group": "ender",
+  "babies": true,
+  "index": {
+    "order": 0,
+    "description": "character.enderwoman.description",
+    "location": "character.enderwoman.location",
+    "chapter": 2
+  },
+  "services": {
+    "goonercraft:enderwoman/dont_look": {
+      "price": {
+        "item": "minecraft:carved_pumpkin",
+        "count": 1
+      }
+    },
+    "goonercraft:enderwoman/blink_chase": {
+      "price": {
+        "item": "minecraft:ender_pearl",
+        "count": 4
+      }
+    },
+    "goonercraft:enderwoman/blowjob": {
+      "price": {
+        "item": "minecraft:shroomlight",
+        "count": 3
+      }
+    },
+    "goonercraft:enderwoman/carry": {
+      "price": {
+        "item": "minecraft:warped_fungus",
+        "count": 6
+      }
+    },
+    "goonercraft:enderwoman/side": {
+      "price": {
+        "item": "minecraft:crying_obsidian",
+        "count": 3
+      }
+    }
+  },
+  "fertility": 0.15
+}

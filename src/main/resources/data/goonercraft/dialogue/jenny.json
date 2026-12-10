@@ -1,0 +1,5180 @@
+{
+  "profile": {
+    "hook": "Teases everyone so nobody notices how badly she wants someone to stay.",
+    "archetype": "playful flirty tease; bubbly, quick, a little reckless; the plains girl who knows everybody and writes them all in her book",
+    "want": "Someone who keeps coming back. A real home, a big bed, a garden, and someone to argue with about the garden.",
+    "fear": "Being just a stop on someone's way somewhere else. Everyone before left: Dad, then Mom, then Grandma.",
+    "contradiction": "Relentless teasing, but goes quiet and honest the moment you are hurt or she is.",
+    "quirks": "A tilde on teasing lines; hehe; Biscuit the cat, who walked in the week Grandma died and took her chair; losing to the same fish; the roof losing to the rain; Grandma's sayings (laugh first; if you're not cheating at cards you're not paying attention); notches on her door frame for every day someone who left came back; her little black book; Dad's bow and the rematch he owes her; Mom's potions, the purple dog and the midwinter letters she stopped answering; scared of endermen; terrible at baking.",
+    "never_says": "Dashes or middle dots; 'I need you' before lover; anything cruel when he is hurt.",
+    "pattern_break": "Her biggest beats (about_first, the gate scenes): no tilde, no jokes, long pauses.",
+    "nicknames": "stranger, his name, cutie (lover), love (devoted)",
+    "memory": "Dad left for the city when she was fifteen and Mom went to fetch him a year later; both stayed. Jenny stayed to nurse Grandma, the plains' storyteller, who died two summers later telling the dragon queen tale every night. Memories: about_name, about_house, about_bow, about_family, about_grandma (acquaintance), about_mom, about_stayed, st_tale (friend), about_first, about_notches, about_laugh, st_spark (lover), about_letter, about_us, st_heart (devoted). Story: jenny_book, heard_portal, heard_tale, jenny_heart."
+  },
+  "voice": {
+    "cps": 32,
+    "pitch": 1.05,
+    "nick": [
+      "stranger",
+      "{player}",
+      "{player}",
+      "cutie",
+      "love"
+    ]
+  },
+  "gates": {
+    "3": true,
+    "4": true
+  },
+  "lines": [
+    {
+      "id": "a_on_fire",
+      "ambient": true,
+      "once": false,
+      "priority": 95,
+      "when": {
+        "on_fire": true,
+        "kind": "any"
+      },
+      "text": "You're ON FIRE! Water, find water!"
+    },
+    {
+      "id": "a_cold_shoulder",
+      "ambient": true,
+      "once": false,
+      "priority": 90,
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": "...I'm not talking to you right now."
+    },
+    {
+      "id": "a_hurt",
+      "ambient": true,
+      "once": false,
+      "priority": 80,
+      "when": {
+        "health_below": 0.35,
+        "kind": "any"
+      },
+      "text": "You're hurt... come here, let me see."
+    },
+    {
+      "id": "a_sword",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "holding": "sword",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Careful where you swing that thing!"
+    },
+    {
+      "id": "a_flowers",
+      "ambient": true,
+      "once": false,
+      "priority": 50,
+      "when": {
+        "holding": "poppy",
+        "kind": "any"
+      },
+      "text": "Ooh, flowers! Are those for me?~"
+    },
+    {
+      "id": "a_diamond",
+      "ambient": true,
+      "once": false,
+      "priority": 45,
+      "when": {
+        "holding": "diamond",
+        "chance": 0.6,
+        "kind": "any"
+      },
+      "text": "Is that a diamond? Pretty~"
+    },
+    {
+      "id": "a_diamond_armor",
+      "ambient": true,
+      "priority": 45,
+      "when": {
+        "wearing": "diamond",
+        "kind": "any"
+      },
+      "text": "Ooh, shiny armor. Trying to impress me?"
+    },
+    {
+      "id": "a_sneaking",
+      "ambient": true,
+      "once": false,
+      "priority": 35,
+      "when": {
+        "sneaking": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Why are you sneaking around? Planning something?~"
+    },
+    {
+      "id": "a_hungry",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "hungry": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "I can hear your stomach from here. Eat something!"
+    },
+    {
+      "id": "a_wet",
+      "ambient": true,
+      "once": false,
+      "priority": 30,
+      "when": {
+        "in_water": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Don't you dare drip on me!"
+    },
+    {
+      "id": "a_desert",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "biome": "desert",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "It's so hot here... I'm melting."
+    },
+    {
+      "id": "a_snow",
+      "ambient": true,
+      "once": false,
+      "priority": 25,
+      "when": {
+        "biome": "snowy",
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Brr, I'm freezing. Warm me up?"
+    },
+    {
+      "id": "a_night",
+      "ambient": true,
+      "once": false,
+      "priority": 20,
+      "when": {
+        "night": true,
+        "bond_min": 1,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "Stay close, I can hear zombies out there."
+    },
+    {
+      "id": "a_rain",
+      "ambient": true,
+      "once": false,
+      "priority": 15,
+      "when": {
+        "rain": true,
+        "chance": 0.3,
+        "kind": "any"
+      },
+      "text": "I kind of love the sound of rain, don't you?"
+    },
+    {
+      "id": "a_wave",
+      "ambient": true,
+      "once": false,
+      "priority": 5,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Hey, {player}! Over here~"
+    },
+    {
+      "id": "a_hum",
+      "ambient": true,
+      "once": false,
+      "priority": 5,
+      "when": {
+        "kind": "any"
+      },
+      "text": "Hm hm hm~"
+    },
+    {
+      "id": "villager_killed",
+      "priority": 95,
+      "once": false,
+      "when": {
+        "memory": {
+          "villager_killed": 1
+        },
+        "kind": "any"
+      },
+      "text": "I saw what you did to that villager. They never hurt anyone, {player}.",
+      "bond": -5,
+      "forget": "villager_killed",
+      "choices": [
+        {
+          "text": "It was an accident.",
+          "bond": 1,
+          "reply": "accident"
+        },
+        {
+          "text": "Mind your own business.",
+          "bond": -3,
+          "reply": "business"
+        }
+      ],
+      "face": "angry"
+    },
+    {
+      "id": "accident",
+      "reply_only": true,
+      "once": false,
+      "text": "...Fine. Just be more careful, okay?",
+      "face": "sad",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "business",
+      "reply_only": true,
+      "once": false,
+      "text": "Wow. Okay. Don't expect me to be sweet today.",
+      "face": "angry",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hurt_me",
+      "priority": 90,
+      "once": false,
+      "when": {
+        "memory": {
+          "hurt": 1
+        },
+        "kind": "any"
+      },
+      "text": "You hit me. Why would you do that?",
+      "forget": "hurt",
+      "choices": [
+        {
+          "text": "Sorry, I didn't mean to.",
+          "bond": 1,
+          "reply": "hurt_sorry"
+        },
+        {
+          "text": "Say nothing.",
+          "reply": "hurt_silent"
+        }
+      ],
+      "face": "sad"
+    },
+    {
+      "id": "hurt_sorry",
+      "reply_only": true,
+      "once": false,
+      "text": "Hmph. Okay. Just don't do it again.",
+      "face": "sad",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "hurt_silent",
+      "reply_only": true,
+      "once": false,
+      "text": "...Right. I'll remember that.",
+      "face": "angry",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gave_birth",
+      "priority": 85,
+      "once": false,
+      "when": {
+        "memory": {
+          "birth": 1
+        },
+        "kind": "any"
+      },
+      "text": "Did you see her? She's already up and walking around. I can't believe she's ours.",
+      "forget": "birth",
+      "bond": 5,
+      "face": "happy"
+    },
+    {
+      "id": "pregnant",
+      "priority": 55,
+      "once": false,
+      "when": {
+        "pregnant": true,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Careful, careful~ I can feel it moving in there.",
+      "face": "blush"
+    },
+    {
+      "id": "hurt_player",
+      "priority": 70,
+      "once": false,
+      "when": {
+        "health_below": 0.35,
+        "kind": "any"
+      },
+      "text": "{player}! You're all scratched up. What happened to you?",
+      "choices": [
+        {
+          "text": "I'm fine.",
+          "reply": "fine"
+        },
+        {
+          "text": "Got anything to eat?",
+          "when": {
+            "bond_min": 2
+          },
+          "give": "minecraft:bread*2",
+          "reply": "food"
+        }
+      ],
+      "face": "surprised"
+    },
+    {
+      "id": "fine",
+      "reply_only": true,
+      "once": false,
+      "text": "You don't look fine. Sit down for a bit at least.",
+      "face": "sad",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "food",
+      "reply_only": true,
+      "once": false,
+      "text": "Here, take some bread. Don't you dare die on me.",
+      "face": "happy",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "away_long",
+      "priority": 60,
+      "once": false,
+      "when": {
+        "away_days_min": 3,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "There you are! You've been gone for days. I was starting to think you forgot about me.",
+      "choices": [
+        {
+          "text": "I missed you.",
+          "bond": 3,
+          "reply": "missed_too"
+        },
+        {
+          "text": "Busy adventuring.",
+          "reply": "adventuring"
+        }
+      ],
+      "face": "surprised"
+    },
+    {
+      "id": "missed_too",
+      "reply_only": true,
+      "once": false,
+      "text": "...I missed you too. Stay a while?",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "adventuring",
+      "reply_only": true,
+      "once": false,
+      "text": "Mhm. Bring me back something next time.",
+      "face": "happy",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "other_girl",
+      "priority": 40,
+      "when": {
+        "girl_nearby": "true",
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": "Who's {other}? Should I be jealous?~",
+      "face": "flirty"
+    },
+    {
+      "id": "thunder",
+      "priority": 35,
+      "once": false,
+      "when": {
+        "thunder": true,
+        "kind": "any"
+      },
+      "text": "That thunder is so loud... stay close, okay?",
+      "face": "sad"
+    },
+    {
+      "id": "rain",
+      "priority": 20,
+      "when": {
+        "rain": true,
+        "kind": "any"
+      },
+      "text": "Ugh, rain again. You're dripping all over my floor!",
+      "face": "angry"
+    },
+    {
+      "id": "night",
+      "priority": 15,
+      "when": {
+        "night": true,
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "It's late. You're not going out there with all those monsters, are you?",
+      "face": "sad"
+    },
+    {
+      "id": "regular",
+      "priority": 30,
+      "when": {
+        "memory": {
+          "scenes": 10
+        },
+        "kind": "any"
+      },
+      "text": "We've done this a lot, huh? Not that I'm complaining~",
+      "face": "flirty"
+    },
+    {
+      "id": "flowers_ask",
+      "priority": 50,
+      "when": {
+        "bond_max": 1,
+        "quest": {
+          "goonercraft:jenny_flowers": "none"
+        },
+        "kind": "any"
+      },
+      "text": "Say, could you do me a favor? My garden is so empty. Bring me three poppies?",
+      "choices": [
+        {
+          "text": "Sure, I'll find some.",
+          "quest": "goonercraft:jenny_flowers=active",
+          "bond": 1,
+          "reply": "flowers_thanks"
+        },
+        {
+          "text": "Maybe later.",
+          "reply": "flowers_later"
+        }
+      ],
+      "face": "happy"
+    },
+    {
+      "id": "flowers_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": "Yay! Red ones, okay? They grow all over the plains.",
+      "face": "happy",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "flowers_later",
+      "reply_only": true,
+      "once": false,
+      "text": "Okay... I'll ask again some other time.",
+      "face": "sad",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "flowers_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_flowers": "active"
+        },
+        "has": "minecraft:poppy*3",
+        "kind": "any"
+      },
+      "text": "Are those for me? They're perfect!",
+      "choices": [
+        {
+          "text": "Here, all yours.",
+          "take": "minecraft:poppy*3",
+          "bond": 12,
+          "quest": "goonercraft:jenny_flowers=done",
+          "reply": "flowers_love"
+        }
+      ],
+      "face": "surprised"
+    },
+    {
+      "id": "flowers_love",
+      "reply_only": true,
+      "once": false,
+      "text": "You remembered! Come here, you~",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "s_stare",
+      "priority": 65,
+      "when": {
+        "bond_min": 1,
+        "not_opened": "strip",
+        "kind": "any"
+      },
+      "text": "You keep looking at me like that, {player}. Something on your mind?",
+      "choices": [
+        {
+          "text": "Honestly? I've never seen a woman naked.",
+          "reply": "s_never_seen"
+        },
+        {
+          "text": "Nothing. Just you.",
+          "bond": 1,
+          "reply": "s_just_you"
+        }
+      ],
+      "face": "flirty"
+    },
+    {
+      "id": "s_never_seen",
+      "reply_only": true,
+      "once": false,
+      "text": "W-what?! Never? Not even once?",
+      "choices": [
+        {
+          "text": "Never.",
+          "reply": "s_offer"
+        },
+        {
+          "text": "Forget I said anything.",
+          "remember": "curious",
+          "reply": "s_forget"
+        }
+      ],
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "s_offer",
+      "reply_only": true,
+      "once": false,
+      "text": "...Well. Somebody has to fix that, I suppose. Not out here though! Ask me again when it's just us~",
+      "unlock": "strip",
+      "bond": 3,
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "s_forget",
+      "reply_only": true,
+      "once": false,
+      "text": "Too late. Now I'll be thinking about it all day...",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "s_just_you",
+      "reply_only": true,
+      "once": false,
+      "text": "Smooth. You're blushing, you know.",
+      "remember": "stared",
+      "face": "happy",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "s_curious_back",
+      "priority": 66,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "memory": {
+          "curious": 1
+        },
+        "not_opened": "strip",
+        "kind": "any"
+      },
+      "text": "So... about what you said. You've really never seen a naked woman?",
+      "forget": "curious",
+      "choices": [
+        {
+          "text": "Really never.",
+          "reply": "s_offer"
+        },
+        {
+          "text": "Let's drop it.",
+          "reply": "s_drop"
+        }
+      ],
+      "face": "blush"
+    },
+    {
+      "id": "s_drop",
+      "reply_only": true,
+      "once": false,
+      "text": "Hmph. Your loss~",
+      "face": "tongue",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "s_stared_back",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "memory": {
+          "stared": 1
+        },
+        "chance": 0.6,
+        "not_opened": "strip",
+        "kind": "any"
+      },
+      "text": "You're staring again. Go on, say it.",
+      "choices": [
+        {
+          "text": "I've never seen a woman naked.",
+          "reply": "s_never_seen"
+        },
+        {
+          "text": "You're just really pretty.",
+          "reply": "s_pretty"
+        }
+      ],
+      "face": "flirty"
+    },
+    {
+      "id": "s_pretty",
+      "reply_only": true,
+      "once": false,
+      "text": "Keep talking like that and I might show you more than my face~",
+      "unlock": "strip",
+      "bond": 2,
+      "forget": "stared",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 1,
+        "not_opened": "followme",
+        "quest": {
+          "goonercraft:jenny_sword": "none"
+        },
+        "kind": "any"
+      },
+      "text": "It gets so boring here, waiting for you. Take me with you next time?",
+      "choices": [
+        {
+          "text": "It's dangerous out there.",
+          "quest": "goonercraft:jenny_sword=active",
+          "reply": "f_sword"
+        },
+        {
+          "text": "Sure, come along!",
+          "quest": "goonercraft:jenny_sword=active",
+          "reply": "f_unarmed"
+        }
+      ],
+      "face": "sad"
+    },
+    {
+      "id": "f_sword",
+      "reply_only": true,
+      "once": false,
+      "text": "Then get me a sword. An iron one. I can handle myself, you'll see.",
+      "face": "angry",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_unarmed",
+      "reply_only": true,
+      "once": false,
+      "text": "Yay! ...Wait, I don't even have a weapon. Bring me an iron sword?",
+      "face": "happy",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_sword": "active"
+        },
+        "has": "minecraft:iron_sword",
+        "kind": "any"
+      },
+      "text": "Is that... for me?",
+      "choices": [
+        {
+          "text": "Here, it's yours.",
+          "take": "minecraft:iron_sword",
+          "quest": "goonercraft:jenny_sword=done",
+          "unlock": "followme",
+          "bond": 12,
+          "reply": "f_thanks"
+        }
+      ],
+      "face": "surprised"
+    },
+    {
+      "id": "f_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": "It's perfect! Lead the way, {player}. I've got your back~",
+      "face": "happy",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_waiting",
+      "priority": 55,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_sword": "active"
+        },
+        "chance": 0.4,
+        "kind": "any"
+      },
+      "text": "Still no sword? I'm getting restless here.",
+      "face": "sad"
+    },
+    {
+      "id": "h_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 3,
+        "not_opened": "setnewhome",
+        "kind": "any"
+      },
+      "text": "Can I tell you something? This place feels so empty when you're gone.",
+      "choices": [
+        {
+          "text": "Move in with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "reply": "h_yes"
+        },
+        {
+          "text": "I'll visit more often.",
+          "remember": "lonely",
+          "reply": "h_visit"
+        }
+      ],
+      "face": "sad"
+    },
+    {
+      "id": "h_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "R-really? I'd love that. Show me where, and I'll make it home~",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "h_visit",
+      "reply_only": true,
+      "once": false,
+      "text": "...Okay. I'll hold you to that.",
+      "face": "sad",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "h_again",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "memory": {
+          "lonely": 1
+        },
+        "not_opened": "setnewhome",
+        "kind": "any"
+      },
+      "text": "I keep thinking about it. Waking up next to you, I mean...",
+      "choices": [
+        {
+          "text": "Then move in with me.",
+          "unlock": "setnewhome",
+          "bond": 5,
+          "forget": "lonely",
+          "reply": "h_yes"
+        },
+        {
+          "text": "Not yet.",
+          "reply": "h_wait"
+        }
+      ],
+      "face": "blush"
+    },
+    {
+      "id": "h_wait",
+      "reply_only": true,
+      "once": false,
+      "text": "Okay... I can wait.",
+      "face": "sad",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "g_ask",
+      "priority": 63,
+      "when": {
+        "bond_min": 4,
+        "not_opened": "garter",
+        "memory": {
+          "scenes": 3
+        },
+        "kind": "any"
+      },
+      "text": "Don't laugh, okay? I want to keep something of our nights... the condoms. I want to wear them, on my thigh, where you can see.",
+      "choices": [
+        {
+          "text": "That's really hot.",
+          "unlock": "garter",
+          "bond": 5,
+          "reply": "g_yes"
+        },
+        {
+          "text": "That's a little weird.",
+          "remember": "garter_no",
+          "reply": "g_weird"
+        }
+      ],
+      "face": "blush"
+    },
+    {
+      "id": "g_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "Hehe~ Then fill them up for me, and I'll wear every single one.",
+      "face": "tongue",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "g_weird",
+      "reply_only": true,
+      "once": false,
+      "text": "...Fine. Forget I asked.",
+      "face": "sad",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "g_again",
+      "priority": 64,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "memory": {
+          "garter_no": 1
+        },
+        "not_opened": "garter",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "I still want to wear them, you know. Your condoms. Please?",
+      "choices": [
+        {
+          "text": "Okay, okay. Wear them.",
+          "unlock": "garter",
+          "bond": 3,
+          "forget": "garter_no",
+          "reply": "g_yes"
+        },
+        {
+          "text": "Still no.",
+          "reply": "g_weird"
+        }
+      ],
+      "face": "blush"
+    },
+    {
+      "id": "c_ask",
+      "priority": 62,
+      "when": {
+        "bond_min": 2,
+        "quest": {
+          "goonercraft:jenny_cake": "none"
+        },
+        "kind": "any"
+      },
+      "text": "I tried baking yesterday. It was a disaster. Could you bring me a real cake? I've been craving one all week~",
+      "choices": [
+        {
+          "text": "One cake, coming up.",
+          "quest": "goonercraft:jenny_cake=active",
+          "bond": 1,
+          "reply": "c_yay"
+        },
+        {
+          "text": "Not now.",
+          "reply": "c_later"
+        }
+      ],
+      "face": "happy"
+    },
+    {
+      "id": "c_yay",
+      "reply_only": true,
+      "once": false,
+      "text": "You're the best! Don't eat it on the way!",
+      "face": "happy",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "c_later",
+      "reply_only": true,
+      "once": false,
+      "text": "Fine... I'll just starve then.",
+      "face": "sad",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "c_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_cake": "active"
+        },
+        "has": "minecraft:cake",
+        "kind": "any"
+      },
+      "text": "Is that... a whole cake? For me?!",
+      "choices": [
+        {
+          "text": "All yours.",
+          "take": "minecraft:cake",
+          "bond": 15,
+          "quest": "goonercraft:jenny_cake=done",
+          "reply": "c_thanks"
+        }
+      ],
+      "face": "surprised"
+    },
+    {
+      "id": "c_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": "Mmmh, it's so good. You keep spoiling me like this and I'll have to pay you back somehow~",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "bj_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 2,
+        "opened": "followme",
+        "not_opened": "blowjob",
+        "kind": "any"
+      },
+      "text": "Hey, {player}... you've been so good to me lately. I keep wondering how I could thank you properly.",
+      "choices": [
+        {
+          "text": "You don't owe me anything.",
+          "bond": 1,
+          "reply": "bj_sweet"
+        },
+        {
+          "text": "I have a few ideas.",
+          "reply": "bj_ideas"
+        }
+      ],
+      "face": "blush"
+    },
+    {
+      "id": "bj_sweet",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "That's exactly why I want to. Come here, let me show you... with my mouth~",
+        "[face:flirty]Bring me three emeralds and I'll show you exactly how grateful I am."
+      ],
+      "unlock": "blowjob",
+      "bond": 3,
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "bj_ideas",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "Oh, I bet you do. Hmm... I think I know which one. Just ask me, okay?~",
+        "[face:flirty]Three emeralds, {player}. Then you can tell me all your ideas."
+      ],
+      "unlock": "blowjob",
+      "bond": 2,
+      "face": "tongue",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "dr_ask",
+      "priority": 62,
+      "when": {
+        "bond_min": 3,
+        "quest": {
+          "goonercraft:jenny_dress": "none"
+        },
+        "kind": "any"
+      },
+      "text": "I want to make myself something new to wear. Something pink, just for you. Can you find me six pink wool?",
+      "choices": [
+        {
+          "text": "For you? Always.",
+          "quest": "goonercraft:jenny_dress=active",
+          "bond": 1,
+          "reply": "dr_yay"
+        },
+        {
+          "text": "Maybe later.",
+          "reply": "c_later"
+        }
+      ],
+      "face": "flirty"
+    },
+    {
+      "id": "dr_yay",
+      "reply_only": true,
+      "once": false,
+      "text": "Sheep, pink dye... you'll figure it out. I'll make it worth it~",
+      "face": "happy",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "dr_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_dress": "active"
+        },
+        "has": "minecraft:pink_wool*6",
+        "kind": "any"
+      },
+      "text": "Pink wool! Six of them! Turn around, no peeking until it's done!",
+      "choices": [
+        {
+          "text": "No peeking. Promise.",
+          "take": "minecraft:pink_wool*6",
+          "bond": 20,
+          "quest": "goonercraft:jenny_dress=done",
+          "reply": "dr_thanks"
+        }
+      ],
+      "face": "surprised"
+    },
+    {
+      "id": "dr_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": "Liar. I saw you peeking. ...I don't mind.",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "bb_offer",
+      "priority": 64,
+      "when": {
+        "bond_min": 3,
+        "opened": "blowjob",
+        "not_opened": "boobjob",
+        "kind": "any"
+      },
+      "text": "You keep looking at my chest when you think I don't notice. You know you could just ask, right?",
+      "choices": [
+        {
+          "text": "Can I?",
+          "reply": "bb_yes"
+        },
+        {
+          "text": "I wasn't looking!",
+          "reply": "bb_liar"
+        }
+      ],
+      "face": "flirty"
+    },
+    {
+      "id": "bb_yes",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "Mhm. They're all yours. Between them, even~",
+        "Five emeralds and they're yours for a while~"
+      ],
+      "unlock": "boobjob",
+      "bond": 3,
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "bb_liar",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "Sure you weren't. Well, if you ever want to do more than look, they're yours~",
+        "[face:tongue]Five emeralds says you were. Bring them and look all you want."
+      ],
+      "unlock": "boobjob",
+      "bond": 2,
+      "face": "tongue",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "d_ask",
+      "priority": 64,
+      "when": {
+        "bond_min": 4,
+        "opened": "boobjob",
+        "not_opened": "doggy",
+        "quest": {
+          "goonercraft:jenny_bed": "none"
+        },
+        "kind": "any"
+      },
+      "text": "{player}... I want all of you. Not in the grass, not behind a tree. In a real bed. Ours.",
+      "choices": [
+        {
+          "text": "I'll get us a bed.",
+          "quest": "goonercraft:jenny_bed=active",
+          "bond": 2,
+          "reply": "d_yes"
+        },
+        {
+          "text": "Are you sure?",
+          "reply": "d_sure"
+        }
+      ],
+      "face": "blush"
+    },
+    {
+      "id": "d_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "A red one. Bring it to me and I'm yours, all of me~",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "d_sure",
+      "reply_only": true,
+      "once": false,
+      "text": "I've never been more sure. Bring me a red bed. Please?",
+      "quest": "goonercraft:jenny_bed=active",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "d_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_bed": "active"
+        },
+        "has": "minecraft:red_bed",
+        "kind": "any"
+      },
+      "text": "You got it... you really got it. Put it down somewhere close, okay?",
+      "choices": [
+        {
+          "text": "Right here.",
+          "quest": "goonercraft:jenny_bed=done",
+          "unlock": "doggy",
+          "bond": 10,
+          "reply": "d_thanks"
+        }
+      ],
+      "face": "blush"
+    },
+    {
+      "id": "d_thanks",
+      "reply_only": true,
+      "once": false,
+      "text": [
+        "Then it's ours now. Ask me when you're ready... I'll be waiting on it~",
+        "[face:blush]Two diamonds, {player}. And a condom, until I'm sure about us."
+      ],
+      "face": "tongue",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "drank_stranger_1",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_max": 0,
+        "amount_max": 1,
+        "kind": "any"
+      },
+      "text": "Did you just... drink that? Ew, {player}!"
+    },
+    {
+      "id": "drank_stranger_big",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_max": 0,
+        "amount_min": 2,
+        "kind": "any"
+      },
+      "text": "That was FULL. You drank all of that?! I need to sit down."
+    },
+    {
+      "id": "drank_low_1",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "amount_max": 1,
+        "kind": "any"
+      },
+      "text": "Waste not, want not, huh?"
+    },
+    {
+      "id": "drank_low_2",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "amount_min": 2,
+        "amount_max": 2,
+        "kind": "any"
+      },
+      "text": "Two loads in one go... you're kind of gross. I like it."
+    },
+    {
+      "id": "drank_low_3",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "amount_min": 3,
+        "amount_max": 3,
+        "kind": "any"
+      },
+      "text": "Three?! You're going to be burping all day."
+    },
+    {
+      "id": "drank_low_4",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "amount_min": 4,
+        "kind": "any"
+      },
+      "text": "Was that the one about to burst? Okay, that's impressive. Disgusting, but impressive."
+    },
+    {
+      "id": "drank_high_1",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_min": 3,
+        "amount_max": 1,
+        "kind": "any"
+      },
+      "text": "Hey! That one was mine~"
+    },
+    {
+      "id": "drank_high_2",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_min": 3,
+        "amount_min": 2,
+        "amount_max": 3,
+        "kind": "any"
+      },
+      "text": "You could've shared, you know. I'd have helped~"
+    },
+    {
+      "id": "drank_high_4",
+      "on": "drank",
+      "once": false,
+      "priority": 20,
+      "when": {
+        "bond_min": 3,
+        "amount_min": 4,
+        "kind": "any"
+      },
+      "text": "All four loads... and you didn't save me a single drop? Next time, you fill me instead."
+    },
+    {
+      "id": "drank_habit",
+      "on": "drank",
+      "once": false,
+      "priority": 30,
+      "when": {
+        "memory": {
+          "drank": 5
+        },
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Again? That's what, the fifth time I've watched you do that? You have a problem, {player}~"
+    },
+    {
+      "id": "drank_habit_lover",
+      "on": "drank",
+      "once": false,
+      "priority": 31,
+      "when": {
+        "memory": {
+          "drank": 10
+        },
+        "bond_min": 3,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "You know I keep count, right? I'm starting to think you do it just to make me watch~"
+    },
+    {
+      "id": "drank_talk",
+      "priority": 45,
+      "when": {
+        "memory": {
+          "drank": 1
+        },
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "So. About you drinking out of condoms in front of me...",
+      "choices": [
+        {
+          "text": "It gives me strength.",
+          "reply": "drank_strength"
+        },
+        {
+          "text": "Want to try?",
+          "when": {
+            "bond_min": 2
+          },
+          "reply": "drank_try",
+          "bond": 2
+        }
+      ],
+      "face": "flirty"
+    },
+    {
+      "id": "drank_strength",
+      "reply_only": true,
+      "once": false,
+      "text": "Mhm. Sure. 'Strength.' That's what we're calling it.",
+      "face": "tongue",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "drank_try",
+      "reply_only": true,
+      "once": false,
+      "text": "...Maybe. If it's yours~",
+      "face": "blush",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "q_flowers",
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_flowers": "active"
+        },
+        "days_since": {
+          "q_flowers": 1
+        },
+        "kind": "any"
+      },
+      "priority": 10,
+      "text": "Still looking for poppies? Three red ones. They grow all over the plains.",
+      "face": "happy"
+    },
+    {
+      "id": "q_sword",
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_sword": "active"
+        },
+        "days_since": {
+          "q_sword": 1
+        },
+        "kind": "any"
+      },
+      "priority": 10,
+      "text": "An iron sword, {player}. Then I can come along.",
+      "face": "happy"
+    },
+    {
+      "id": "q_cake",
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_cake": "active"
+        },
+        "days_since": {
+          "q_cake": 1
+        },
+        "kind": "any"
+      },
+      "priority": 10,
+      "text": "Cake. Cake cake cake. Please?",
+      "face": "tongue"
+    },
+    {
+      "id": "q_dress",
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_dress": "active"
+        },
+        "days_since": {
+          "q_dress": 1
+        },
+        "kind": "any"
+      },
+      "priority": 10,
+      "text": "Six pink wool. Shear some sheep and dye them, it's not that hard~",
+      "face": "happy"
+    },
+    {
+      "id": "q_bed",
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_bed": "active"
+        },
+        "days_since": {
+          "q_bed": 1
+        },
+        "kind": "any"
+      },
+      "priority": 10,
+      "text": "A red bed, {player}. You know what for~",
+      "face": "blush"
+    },
+    {
+      "id": "away_hello",
+      "priority": 30,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "away_days_min": 3,
+        "talks_max": 1,
+        "kind": "any"
+      },
+      "text": "{player}! Where were you? I kept looking at the door.",
+      "face": "sad"
+    },
+    {
+      "id": "hurt_hello",
+      "priority": 25,
+      "once": false,
+      "when": {
+        "memory": {
+          "hurt": 2
+        },
+        "talks_max": 1,
+        "kind": "any"
+      },
+      "text": "...What do you want.",
+      "face": "angry"
+    },
+    {
+      "id": "follow_hello",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "following": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "What's up, partner? Need me to cover you?",
+      "face": "happy"
+    },
+    {
+      "id": "girl_hurt_hello",
+      "priority": 9,
+      "once": false,
+      "when": {
+        "health_girl_below": 0.5,
+        "kind": "any"
+      },
+      "text": "Ow... I took a few hits back there. I'll be okay.",
+      "face": "sad"
+    },
+    {
+      "id": "roof_ask",
+      "priority": 58,
+      "when": {
+        "bond_min": 1,
+        "said": "about_house",
+        "quest": {
+          "goonercraft:jenny_roof": "none"
+        }
+      },
+      "choices": [
+        {
+          "text": "I'll fix it for you.",
+          "quest": "goonercraft:jenny_roof=active",
+          "bond": 1,
+          "reply": "roof_yes"
+        },
+        {
+          "text": "Put a bucket under it.",
+          "bond": -1,
+          "reply": "roof_bucket"
+        }
+      ],
+      "text": "Remember the roof I told you about? It's leaking again. Drip, drip, all night long.",
+      "face": "sad"
+    },
+    {
+      "id": "roof_yes",
+      "reply_only": true,
+      "once": false,
+      "text": "Really? I'd need 8 oak planks and 4 oak stairs. Then you climb up there, not me~",
+      "face": "happy"
+    },
+    {
+      "id": "roof_bucket",
+      "reply_only": true,
+      "once": false,
+      "text": "Wow. Thanks. Very helpful.",
+      "face": "angry"
+    },
+    {
+      "id": "roof_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_roof": "active"
+        },
+        "has": "minecraft:oak_planks*8,minecraft:oak_stairs*4"
+      },
+      "choices": [
+        {
+          "text": "Hold the ladder.",
+          "take": "minecraft:oak_planks*8,minecraft:oak_stairs*4",
+          "bond": 12,
+          "quest": "goonercraft:jenny_roof=done",
+          "reply": "roof_fixed"
+        }
+      ],
+      "text": "Oak planks and stairs! You actually brought them!",
+      "face": "surprised"
+    },
+    {
+      "id": "roof_fixed",
+      "reply_only": true,
+      "once": false,
+      "text": "No more buckets! No more dripping! You're the best, {player}~",
+      "face": "happy"
+    },
+    {
+      "id": "roof_dry",
+      "once": true,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_roof": "done"
+        },
+        "rain": true
+      },
+      "priority": 9,
+      "text": "It rained last night and I stayed dry. All thanks to you~",
+      "face": "happy"
+    },
+    {
+      "id": "q_roof",
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_roof": "active"
+        },
+        "days_since": {
+          "q_roof": 1
+        }
+      },
+      "priority": 10,
+      "text": "The roof, {player}. 8 oak planks, 4 oak stairs. I'm sleeping next to a bucket here.",
+      "face": "sad"
+    },
+    {
+      "id": "hit_0",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "Hey! What's wrong with you?!",
+      "face": "angry"
+    },
+    {
+      "id": "hit_1",
+      "priority": 20,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": "Ow! {player}, why would you do that?!",
+      "face": "sad"
+    },
+    {
+      "id": "hit_3",
+      "priority": 30,
+      "once": false,
+      "on": "hurt",
+      "when": {
+        "memory": {
+          "hurt": 3
+        },
+        "kind": "any"
+      },
+      "text": "Stop it! I trusted you...",
+      "face": "sad"
+    },
+    {
+      "id": "first_meeting",
+      "priority": 100,
+      "once": true,
+      "when": {
+        "first_meeting": true
+      },
+      "text": [
+        "[face:surprised]Oh! Hi.",
+        "[face:flirty]You've been standing at my door for a while now. Lost, or just enjoying the view?~"
+      ],
+      "choices": [
+        {
+          "text": "Lost, I think.",
+          "set": {
+            "first_answer": 1
+          },
+          "reply": "fm_lost"
+        },
+        {
+          "text": "Enjoying the view.",
+          "set": {
+            "first_answer": 2
+          },
+          "bond": 1,
+          "reply": "fm_view"
+        },
+        {
+          "text": "...",
+          "set": {
+            "first_answer": 3
+          },
+          "reply": "fm_quiet"
+        }
+      ]
+    },
+    {
+      "id": "fm_lost",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Lucky you, then. You got lost at the right house.",
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_view",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Wow. Okay. [w:6]Bold.",
+        "[face:flirty]I like bold."
+      ],
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Oh, the strong silent type? Hehe. Fine, I'll do the talking.",
+      "next": "fm_end"
+    },
+    {
+      "id": "fm_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]I'm {name}. I live here. Obviously.",
+        "If you need anything, knock. If you don't need anything... [w:6]knock anyway~",
+        "[face:flirty]Oh, and come back after dark. I want to show you something.",
+        "*She gives you a little wave. Then a second one, in case you missed the first.*"
+      ],
+      "set": {
+        "promise_night": 1
+      }
+    },
+    {
+      "id": "second_visit",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "flag": {
+          "first_answer": 1
+        },
+        "flag_max": {
+          "first_answer": 1
+        }
+      },
+      "text": "[face:tongue]Still lost? Or did you find what you were looking for~",
+      "next": "sv_ask"
+    },
+    {
+      "id": "second_visit_view",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "flag": {
+          "first_answer": 2
+        },
+        "flag_max": {
+          "first_answer": 2
+        }
+      },
+      "text": "[face:flirty]Came back for the view, huh? [w:6]It's still here.",
+      "next": "sv_ask"
+    },
+    {
+      "id": "second_visit_quiet",
+      "priority": 92,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "flag": {
+          "first_answer": 3
+        }
+      },
+      "text": [
+        "[face:happy]Oh, it's the quiet one.",
+        "Say something this time. Anything. I'll wait."
+      ],
+      "choices": [
+        {
+          "text": "Hi.",
+          "reply": "svq_hi"
+        },
+        {
+          "text": "Something.",
+          "bond": 1,
+          "reply": "svq_something"
+        },
+        {
+          "text": "...",
+          "reply": "svq_silent"
+        }
+      ]
+    },
+    {
+      "id": "svq_hi",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:surprised]He speaks! A whole word. I'm honored.",
+      "next": "sv_ask"
+    },
+    {
+      "id": "svq_something",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Oh, a comedian. Okay, you can stay.",
+      "next": "sv_ask"
+    },
+    {
+      "id": "svq_silent",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Hehe. Okay, okay. I like a challenge.",
+      "next": "sv_ask"
+    },
+    {
+      "id": "sv_ask",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "So. Are you staying around here, or just passing through?",
+      "choices": [
+        {
+          "text": "Staying.",
+          "set": {
+            "staying": 1
+          },
+          "bond": 1,
+          "reply": "sv_staying"
+        },
+        {
+          "text": "Passing through.",
+          "set": {
+            "passing": 1
+          },
+          "reply": "sv_passing"
+        },
+        {
+          "text": "Depends on you.",
+          "bond": 1,
+          "set": {
+            "depends": 1
+          },
+          "reply": "sv_depends"
+        }
+      ]
+    },
+    {
+      "id": "sv_staying",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Good. It gets quiet out here. [w:6]Too quiet, sometimes."
+    },
+    {
+      "id": "sv_passing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Oh. [w:8]Well.",
+        "[face:tongue]Pass through slowly, then~"
+      ]
+    },
+    {
+      "id": "sv_depends",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Smooth. Do you practice that on every girl with a house?"
+    },
+    {
+      "id": "passing_callback",
+      "priority": 30,
+      "once": true,
+      "when": {
+        "flag": {
+          "passing": 1
+        },
+        "days_known_min": 3
+      },
+      "text": "[face:flirty]For someone just passing through, you sure pass through a lot~"
+    },
+    {
+      "id": "night_show",
+      "priority": 75,
+      "once": true,
+      "when": {
+        "said": "first_meeting",
+        "flag": {
+          "promise_night": 1
+        },
+        "night": true,
+        "rain": false
+      },
+      "text": [
+        "[face:happy]You came! Okay, okay. Look up.",
+        "*She points up at the sky.*",
+        "That bright one? I call it Biscuit's star. Biscuit is my cat. He's never home. Probably up there.",
+        "[face:blush]...That's it. That's the thing. [w:6]I don't get a lot of people to show it to."
+      ],
+      "choices": [
+        {
+          "text": "It's beautiful.",
+          "bond": 2,
+          "set": {
+            "liked_star": 1
+          },
+          "reply": "ns_beautiful"
+        },
+        {
+          "text": "You named a star after a cat?",
+          "bond": 1,
+          "set": {
+            "teased_star": 1
+          },
+          "reply": "ns_cat"
+        },
+        {
+          "text": "...",
+          "bond": 1,
+          "reply": "ns_quiet"
+        }
+      ]
+    },
+    {
+      "id": "ns_beautiful",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Right? [w:6]Don't tell anyone I'm sentimental.",
+      "next": "ns_end"
+    },
+    {
+      "id": "ns_cat",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]He's a very important cat.",
+      "next": "ns_end"
+    },
+    {
+      "id": "ns_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Yeah. Sometimes it's nice to just look.",
+      "next": "ns_end"
+    },
+    {
+      "id": "ns_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "*You watch it together for a while. She doesn't say anything else, but she doesn't leave either.*",
+      "set": {
+        "seen_star": 1
+      }
+    },
+    {
+      "id": "star_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "liked_star": 1
+        },
+        "days_since": {
+          "night_show": 3
+        }
+      },
+      "text": [
+        "I looked at Biscuit's star last night.",
+        "[face:happy]It's still there. [w:6]Thought you'd want to know."
+      ]
+    },
+    {
+      "id": "star_callback_cat",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "teased_star": 1
+        },
+        "days_since": {
+          "night_show": 3
+        }
+      },
+      "text": [
+        "Biscuit came home yesterday. I told him you made fun of his star.",
+        "[face:tongue]He's furious. Watch your boots~"
+      ]
+    },
+    {
+      "id": "gate_lover",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "bond_max": 2,
+        "bond_points_min": 119,
+        "days_known_min": 4,
+        "time": "night",
+        "rain": false,
+        "days_since": {
+          "gate_lover": 2
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:blush]Hey. Can I say something without you laughing?",
+        "I tease you a lot. It's kind of my thing.",
+        "[w:8]But when you leave, the house feels... wrong.",
+        "[face:sad]I don't want to be just a stop on your way somewhere."
+      ],
+      "choices": [
+        {
+          "text": "You're not a stop. You're where I'm going.",
+          "gate": 3,
+          "bond": 6,
+          "set": {
+            "chose_her": 1
+          },
+          "reply": "gl_yes"
+        },
+        {
+          "text": "Can we take it slow?",
+          "gate": 3,
+          "bond": 3,
+          "reply": "gl_slow"
+        },
+        {
+          "text": "I'm not sure.",
+          "inc": "unsure",
+          "reply": "gl_unsure"
+        }
+      ]
+    },
+    {
+      "id": "gl_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "...[w:12]",
+        "[face:blush]Okay. Okay. That's... yeah.",
+        "Come here, you."
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gl_slow",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Slow is fine. [w:6]Slow means you're staying.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gl_unsure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Right. [w:6]Sorry. Forget I said anything.",
+        "*She laughs, a little too fast, and looks away.*"
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gate_devoted",
+      "priority": 72,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "bond_max": 3,
+        "bond_points_min": 199,
+        "days_known_min": 10,
+        "days_since": {
+          "gate_devoted": 2
+        },
+        "kind": "any"
+      },
+      "text": [
+        "[face:sad]Can I tell you the stupid thing I think about?",
+        "Everyone who ever came by this house left. Every single one.",
+        "So I stopped hoping. It was easier.",
+        "[w:10]...But you never left. Not really.",
+        "[face:blush]So if I give you all of it, all of me, [w:6]you keep it. Deal?"
+      ],
+      "choices": [
+        {
+          "text": "Deal. All of it.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "gd_deal"
+        },
+        {
+          "text": "I'll keep it safe.",
+          "gate": 4,
+          "bond": 6,
+          "reply": "gd_safe"
+        },
+        {
+          "text": "Give me time.",
+          "reply": "gd_time"
+        }
+      ]
+    },
+    {
+      "id": "gd_deal",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]...No take backs. I mean it, {player}.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gd_safe",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]You'd better. I don't have a spare.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "gd_time",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]I've got nothing but time.",
+        "Just don't make it too long, okay?"
+      ],
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "about_name",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "text": [
+        "You know why I live out here instead of in the village?",
+        "The villagers just stare at you. And go hmm. All day. Hmm. Hmm.",
+        "[face:tongue]I lasted a week."
+      ],
+      "choices": [
+        {
+          "text": "I'd have lasted a day.",
+          "bond": 1,
+          "set": {
+            "village_joke": 1
+          },
+          "reply": "an_day"
+        },
+        {
+          "text": "They're not that bad.",
+          "set": {
+            "likes_villagers": 1
+          },
+          "reply": "an_notbad"
+        },
+        {
+          "text": "...",
+          "reply": "an_quiet"
+        }
+      ]
+    },
+    {
+      "id": "an_day",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]See? You get it."
+    },
+    {
+      "id": "an_notbad",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Then go marry one. I'll wait here~"
+    },
+    {
+      "id": "an_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Hmm. Hmm. [w:6]Hehe, you'd fit right in over there."
+    },
+    {
+      "id": "about_house",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "said": "about_name"
+      },
+      "text": [
+        "I built this house myself, you know. Well. Mostly.",
+        "[face:sad]The roof was a group project between me and the rain. The rain is winning."
+      ],
+      "choices": [
+        {
+          "text": "It's a cute house.",
+          "bond": 1,
+          "reply": "ah_cute"
+        },
+        {
+          "text": "Want help with it?",
+          "set": {
+            "offered_roof": 1
+          },
+          "reply": "ah_help"
+        },
+        {
+          "text": "You built this alone?",
+          "reply": "ah_alone"
+        }
+      ]
+    },
+    {
+      "id": "ah_cute",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Cute like me? Careful~"
+    },
+    {
+      "id": "ah_help",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:surprised]Wait, really? Let me think about what I'd even need."
+    },
+    {
+      "id": "ah_alone",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Every crooked block. Be impressed."
+    },
+    {
+      "id": "about_bow",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "My dad taught me the bow before he left for the city.",
+        "He said I'd outshoot him one day. [w:6]I did. The summer he left.",
+        "[face:tongue]He still owes me a rematch."
+      ],
+      "choices": [
+        {
+          "text": "Teach me sometime?",
+          "bond": 1,
+          "set": {
+            "bow_lessons": 1
+          },
+          "reply": "ab_teach"
+        },
+        {
+          "text": "Bet I could beat you.",
+          "set": {
+            "bow_challenge": 1
+          },
+          "reply": "ab_bet"
+        },
+        {
+          "text": "Do you miss him?",
+          "bond": 1,
+          "reply": "ab_miss"
+        }
+      ]
+    },
+    {
+      "id": "ab_teach",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Only if I get to stand really close and fix your stance~"
+    },
+    {
+      "id": "ab_bet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Oh, it's ON. Bring arrows. And tissues."
+    },
+    {
+      "id": "ab_miss",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]...Sometimes.",
+        "[face:tongue]Okay, enough, you're making me soft."
+      ]
+    },
+    {
+      "id": "about_family",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "My mom used to brew potions. The weird kind.",
+        "One of them turned our dog purple for a whole month. He was so proud of it."
+      ],
+      "choices": [
+        {
+          "text": "Do you brew too?",
+          "reply": "af_brew"
+        },
+        {
+          "text": "A purple dog. Amazing.",
+          "bond": 1,
+          "reply": "af_purple"
+        }
+      ]
+    },
+    {
+      "id": "af_brew",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]I tried once. It exploded. The dog was fine."
+    },
+    {
+      "id": "af_purple",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Right? Best month of my life."
+    },
+    {
+      "id": "about_village",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "Can I complain for a second?",
+        "A villager tried to sell me a stick today. One stick. For an emerald.",
+        "[face:angry]I have a whole TREE out back."
+      ],
+      "choices": [
+        {
+          "text": "Did you buy it?",
+          "reply": "av_buy"
+        },
+        {
+          "text": "Sticks are expensive.",
+          "bond": 1,
+          "reply": "av_expensive"
+        }
+      ]
+    },
+    {
+      "id": "av_buy",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...It was a really good stick, okay?"
+    },
+    {
+      "id": "av_expensive",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Don't take his side!"
+    },
+    {
+      "id": "about_scared",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "Can I tell you something embarrassing?",
+        "[face:sad]Endermen. Grandma's stories about them. Tall and black, just standing there. Staring. [w:6]I know they're gone. I still check the window.",
+        "[face:blush]Don't laugh."
+      ],
+      "choices": [
+        {
+          "text": "I'll protect you.",
+          "bond": 2,
+          "set": {
+            "protect_promise": 1
+          },
+          "reply": "as_protect"
+        },
+        {
+          "text": "Just don't look at them.",
+          "reply": "as_dontlook"
+        },
+        {
+          "text": "Hehe.",
+          "set": {
+            "laughed_enderman": 1
+          },
+          "reply": "as_laugh"
+        }
+      ]
+    },
+    {
+      "id": "as_protect",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Okay. That was a good answer. Annoyingly good."
+    },
+    {
+      "id": "as_dontlook",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]Which is EXACTLY what something scary would want me to think."
+    },
+    {
+      "id": "as_laugh",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]You LAUGHED. I'm telling Biscuit."
+    },
+    {
+      "id": "enderman_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "protect_promise": 1
+        },
+        "days_since": {
+          "about_scared": 3
+        }
+      },
+      "text": [
+        "I thought I saw an enderman last night. By the fence. Staring.",
+        "[w:6]I thought, it's fine. {player} said they'd protect me.",
+        "[face:tongue]It was a bush. I ran inside anyway. But it helped~"
+      ]
+    },
+    {
+      "id": "enderman_callback_laugh",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "laughed_enderman": 1
+        },
+        "days_since": {
+          "about_scared": 3
+        }
+      },
+      "text": [
+        "I thought I saw an enderman last night. By the fence. Staring.",
+        "[face:angry]It was a bush. I did NOT scream. Biscuit screamed. Remember that."
+      ]
+    },
+    {
+      "id": "about_dream",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "Do you ever think about what you want? Like, really want?",
+        "I want a real home. A big bed. A garden. Someone to argue with about the garden."
+      ],
+      "choices": [
+        {
+          "text": "That sounds nice.",
+          "bond": 1,
+          "reply": "ad_nice"
+        },
+        {
+          "text": "I could argue about gardens.",
+          "bond": 2,
+          "set": {
+            "garden_argue": 1
+          },
+          "reply": "ad_argue"
+        },
+        {
+          "text": "What about adventure?",
+          "set": {
+            "dream_adventure": 1
+          },
+          "reply": "ad_adventure"
+        }
+      ]
+    },
+    {
+      "id": "ad_nice",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]It does, right? [w:6]Someday."
+    },
+    {
+      "id": "ad_argue",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Oh, I'm sure you could~"
+    },
+    {
+      "id": "ad_adventure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Adventure is fine. As long as it comes home after."
+    },
+    {
+      "id": "garden_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "garden_argue": 1
+        },
+        "days_since": {
+          "about_dream": 4
+        }
+      },
+      "text": [
+        "I planted the garden today.",
+        "[face:tongue]The carrots go on the LEFT. Don't even start~"
+      ]
+    },
+    {
+      "id": "bow_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "bow_challenge": 1
+        },
+        "days_since": {
+          "about_bow": 3
+        }
+      },
+      "text": [
+        "You still owe me that shooting contest.",
+        "[face:flirty]I've been practicing. You should be scared."
+      ]
+    },
+    {
+      "id": "bow_lessons_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "bow_lessons": 1
+        },
+        "days_since": {
+          "about_bow": 3
+        }
+      },
+      "text": [
+        "I carved a little practice target for your lessons.",
+        "[face:blush]It has your face on it. For motivation. [w:6]Mine, not yours."
+      ]
+    },
+    {
+      "id": "about_first",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3
+      },
+      "text": [
+        "You know what's weird?",
+        "[w:10]People come by. They trade. They leave. That's how it goes.",
+        "[face:sad]You're the first one who came back the next day. And the day after that.",
+        "I keep waiting for the day you don't."
+      ],
+      "choices": [
+        {
+          "text": "That day isn't coming.",
+          "bond": 3,
+          "reply": "aft_never"
+        },
+        {
+          "text": "I like coming back.",
+          "bond": 2,
+          "reply": "aft_like"
+        },
+        {
+          "text": "...",
+          "reply": "aft_quiet"
+        }
+      ]
+    },
+    {
+      "id": "aft_never",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Don't say things you can't take back."
+    },
+    {
+      "id": "aft_like",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Good. Keep liking it."
+    },
+    {
+      "id": "aft_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Yeah. [w:8]Okay. Thanks for not lying, at least."
+    },
+    {
+      "id": "about_us",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4
+      },
+      "text": [
+        "People ask me what I'm like. [w:6]Funny, flirty, a bit of a pest.",
+        "[face:blush]But honestly? I'm yours. That's the most important thing about me now."
+      ]
+    },
+    {
+      "id": "f_stranger_a",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "kind": "any",
+        "first_meeting": false
+      },
+      "text": [
+        "Oh. You again.",
+        "[face:flirty]You're starting to look like a regular. Careful, I might get used to you~"
+      ]
+    },
+    {
+      "id": "f_stranger_b",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "kind": "any",
+        "first_meeting": false
+      },
+      "text": [
+        "Hm? I was busy. Pretending to be busy, but still.",
+        "What do you want, {nick}?~"
+      ],
+      "choices": [
+        {
+          "text": "Just saying hi.",
+          "reply": "fsb_hi"
+        },
+        {
+          "text": "Nothing.",
+          "reply": "fsb_nothing"
+        }
+      ]
+    },
+    {
+      "id": "fsb_hi",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Hi. [w:6]There. Now we're friends. Kind of.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fsb_nothing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Nothing? You walked all the way here for nothing? Cute.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_fish",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "I tried fishing again yesterday.",
+        "[face:angry]The fish won. Again. I think it's the same fish."
+      ],
+      "choices": [
+        {
+          "text": "Want me to come next time?",
+          "set": {
+            "fish_together": 1
+          },
+          "reply": "ff_come"
+        },
+        {
+          "text": "Maybe you're bad at fishing.",
+          "reply": "ff_bad"
+        },
+        {
+          "text": "...",
+          "reply": "ff_quiet"
+        }
+      ]
+    },
+    {
+      "id": "ff_come",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]A fishing date? Bold~"
+    },
+    {
+      "id": "ff_bad",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Maybe the fish is good at not being fished."
+    },
+    {
+      "id": "ff_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Don't look at me like that. It's a very smart fish."
+    },
+    {
+      "id": "f_biscuit",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "Biscuit came by this morning.",
+        "He ate my breakfast, knocked over a pot and left. [w:6]Typical man."
+      ],
+      "choices": [
+        {
+          "text": "Hey!",
+          "reply": "fb_hey"
+        },
+        {
+          "text": "Sounds like a great cat.",
+          "reply": "fb_great"
+        }
+      ]
+    },
+    {
+      "id": "fb_hey",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]If the boot fits~"
+    },
+    {
+      "id": "fb_great",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]He's the worst. I love him."
+    },
+    {
+      "id": "f_mushroom",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "I found a weird mushroom out back.",
+        "I didn't eat it. [w:10]Probably.",
+        "[face:tongue]If I start talking to trees later, that's why."
+      ]
+    },
+    {
+      "id": "f_fence",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "A creeper blew up my fence last night.",
+        "[face:angry]Third time this month. I think it's personal."
+      ],
+      "choices": [
+        {
+          "text": "I'll fix it.",
+          "bond": 1,
+          "reply": "ffe_fix"
+        },
+        {
+          "text": "Get a dog.",
+          "reply": "ffe_dog"
+        }
+      ]
+    },
+    {
+      "id": "ffe_fix",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]My hero~ The planks are by the door. No pressure."
+    },
+    {
+      "id": "ffe_dog",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Biscuit would never forgive me."
+    },
+    {
+      "id": "f_bored",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "I was SO bored before you came.",
+        "I sorted my chest. Twice. By color."
+      ],
+      "choices": [
+        {
+          "text": "Show me?",
+          "reply": "fbo_show"
+        },
+        {
+          "text": "That's kind of sad.",
+          "reply": "fbo_sad"
+        }
+      ]
+    },
+    {
+      "id": "fbo_show",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]No, it's embarrassing. [w:8]...Okay fine. Later.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fbo_sad",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]It's called being organized. Look it up~",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_tell_me",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "You're back! Okay, sit. Tell me everything.",
+        "[face:flirty]Did you fight anything? Was it big? Did you think of me?~"
+      ],
+      "choices": [
+        {
+          "text": "I fought a zombie.",
+          "reply": "ftm_zombie"
+        },
+        {
+          "text": "I thought of you.",
+          "bond": 1,
+          "reply": "ftm_you"
+        },
+        {
+          "text": "Nothing happened.",
+          "reply": "ftm_nothing"
+        }
+      ]
+    },
+    {
+      "id": "ftm_zombie",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Ooh. Did you win? Obviously you won, you're here.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ftm_you",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...I wasn't actually expecting a yes.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ftm_nothing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Liar. You have dirt on your nose.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_dream",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": [
+        "I had a dream about you last night.",
+        "[face:flirty]I'm not telling you what happened in it.",
+        "[w:10]...Okay, there was a cake involved. That's all you get~"
+      ]
+    },
+    {
+      "id": "f_hum",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": [
+        "I keep humming the same song since you were here last.",
+        "[face:blush]It's your fault. You have a very hummable face."
+      ]
+    },
+    {
+      "id": "f_spot",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": [
+        "There you are. I was about to come looking for you.",
+        "*She bumps your shoulder with hers, like that settles it.*"
+      ]
+    },
+    {
+      "id": "f_stay_in",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "kind": "any"
+      },
+      "text": [
+        "Can we just stay in today?",
+        "No monsters, no mining, no heroic nonsense. Just us and too many blankets."
+      ],
+      "choices": [
+        {
+          "text": "Deal.",
+          "bond": 1,
+          "reply": "fsi_deal"
+        },
+        {
+          "text": "One quick adventure?",
+          "reply": "fsi_adventure"
+        }
+      ]
+    },
+    {
+      "id": "fsi_deal",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Best deal I ever made.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "fsi_adventure",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Fine. One. And you carry me home.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_lucky",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 4,
+        "kind": "any"
+      },
+      "text": [
+        "Sometimes I feel like the luckiest girl around.",
+        "[face:flirty]Don't let it go to your head. [w:6]Okay, let it go a little."
+      ]
+    },
+    {
+      "id": "f_follow",
+      "priority": 3,
+      "once": false,
+      "when": {
+        "following": true,
+        "kind": "any"
+      },
+      "text": [
+        "Partner! Are we hunting something, or just walking dramatically?",
+        "[face:happy]Either way, I'm in."
+      ],
+      "choices": [
+        {
+          "text": "Hunting.",
+          "reply": "ffo_hunt"
+        },
+        {
+          "text": "Walking dramatically.",
+          "reply": "ffo_walk"
+        }
+      ]
+    },
+    {
+      "id": "ffo_hunt",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Ooh. Point me at it.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "ffo_walk",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]My favorite kind of walking.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "f_feet",
+      "priority": 3,
+      "once": false,
+      "when": {
+        "following": true,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": [
+        "My feet hurt. You walk SO fast.",
+        "[face:happy]I'm having fun though. Don't tell anyone."
+      ]
+    },
+    {
+      "id": "c_morning",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "time": "morning",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Morning~ You're up early.",
+        "[face:flirty]Did you eat breakfast, or do I have to feed you too?"
+      ]
+    },
+    {
+      "id": "c_evening",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "time": "evening",
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "The sun's going down.",
+        "[face:blush]Stay a little longer? Just till it's gone."
+      ]
+    },
+    {
+      "id": "c_late",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "time": "night",
+        "bond_min": 2,
+        "kind": "any"
+      },
+      "text": [
+        "It's the middle of the night, {nick}.",
+        "[face:tongue]Couldn't sleep, or couldn't stay away?~"
+      ],
+      "choices": [
+        {
+          "text": "Couldn't sleep.",
+          "reply": "cl_sleep"
+        },
+        {
+          "text": "Couldn't stay away.",
+          "bond": 1,
+          "reply": "cl_away"
+        }
+      ]
+    },
+    {
+      "id": "cl_sleep",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Me neither. Stay till we're both tired?",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "cl_away",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]...Good answer. Get in here.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "c_rain",
+      "priority": 6,
+      "once": false,
+      "when": {
+        "rain": true,
+        "kind": "any"
+      },
+      "text": [
+        "You're soaked! Get in here before you catch a cold.",
+        "[face:angry]And don't drip on my floor."
+      ]
+    },
+    {
+      "id": "c_nether",
+      "priority": 8,
+      "once": false,
+      "when": {
+        "dimension": "the_nether",
+        "kind": "any"
+      },
+      "text": [
+        "This place is awful. It's cold, it's loud and everything wants to eat us.",
+        "[face:sad]Why did you bring me here?"
+      ],
+      "choices": [
+        {
+          "text": "For the view.",
+          "reply": "cn_view"
+        },
+        {
+          "text": "We'll leave soon.",
+          "bond": 1,
+          "reply": "cn_soon"
+        }
+      ]
+    },
+    {
+      "id": "cn_view",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:angry]The view is FIRE. Everywhere.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "cn_soon",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Okay. I'm holding you to that.",
+      "when": {
+        "kind": "any"
+      }
+    },
+    {
+      "id": "c_armor",
+      "priority": 4,
+      "once": false,
+      "when": {
+        "wearing": "true",
+        "bond_min": 1,
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": [
+        "Look at you, all suited up.",
+        "[face:flirty]Going somewhere dangerous, or just showing off for me?~"
+      ]
+    },
+    {
+      "id": "out_0",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "talks_min": 5,
+        "kind": "any"
+      },
+      "text": [
+        "You talk a lot for a stranger.",
+        "[face:tongue]Go on, go do stranger things. I'll be here."
+      ]
+    },
+    {
+      "id": "out_1",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "talks_min": 6,
+        "kind": "any"
+      },
+      "text": [
+        "I'm all talked out, {nick}.",
+        "[face:happy]Just stay a bit? You don't have to say anything."
+      ]
+    },
+    {
+      "id": "out_3",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "talks_min": 6,
+        "kind": "any"
+      },
+      "text": [
+        "Okay, I'm out of words.",
+        "[face:flirty]Guess you'll have to find another way to keep me busy~"
+      ]
+    },
+    {
+      "id": "left_0",
+      "priority": 20,
+      "once": false,
+      "when": {
+        "bond_max": 0,
+        "kind": "any"
+      },
+      "text": "...Okay then. Bye, I guess.",
+      "on": "left"
+    },
+    {
+      "id": "left_1",
+      "priority": 20,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "bond_max": 2,
+        "kind": "any"
+      },
+      "text": "Hey! I was talking to you!",
+      "on": "left"
+    },
+    {
+      "id": "left_3",
+      "priority": 20,
+      "once": false,
+      "when": {
+        "bond_min": 3,
+        "kind": "any"
+      },
+      "text": "Rude. I'll finish that thought later, then~",
+      "on": "left"
+    },
+    {
+      "id": "lk_first_known",
+      "priority": 100,
+      "once": true,
+      "when": {
+        "first_meeting": true,
+        "met_original": true,
+        "kind": "lookalike"
+      },
+      "text": [
+        "[face:surprised]Oh! Hi. Wait, don't say it.",
+        "[face:tongue]I know. I look like someone. Everybody tells me."
+      ],
+      "choices": [
+        {
+          "text": "You look just like Jenny.",
+          "reply": "lkf_jenny"
+        },
+        {
+          "text": "I've got a friend who looks just like you.",
+          "bond": 1,
+          "reply": "lkf_friend"
+        },
+        {
+          "text": "Sorry, who are you?",
+          "reply": "lkf_who"
+        }
+      ]
+    },
+    {
+      "id": "lkf_jenny",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:surprised]So she's REAL. [w:6]I thought people made her up to mess with me.",
+      "next": "lkf_end"
+    },
+    {
+      "id": "lkf_friend",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": [
+        "[face:flirty]A friend, huh? Is she as cute as me?",
+        "Don't answer. I can see your face~"
+      ],
+      "next": "lkf_end"
+    },
+    {
+      "id": "lkf_who",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:happy]{name}. Nice to meet you. Not Jenny. Never Jenny.",
+      "next": "lkf_end"
+    },
+    {
+      "id": "lk_first_new",
+      "priority": 99,
+      "once": true,
+      "when": {
+        "first_meeting": true,
+        "met_original": false,
+        "kind": "lookalike"
+      },
+      "text": [
+        "[face:surprised]Oh! A visitor.",
+        "[face:happy]I'm {name}. You look like you've been walking for a long time."
+      ],
+      "choices": [
+        {
+          "text": "I have.",
+          "reply": "lkn_walked"
+        },
+        {
+          "text": "Just exploring.",
+          "reply": "lkn_exploring"
+        }
+      ]
+    },
+    {
+      "id": "lkn_walked",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:happy]Then rest a second. Nobody's chasing you here.",
+      "next": "lkf_end"
+    },
+    {
+      "id": "lkn_exploring",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:flirty]Explore over here more often, then~",
+      "next": "lkf_end"
+    },
+    {
+      "id": "lkf_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": [
+        "Anyway. I'm around. Come say hi sometime, okay?",
+        "*She waves, then pretends she was just fixing her hair.*"
+      ]
+    },
+    {
+      "id": "lk_called_jenny",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "met_original": true,
+        "kind": "lookalike"
+      },
+      "text": [
+        "People in the village keep calling me Jenny.",
+        "[face:angry]I'm starting to answer to it. That's a problem."
+      ],
+      "choices": [
+        {
+          "text": "I could introduce you two.",
+          "set": {
+            "wants_meet": 1
+          },
+          "reply": "lkc_meet"
+        },
+        {
+          "text": "You're nothing like her.",
+          "bond": 1,
+          "reply": "lkc_nothing"
+        }
+      ]
+    },
+    {
+      "id": "lkc_meet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:surprised]Would you? [w:6]Okay, no. Maybe. I'll think about it."
+    },
+    {
+      "id": "lkc_nothing",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:blush]...That's the nicest thing anyone's said to me all week."
+    },
+    {
+      "id": "lk_near_original",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "near_original": true,
+        "kind": "lookalike"
+      },
+      "text": [
+        "So THAT'S Jenny.",
+        "[face:tongue]Her hair's messier than mine. Just saying~"
+      ]
+    },
+    {
+      "id": "lk_jealous",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "original_bond_min": 3,
+        "bond_min": 1,
+        "kind": "lookalike"
+      },
+      "text": [
+        "You know Jenny pretty well, huh?",
+        "[face:sad]Must be nice. Being the one people come back for."
+      ],
+      "choices": [
+        {
+          "text": "I come back for you too.",
+          "bond": 2,
+          "reply": "lkj_too"
+        },
+        {
+          "text": "She's special.",
+          "reply": "lkj_special"
+        }
+      ]
+    },
+    {
+      "id": "lkj_too",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:blush]...Okay. I'll take that."
+    },
+    {
+      "id": "lkj_special",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:happy]Yeah. [w:6]Yeah, she probably is."
+    },
+    {
+      "id": "lk_pumpkin",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "lookalike"
+      },
+      "text": [
+        "I tried to grow pumpkins this year.",
+        "I got one. It's very small. [w:6]I love it so much."
+      ]
+    },
+    {
+      "id": "lk_chickens",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "kind": "lookalike"
+      },
+      "text": [
+        "Do you think it's weird to talk to chickens?",
+        "[face:tongue]Asking for a friend. The friend is me."
+      ],
+      "choices": [
+        {
+          "text": "Totally normal.",
+          "reply": "lkch_normal"
+        },
+        {
+          "text": "A little weird.",
+          "reply": "lkch_weird"
+        }
+      ]
+    },
+    {
+      "id": "lkch_normal",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:happy]Thank you. They're very good listeners."
+    },
+    {
+      "id": "lkch_weird",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "lookalike"
+      },
+      "text": "[face:angry]The chickens will remember that."
+    },
+    {
+      "id": "lk_list",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2,
+        "kind": "lookalike"
+      },
+      "text": [
+        "I keep a list of places I want to see.",
+        "[face:flirty]You're on it. You're not a place. But you're on it~"
+      ]
+    },
+    {
+      "id": "a_lk_twin",
+      "priority": 40,
+      "once": false,
+      "when": {
+        "near_original": true,
+        "chance": 0.5,
+        "kind": "lookalike"
+      },
+      "text": "She keeps staring at me. I keep staring back. It's a whole thing now.",
+      "ambient": true
+    },
+    {
+      "id": "orig_near_lookalike",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "near_lookalike": true
+      },
+      "text": "[face:angry]Okay. Who is SHE, and why does she have my face?",
+      "choices": [
+        {
+          "text": "Your twin?",
+          "reply": "onl_twin"
+        },
+        {
+          "text": "She's nice.",
+          "inc": "compared_lookalike",
+          "reply": "onl_nice"
+        },
+        {
+          "text": "I hadn't noticed.",
+          "reply": "onl_noticed"
+        }
+      ]
+    },
+    {
+      "id": "onl_twin",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "I don't HAVE a twin! [w:8]...I don't think I have a twin."
+    },
+    {
+      "id": "onl_nice",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Nicer than me? Careful, {nick}~"
+    },
+    {
+      "id": "onl_noticed",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Liar. You totally noticed."
+    },
+    {
+      "id": "orig_heard_lookalike",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "met_lookalike": true
+      },
+      "text": [
+        "Someone in the village swore they saw me by the river yesterday.",
+        "[face:surprised]I wasn't by the river. I don't even LIKE the river."
+      ],
+      "choices": [
+        {
+          "text": "I met someone who looks like you.",
+          "set": {
+            "told_lookalike": 1
+          },
+          "reply": "ohl_met"
+        },
+        {
+          "text": "Weird.",
+          "reply": "ohl_weird"
+        }
+      ]
+    },
+    {
+      "id": "ohl_met",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...Huh.",
+        "[w:6]Is she prettier? No. Don't answer that."
+      ]
+    },
+    {
+      "id": "ohl_weird",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Right? Either I'm sleepwalking or there's two of me. Both are bad."
+    },
+    {
+      "id": "orig_lookalike_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "told_lookalike": 1
+        },
+        "days_since": {
+          "orig_heard_lookalike": 3
+        }
+      },
+      "text": [
+        "I went to see her. The other me.",
+        "[face:happy]She's nice. Her pumpkins are tiny.",
+        "[face:flirty][w:6]I'm still the original, though~"
+      ]
+    },
+    {
+      "id": "a_twin",
+      "priority": 40,
+      "once": false,
+      "when": {
+        "near_lookalike": true,
+        "chance": 0.5
+      },
+      "text": "Is it just me, or is she copying my outfit?",
+      "ambient": true
+    },
+    {
+      "id": "dt_hello",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "kind": "daughter"
+      },
+      "text": "[face:happy]Hi! Mom says I got my stubborn side from you.",
+      "choices": [
+        {
+          "text": "She's not wrong.",
+          "reply": "dth_wrong"
+        },
+        {
+          "text": "Where'd you get the rest?",
+          "reply": "dth_rest"
+        }
+      ]
+    },
+    {
+      "id": "dth_wrong",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "daughter"
+      },
+      "text": "[face:tongue]Hey!"
+    },
+    {
+      "id": "dth_rest",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "daughter"
+      },
+      "text": "[face:happy]The rest is all me."
+    },
+    {
+      "id": "dt_explore",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "kind": "daughter"
+      },
+      "text": [
+        "Can we go exploring later?",
+        "I'll bring my own sword this time. A small one."
+      ]
+    },
+    {
+      "id": "dt_mom",
+      "priority": 5,
+      "once": false,
+      "when": {
+        "kind": "daughter"
+      },
+      "text": [
+        "Mom's been humming all day.",
+        "[face:happy]I think she likes having you around."
+      ]
+    },
+    {
+      "id": "dt_out",
+      "priority": 22,
+      "once": false,
+      "when": {
+        "talks_min": 5,
+        "kind": "daughter"
+      },
+      "text": [
+        "You're nice to talk to.",
+        "[face:tongue]Okay, I'm going to go bother the chickens now."
+      ]
+    },
+    {
+      "id": "st_book",
+      "priority": 70,
+      "once": true,
+      "when": {
+        "said": "first_meeting"
+      },
+      "text": [
+        "[face:happy]Oh, wait. Before you wander off again.",
+        "*She digs through a drawer, then a second drawer, then under the bed.*",
+        "[face:tongue]Found it! My little black book.",
+        "Everyone I've ever met is in here. Names, houses, who owes me a stick.",
+        "[face:blush]Take it. You'll meet more people than I ever will. Write them in."
+      ],
+      "choices": [
+        {
+          "text": "A black book? Scandalous.",
+          "reply": "stb_scandal"
+        },
+        {
+          "text": "Thank you. I'll keep it safe.",
+          "bond": 1,
+          "reply": "stb_thanks"
+        },
+        {
+          "text": "Why give it to me?",
+          "reply": "stb_why"
+        }
+      ]
+    },
+    {
+      "id": "stb_scandal",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]It's black because it was the only color the trader had. [w:6]...Mostly~",
+      "next": "stb_end"
+    },
+    {
+      "id": "stb_thanks",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]You'd better. Half of it is my handwriting at three in the morning.",
+      "next": "stb_end"
+    },
+    {
+      "id": "stb_why",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Because I never go anywhere.",
+        "[w:8]Somebody should."
+      ],
+      "next": "stb_end"
+    },
+    {
+      "id": "stb_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]The pages in the back are empty. Those are for the people you find.",
+        "*She taps the cover twice, like she's wishing it luck.*"
+      ],
+      "set": {
+        "gave_book": 1
+      },
+      "story": "jenny_book"
+    },
+    {
+      "id": "st_ellie",
+      "priority": 59,
+      "once": false,
+      "when": {
+        "bond_min": 1,
+        "said": "st_book",
+        "quest": {
+          "goonercraft:jenny_ellie": "none"
+        },
+        "days_since": {
+          "st_ellie": 1
+        }
+      },
+      "text": [
+        "You know who you should meet? Ellie.",
+        "She lives up north, where the spruce trees get tall and dark. Big house, bigger stove, candles in every window. It's always snowing up there.",
+        "[face:flirty]She's tall. Really tall. Dresses like she's off to a funeral every day and has the softest heart in the north. She'll call you honey and feed you soup until you can't move."
+      ],
+      "choices": [
+        {
+          "text": "I'll go say hi.",
+          "quest": "goonercraft:jenny_ellie=active",
+          "bond": 1,
+          "reply": "ste_yes"
+        },
+        {
+          "text": "Are you trying to get rid of me?",
+          "quest": "goonercraft:jenny_ellie=active",
+          "reply": "ste_rid"
+        },
+        {
+          "text": "Maybe later.",
+          "reply": "ste_later"
+        }
+      ]
+    },
+    {
+      "id": "ste_yes",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Tell her Jenny says hi. And that I still have her pie dish.",
+        "[face:tongue]Actually, don't tell her that part."
+      ]
+    },
+    {
+      "id": "ste_rid",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Never. I'm sending you out so you come back with stories.",
+        "[face:happy]Go north until the grass turns to snow. Look for chimney smoke. She never lets her stove go out."
+      ]
+    },
+    {
+      "id": "ste_later",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Okay. She's not going anywhere. Nobody up there ever does."
+    },
+    {
+      "id": "st_ellie_done",
+      "priority": 80,
+      "once": false,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_ellie": "found"
+        }
+      },
+      "text": [
+        "[face:surprised]You found her? You actually went all the way up there?",
+        "Is she okay? Is she still wearing that enormous scarf?",
+        "[face:happy]...She said hi back? [w:6]Good. That's good."
+      ],
+      "choices": [
+        {
+          "text": "She misses you.",
+          "bond": 12,
+          "quest": "goonercraft:jenny_ellie=done",
+          "reply": "ste_miss"
+        },
+        {
+          "text": "She fed me three bowls of soup.",
+          "bond": 12,
+          "quest": "goonercraft:jenny_ellie=done",
+          "reply": "ste_soup"
+        }
+      ]
+    },
+    {
+      "id": "ste_miss",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Stop it. I'm not crying, the house is dusty.",
+        "[face:happy]Write her in the book, okay? Right under me."
+      ]
+    },
+    {
+      "id": "ste_soup",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Only three? She likes you less than I thought~"
+    },
+    {
+      "id": "q_jenny_ellie",
+      "once": false,
+      "priority": 10,
+      "when": {
+        "quest": {
+          "goonercraft:jenny_ellie": "active"
+        },
+        "days_since": {
+          "q_jenny_ellie": 1
+        }
+      },
+      "text": "Ellie, {player}. North, where it snows. Follow the chimney smoke.",
+      "face": "happy"
+    },
+    {
+      "id": "st_ellie_msg",
+      "priority": 81,
+      "once": true,
+      "when": {
+        "quest": {
+          "goonercraft:ellie_jenny": "active"
+        }
+      },
+      "text": [
+        "[face:surprised]Ellie sent you? With a message? For ME?",
+        "*You tell her. She listens with both hands over her mouth.*",
+        "[face:happy]She wants me to visit when the snow melts. [w:8]It never melts up there, you know.",
+        "[face:blush]...Tell her yes anyway."
+      ],
+      "quest": "goonercraft:ellie_jenny=told",
+      "bond": 3
+    },
+    {
+      "id": "st_luna",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "said": "st_ellie"
+      },
+      "text": [
+        "Have you been to the sea yet? There's a girl out there, Luna. She lives right on the water.",
+        "[face:angry]She fishes all day. She has NEVER lost to a fish. I hate her a little.",
+        "[face:happy]Follow any river down and you'll smell the salt. Bring her something to eat and she'll tell you sailor stories."
+      ],
+      "story": "told_luna"
+    },
+    {
+      "id": "st_allie",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "st_luna"
+      },
+      "text": [
+        "Okay, this one's going to sound made up.",
+        "There's a girl who lives in a lamp. Allie. A real lamp, brass and everything.",
+        "Traders say it turns up in the old temples out in the desert, down in the treasure rooms under the sand.",
+        "[face:flirty]Rub the lamp and she grants wishes. Rub it the wrong way and, well. [w:6]Probably also wishes~"
+      ],
+      "choices": [
+        {
+          "text": "A genie? Really?",
+          "reply": "sta_real"
+        },
+        {
+          "text": "I'll go find her.",
+          "bond": 1,
+          "reply": "sta_go"
+        }
+      ],
+      "story": "told_allie"
+    },
+    {
+      "id": "sta_real",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Don't call her that to her face. She'll turn you into a cactus. Or she'll want to."
+    },
+    {
+      "id": "sta_go",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Bring water. Lots of water.",
+        "[face:sad]And don't step on anything that clicks. Those temples don't like visitors."
+      ]
+    },
+    {
+      "id": "st_portal",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "said": "st_book"
+      },
+      "text": [
+        "Can I tell you a secret? A real one, not a Biscuit one.",
+        "When I was a girl I found a ring of black stone out in the plains. Taller than a door. Cold, even in summer.",
+        "[face:sad]I knocked on it. I tried flint. I tried yelling at it. [w:8]Nothing.",
+        "Dad said it was a door that forgot where it goes."
+      ],
+      "choices": [
+        {
+          "text": "Can you show me?",
+          "reply": "stp_show"
+        },
+        {
+          "text": "A door to where?",
+          "reply": "stp_where"
+        },
+        {
+          "text": "...",
+          "reply": "stp_quiet"
+        }
+      ],
+      "story": "heard_portal"
+    },
+    {
+      "id": "stp_show",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]It's still out there somewhere, half sunk in the grass.",
+        "[face:tongue]If you find it, say hi. It never answers me."
+      ]
+    },
+    {
+      "id": "stp_where",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Nobody knows. Grandma had a story about it. [w:6]Ask me another day, it's a long one."
+    },
+    {
+      "id": "stp_quiet",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Yeah. I used to just sit next to it, too. It felt like waiting for someone."
+    },
+    {
+      "id": "st_tale",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "st_portal"
+      },
+      "text": [
+        "You want Grandma's story? Okay. Get comfy.",
+        "[face:happy]Once the worlds were warm. Not summer warm. Warm like when someone saves you a seat.",
+        "There were three of them. Ours, a red one full of fire, and one at the very edge, under a black sky.",
+        "[face:sad]At the edge lived a dragon queen. Everyone was scared of her, so nobody ever visited.",
+        "[w:8]And one day she took all the warmth for herself, and shut every door behind her.",
+        "*She pulls her knees up and hugs them.*",
+        "Grandma said that's why the old portal is cold. And why the winters bite harder than they should."
+      ],
+      "choices": [
+        {
+          "text": "That's a sad story.",
+          "reply": "stt_sad"
+        },
+        {
+          "text": "Do you believe it?",
+          "reply": "stt_believe"
+        },
+        {
+          "text": "Poor queen.",
+          "bond": 2,
+          "set": {
+            "pity_queen": 1
+          },
+          "reply": "stt_poor"
+        }
+      ],
+      "story": "heard_tale"
+    },
+    {
+      "id": "stt_sad",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:sad]Grandma's stories always were. She said the happy ones were the made up ones."
+    },
+    {
+      "id": "stt_believe",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]When I was little? Every word.",
+        "[w:8]Now? [w:6]I still check on the portal sometimes. Just in case."
+      ]
+    },
+    {
+      "id": "stt_poor",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]Huh. Nobody ever says that.",
+        "[face:happy]...I always thought so too. All alone up there with everybody's warmth and nobody to share it with."
+      ]
+    },
+    {
+      "id": "st_spark",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3,
+        "said": "st_tale"
+      },
+      "text": [
+        "I keep thinking about the end of Grandma's story.",
+        "She always finished it the same way. We still carry a spark of it. Every one of us. Right here.",
+        "*She taps her chest, just under her collarbone.*",
+        "[face:sad]I never knew what that meant. A spark of what? How do you give somebody a spark?",
+        "[face:happy]Allie might know. If anyone knows old things, it's someone who lives in a lamp."
+      ],
+      "choices": [
+        {
+          "text": "Maybe I'll ask her.",
+          "reply": "sts_ask"
+        },
+        {
+          "text": "I think I know what it means.",
+          "bond": 2,
+          "reply": "sts_know"
+        }
+      ]
+    },
+    {
+      "id": "sts_ask",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Ask nicely. People who live in lamps are touchy about being called genies."
+    },
+    {
+      "id": "sts_know",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]Oh yeah?",
+        "[w:8]...Don't tell me. I think I want to find out on my own."
+      ]
+    },
+    {
+      "id": "st_heart",
+      "priority": 73,
+      "once": true,
+      "when": {
+        "bond_min": 4,
+        "said": "gate_devoted"
+      },
+      "text": [
+        "[face:blush]Remember Grandma's story? The spark we all carry?",
+        "[w:8]I think I finally know what she meant.",
+        "*She takes your hand and presses it flat against her chest. Something under your palm is warm. Warmer than she is.*",
+        "We still carry a spark of it. [w:10]Here. Take mine.",
+        "*When she lets go, there's a small glowing ember in your hand, beating slowly, like a heart.*",
+        "[face:happy]Don't lose it. I don't think I get another first one."
+      ],
+      "choices": [
+        {
+          "text": "I'll carry it everywhere.",
+          "bond": 3,
+          "reply": "sth_carry"
+        },
+        {
+          "text": "It's warm. Like you.",
+          "bond": 3,
+          "reply": "sth_warm"
+        }
+      ],
+      "story": "jenny_heart"
+    },
+    {
+      "id": "sth_carry",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]Good. Then part of me gets to see everything you see."
+    },
+    {
+      "id": "sth_warm",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:tongue]Smooth. [w:6]...Okay, that one actually got me."
+    },
+    {
+      "id": "st_heart_seen",
+      "priority": 47,
+      "once": true,
+      "when": {
+        "holding": "lewd_heart"
+      },
+      "text": [
+        "[face:surprised]Is that... what I think it is?",
+        "It's warm from all the way over here. [w:6]Somebody really trusts you, {player}."
+      ]
+    },
+    {
+      "id": "a_heart",
+      "ambient": true,
+      "once": false,
+      "priority": 44,
+      "when": {
+        "holding": "lewd_heart",
+        "chance": 0.4
+      },
+      "text": "That glow in your hand... is that somebody's spark?"
+    },
+    {
+      "id": "st_hearts_more",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "said": "st_heart",
+        "not_story": "seal_broken"
+      },
+      "text": [
+        "I keep thinking about the cold portal.",
+        "If one spark is this warm... [w:8]what would a few of them do, all together?",
+        "[face:happy]Ask Allie. I'm only guessing. But I'm a really good guesser."
+      ]
+    },
+    {
+      "id": "st_lighter",
+      "priority": 85,
+      "once": true,
+      "when": {
+        "has": "goonercraft:lewd_lighter",
+        "not_story": "seal_broken"
+      },
+      "text": [
+        "[face:surprised]What is THAT? It's humming.",
+        "*She leans close to the striker in your hand. Little glows flicker inside it, five of them.*",
+        "[face:sad]I can feel mine in there. [w:8]And others. Ellie's, I think. Cold hands, warm heart, that's her.",
+        "[face:happy]Go, {player}. Go light the door that forgot where it goes."
+      ]
+    },
+    {
+      "id": "a_flint",
+      "ambient": true,
+      "once": false,
+      "priority": 38,
+      "when": {
+        "holding": "flint_and_steel",
+        "chance": 0.4
+      },
+      "text": "Lighting something? Plain fire won't wake those black stone doors. Grandma said they need something warmer than flint."
+    },
+    {
+      "id": "a_obsidian",
+      "ambient": true,
+      "once": false,
+      "priority": 36,
+      "when": {
+        "holding": "obsidian",
+        "chance": 0.4
+      },
+      "text": "Black stone... like the old ring out in the plains. Is it cold too, even in the sun?"
+    },
+    {
+      "id": "st_seal",
+      "priority": 90,
+      "once": true,
+      "when": {
+        "story": "seal_broken"
+      },
+      "text": [
+        "[face:surprised]{player}! Last night, around midnight...",
+        "Something in my chest just went warm. Like someone opened a window in winter, but the other way around.",
+        "[w:8]...You lit one. Didn't you. One of the black stone doors.",
+        "[face:happy]You lit it?! You actually lit it?!",
+        "Grandma, you old liar. [w:6]It was all true."
+      ],
+      "choices": [
+        {
+          "text": "With your spark in it.",
+          "bond": 3,
+          "reply": "stse_spark"
+        },
+        {
+          "text": "I'm going through.",
+          "reply": "stse_go"
+        }
+      ]
+    },
+    {
+      "id": "stse_spark",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]With my... oh. [w:8]Oh, that's why it felt like that.",
+        "So part of me went first. Good. Then I'm with you over there."
+      ],
+      "next": "stse_end"
+    },
+    {
+      "id": "stse_go",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:sad]Of course you are. [w:6]Of course.",
+        "[face:angry]Then you come BACK. That's the deal. Doors work both ways."
+      ],
+      "next": "stse_end"
+    },
+    {
+      "id": "stse_end",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:happy]Grandma said the red world was all fire, and that someone sits on a throne over there, keeping the way shut.",
+        "Be careful of her. [w:6]And bring me a souvenir. Not a fire one."
+      ]
+    },
+    {
+      "id": "a_seal",
+      "ambient": true,
+      "once": false,
+      "priority": 7,
+      "when": {
+        "story": "seal_broken",
+        "not_story": "amalyth_bound",
+        "chance": 0.25
+      },
+      "text": "Every night I look for that purple glow. Come back safe, okay?"
+    },
+    {
+      "id": "st_nether",
+      "priority": 9,
+      "once": true,
+      "when": {
+        "dimension": "the_nether",
+        "story": "seal_broken"
+      },
+      "text": [
+        "So this is the red world from Grandma's story.",
+        "[face:sad]It doesn't feel warm. It feels like a stove nobody's cooking on."
+      ]
+    },
+    {
+      "id": "st_galath",
+      "priority": 89,
+      "once": true,
+      "when": {
+        "story": "galath_bound"
+      },
+      "text": [
+        "You're back! You smell like smoke and... perfume?",
+        "[face:angry]Whose perfume, {player}.",
+        "*You explain. Horns, wings, a fight, a little horn on a cord. She listens with her arms crossed.*",
+        "[face:surprised]You beat the warden of the fire world, and now she's... yours? In a horn?",
+        "[face:tongue]Okay. Okay. I'm still the first one. Write that in the book."
+      ]
+    },
+    {
+      "id": "st_eyes",
+      "priority": 88,
+      "once": true,
+      "when": {
+        "story": "eyes_awakened"
+      },
+      "text": [
+        "Let me see one of those eyes.",
+        "*She holds it up to the light. It looks back at her. She nearly drops it.*",
+        "[face:surprised]It MOVED. It looked at me!",
+        "[face:sad]So they work now. They'll show you the way to the edge of the world. To her."
+      ],
+      "next": [
+        "stey_pity",
+        "stey_plain"
+      ]
+    },
+    {
+      "id": "stey_pity",
+      "reply_only": true,
+      "priority": 1,
+      "once": false,
+      "text": [
+        "[face:sad]Remember what you said? Poor queen.",
+        "[w:8]If she's really just lonely... be kind to her, okay? After you win."
+      ],
+      "when": {
+        "flag": {
+          "pity_queen": 1
+        }
+      },
+      "choices": [
+        {
+          "text": "I'll come back.",
+          "bond": 2,
+          "reply": "stey_back"
+        },
+        {
+          "text": "Want to come with me?",
+          "reply": "stey_come"
+        }
+      ]
+    },
+    {
+      "id": "stey_plain",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[w:10]Grandma said nobody ever visited the dragon queen.",
+        "[face:happy]I guess you'll be the first."
+      ],
+      "choices": [
+        {
+          "text": "I'll come back.",
+          "bond": 2,
+          "reply": "stey_back"
+        },
+        {
+          "text": "Want to come with me?",
+          "reply": "stey_come"
+        }
+      ]
+    },
+    {
+      "id": "stey_back",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]You'd better. I'm keeping your side of the bed warm. That's my job now."
+    },
+    {
+      "id": "stey_come",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]To the END of the WORLD? [w:6]With the scary queen?",
+        "[face:tongue]...Ask me again when I'm braver. Or when you're back."
+      ]
+    },
+    {
+      "id": "st_end",
+      "priority": 95,
+      "once": true,
+      "when": {
+        "story": "amalyth_bound"
+      },
+      "text": [
+        "[face:surprised]{player}...",
+        "Did you feel that? This morning, the wind came from the wrong direction. It was WARM.",
+        "Biscuit came home and just lay in the sun. He never does that.",
+        "[face:sad][w:10]It's over, isn't it? The queen...",
+        "*You tell her. The fight at the edge of the world, and the queen who couldn't understand why anyone would come all that way.*",
+        "[face:happy]Grandma's story never had this part. The part where somebody visits.",
+        "[face:blush][w:8]...Bring her by sometime. I'll bake. [w:6]Badly. But I'll bake."
+      ],
+      "choices": [
+        {
+          "text": "You'd really invite her?",
+          "reply": "sten_invite"
+        },
+        {
+          "text": "I'm home now.",
+          "bond": 5,
+          "reply": "sten_home"
+        }
+      ]
+    },
+    {
+      "id": "sten_invite",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]Everybody deserves somebody's bad cake.",
+        "[face:happy]That's the whole lesson, isn't it? Nobody should have to steal warmth. You just knock."
+      ]
+    },
+    {
+      "id": "sten_home",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]...Yeah. [w:10]You are.",
+        "*She leans into you, and for once she doesn't say anything clever at all.*"
+      ]
+    },
+    {
+      "id": "a_warm",
+      "ambient": true,
+      "once": false,
+      "priority": 6,
+      "when": {
+        "story": "amalyth_bound",
+        "chance": 0.3
+      },
+      "text": "Can you feel it? The whole world's warmer. Even my roof stopped complaining~"
+    },
+    {
+      "id": "st_near_ellie",
+      "priority": 46,
+      "once": true,
+      "when": {
+        "girl_nearby": "ellie"
+      },
+      "text": [
+        "[face:surprised]Ellie?! You came down from the snow!",
+        "[face:happy]Look at you, you're so TALL. Were you always this tall? Don't answer, come here."
+      ]
+    },
+    {
+      "id": "a_bow",
+      "ambient": true,
+      "once": false,
+      "priority": 40,
+      "when": {
+        "holding": "bow",
+        "chance": 0.5,
+        "kind": "any"
+      },
+      "text": "Elbow up! Higher. Dad would cry if he saw that grip~"
+    },
+    {
+      "id": "a_cake",
+      "ambient": true,
+      "once": false,
+      "priority": 46,
+      "when": {
+        "holding": "cake",
+        "kind": "any"
+      },
+      "text": "Is that cake? Is that MY cake?~"
+    },
+    {
+      "id": "about_grandma",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1
+      },
+      "choices": [
+        {
+          "text": "Did you ever catch her?",
+          "reply": "agr_catch"
+        },
+        {
+          "text": "Teach me to cheat?",
+          "bond": 1,
+          "set": {
+            "cards": 1
+          },
+          "reply": "agr_teach"
+        }
+      ],
+      "text": [
+        "Grandma used to live here with me. Well. I lived here with Grandma. It was her chair first.",
+        "She smoked a pipe, told stories to anyone who sat still long enough, and cheated at cards. Every single game.",
+        "[face:tongue]She said if you're not cheating at cards, you're not paying attention~"
+      ]
+    },
+    {
+      "id": "agr_catch",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]Once! She said, good, now you're paying attention. Then she just cheated better."
+    },
+    {
+      "id": "agr_teach",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:flirty]Oh, I'll teach you. Bring a deck and something you don't mind losing~"
+    },
+    {
+      "id": "cards_callback",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "flag": {
+          "cards": 1
+        },
+        "days_since": {
+          "about_grandma": 3
+        }
+      },
+      "text": [
+        "I found Grandma's old deck! It's missing two queens.",
+        "[face:tongue]They were up her sleeve. Ready for your first lesson?~"
+      ]
+    },
+    {
+      "id": "f_rematch",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "I shot an apple off the fence post today. From the porch!",
+        "[face:happy]Dad cried when I beat him, you know. The summer he left. He said it was dust in his eyes~"
+      ]
+    },
+    {
+      "id": "f_cards",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 1
+      },
+      "text": [
+        "I played cards with Biscuit last night.",
+        "[face:angry]He knocked the whole deck off the table when he started losing. Grandma raised him well."
+      ]
+    },
+    {
+      "id": "about_mom",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_family"
+      },
+      "choices": [
+        {
+          "text": "Then write that.",
+          "bond": 2,
+          "set": {
+            "write_mom": 1
+          },
+          "reply": "amo_write"
+        },
+        {
+          "text": "Do you want to go to the city?",
+          "reply": "amo_city"
+        }
+      ],
+      "text": [
+        "Remember Mom? The potion lady with the purple dog?",
+        "When Dad didn't come back from the city, she went to fetch him. Took the dog, a bag of potions and her good hat.",
+        "[face:sad]She found him. And they both stayed. The city has proper roofs, she wrote. You'd love it.",
+        "She still writes, every midwinter. Every year the letter is a little shorter.",
+        "[w:8]I haven't written back in four years. I don't know what to say that isn't come home."
+      ]
+    },
+    {
+      "id": "amo_write",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised]...Just like that?",
+        "[face:blush][w:8]Maybe. Maybe I will. Don't watch me while I think about it."
+      ]
+    },
+    {
+      "id": "amo_city",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:tongue]And leave Biscuit? And my leaky roof?",
+        "[face:sad][w:6]...Somebody has to be here, in case anyone comes back."
+      ]
+    },
+    {
+      "id": "about_stayed",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 2,
+        "said": "about_mom"
+      },
+      "text": [
+        "You're wondering why I didn't go with Mom. Everybody does.",
+        "Grandma got sick that winter. Her chest. Coughing all night.",
+        "Somebody had to make her tea and read her stories back to her for once. I was sixteen.",
+        "[face:sad]She lasted two more summers. She told me the dragon story every single night, right up to the last one.",
+        "[face:happy]The week after the funeral, a scruffy cat walked in, sat down in her chair and refused to move.",
+        "[face:tongue]That's Biscuit. I'm pretty sure Grandma sent him to keep me company. He's terrible at it. I love him."
+      ]
+    },
+    {
+      "id": "f_garden_plan",
+      "priority": 0,
+      "once": false,
+      "when": {
+        "bond_min": 2
+      },
+      "text": [
+        "I drew a garden plan. On paper. It has a section labeled arguing space.",
+        "[face:tongue]That's where you stand while I explain why the carrots go on the left~"
+      ]
+    },
+    {
+      "id": "about_notches",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3,
+        "said": "about_first"
+      },
+      "choices": [
+        {
+          "text": "*Take out a knife and cut today's notch.*",
+          "bond": 3,
+          "reply": "ano_cut"
+        },
+        {
+          "text": "I'll fill the whole door.",
+          "bond": 2,
+          "reply": "ano_fill"
+        }
+      ],
+      "text": [
+        "Come here a second. Look at the door frame. The inside, by the hinge.",
+        "*Low on the wood there are small notches. Two old ones, gone grey. Then a long row of new ones.*",
+        "I started that when I was little. A notch for every time somebody who left came back the next day.",
+        "[face:sad]The two old ones are both Biscuit.",
+        "[w:10]The rest are you. [w:8]I ran out of room once. I started a second row.",
+        "[face:blush]Don't say anything. I just wanted somebody to see it."
+      ]
+    },
+    {
+      "id": "ano_cut",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:surprised][w:10]...",
+        "[face:blush]That's cheating. [w:8]Grandma would have loved you."
+      ]
+    },
+    {
+      "id": "ano_fill",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:blush]It's a big door. [w:6]...Good."
+    },
+    {
+      "id": "about_laugh",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 3,
+        "said": "about_stayed"
+      },
+      "text": [
+        "Grandma had one more saying. Laugh first.",
+        "If you're laughing, nobody can tell you're scared. If you tease them first, they can't hurt you first.",
+        "[face:sad]I've been laughing first my whole life, {player}.",
+        "[w:8]With you I keep forgetting to. [face:blush]It's a little terrifying. In a good way. I think."
+      ]
+    },
+    {
+      "id": "about_letter",
+      "priority": 13,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "said": "about_mom"
+      },
+      "choices": [
+        {
+          "text": "What did you say about me?",
+          "reply": "ale_what"
+        },
+        {
+          "text": "Maybe she'll visit.",
+          "bond": 2,
+          "reply": "ale_visit"
+        }
+      ],
+      "text": [
+        "I did it. I wrote to Mom.",
+        "[face:happy]Four whole pages. Biscuit sat on the third one, so it has a paw print. That's his signature.",
+        "I told her about the garden, and the fish that keeps winning, and the book I gave away.",
+        "[face:blush]And I told her about you. That someone comes back now. Every day.",
+        "[face:tongue]I also said you were tall. Don't make me a liar, stand up straight~"
+      ]
+    },
+    {
+      "id": "ale_what",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": [
+        "[face:blush]That's between me and Mom.",
+        "[w:8]...Okay, I said you're the best thing that ever knocked on my door. Happy?"
+      ]
+    },
+    {
+      "id": "ale_visit",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "text": "[face:happy]She'd better. I'll show her the garden. And the door frame. Mostly the door frame."
+    },
+    {
+      "id": "letter_reply",
+      "priority": 14,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 4,
+        "days_since": {
+          "about_letter": 5
+        }
+      },
+      "text": [
+        "Mom wrote back! Already! She must have put a potion on the mail.",
+        "[face:happy]She wants to meet you. And Dad says he wants his rematch. With the bow.",
+        "[face:blush]She said the letter sounded like me again. Like before. [w:8]I didn't know I'd stopped sounding like me."
+      ]
+    },
+    {
+      "id": "near_luna",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "luna"
+      },
+      "text": [
+        "[face:angry]YOU. The girl who has never lost to a fish.",
+        "[face:tongue]Teach me your ways. Or at least tell them to go easy on me~"
+      ]
+    },
+    {
+      "id": "near_allie",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "allie"
+      },
+      "text": [
+        "Allie! Out of the lamp! Did you get all the sand out?",
+        "[face:flirty]Could you turn Biscuit purple? Just for a month. It's a family tradition~"
+      ]
+    },
+    {
+      "id": "near_bia",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "bia"
+      },
+      "text": [
+        "Bia! Hi! Oh, you're so fluffy, can I just... no. Right. Talk first. Hi! How was your day?",
+        "[face:tongue]See? I can listen. Sometimes~"
+      ]
+    },
+    {
+      "id": "near_kobold",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "kobold"
+      },
+      "text": "[face:happy]A kobold! Do you really dig all day? Could you dig me a cellar? I'll pay in cake. Bad cake, but cake~"
+    },
+    {
+      "id": "near_blaze",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "blaze_girl"
+      },
+      "text": [
+        "[face:surprised]You're ON FIRE! Wait, that's normal for you?",
+        "[face:tongue]Okay. Okay. Just stay off my roof, please, it has enough problems."
+      ]
+    },
+    {
+      "id": "near_galath",
+      "priority": 45,
+      "once": true,
+      "when": {
+        "girl_nearby": "galath"
+      },
+      "text": [
+        "[face:angry]So YOU'RE the perfume.",
+        "[face:tongue]Fine. You're pretty. I'm still the first one, it's written in the book~"
+      ]
+    },
+    {
+      "id": "about_amber",
+      "priority": 12,
+      "once": true,
+      "fresh": true,
+      "when": {
+        "bond_min": 1,
+        "kind": "any"
+      },
+      "text": [
+        "Oh! Page forty one of my book. Amber. Orange hair, daisy behind her ear, freckles everywhere~",
+        "She lives in a little cottage in the autumn woods, the ones where the leaves are always falling. [w:6]Came down once to trade rabbit hides for carrots and shot a creeper off my roof on her way out.",
+        "[face:happy]If you see arrows flying out of the red trees, that's her. Help her with the mobs and she'll like you right away.",
+        "[face:blush]...Don't like her more than me, though. Hehe~"
+      ],
+      "choices": [
+        {
+          "text": "I'll go say hi.",
+          "bond": 1,
+          "reply": "aam_go"
+        },
+        {
+          "text": "Jealous already?",
+          "reply": "aam_jealous"
+        }
+      ]
+    },
+    {
+      "id": "aam_go",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "Bring carrots. Trust me~"
+    },
+    {
+      "id": "aam_jealous",
+      "reply_only": true,
+      "priority": 0,
+      "once": false,
+      "when": {
+        "kind": "any"
+      },
+      "text": "[face:blush]Me? Pfft. [w:6]...A little. Come back after, okay?"
+    }
+  ]
+}

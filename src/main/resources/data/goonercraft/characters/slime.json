@@ -1,0 +1,11 @@
+{
+  "name": "Slime",
+  "animation_group": "slime",
+  "index": {"order": 10, 
+    "description": "character.slime.description",
+    "location": "character.slime.location",
+    "chapter": 1
+  },
+  "babies": true,
+  "fertility": 0.3
+}

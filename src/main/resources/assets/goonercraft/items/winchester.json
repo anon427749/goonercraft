@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "goonercraft:item/winchester",
+    "model": {
+      "type": "geckolib:geckolib"
+    }
+  }
+}
