@@ -29,7 +29,8 @@
         1.972,
         0.395
       ]
-    ]
+    ],
+    "gz": "allie.bin.gz"
   },
   "amalyth": {
     "bin": "amalyth.bin",
@@ -45,8 +46,8 @@
       {
         "file": "amalyth_0.webp",
         "size": [
-          4096,
-          4096
+          2048,
+          2048
         ]
       }
     ],
@@ -61,7 +62,8 @@
         2.68,
         0.48
       ]
-    ]
+    ],
+    "gz": "amalyth.bin.gz"
   },
   "amber": {
     "bin": "amber.bin",
@@ -93,7 +95,8 @@
         2.021,
         0.3
       ]
-    ]
+    ],
+    "gz": "amber.bin.gz"
   },
   "bee": {
     "bin": "bee.bin",
@@ -125,7 +128,8 @@
         1.554,
         0.482
       ]
-    ]
+    ],
+    "gz": "bee.bin.gz"
   },
   "bia": {
     "bin": "bia.bin",
@@ -157,7 +161,8 @@
         1.915,
         0.265
       ]
-    ]
+    ],
+    "gz": "bia.bin.gz"
   },
   "blaze_girl": {
     "bin": "blaze_girl.bin",
@@ -173,8 +178,8 @@
       {
         "file": "blaze_girl_0.webp",
         "size": [
-          4096,
-          4096
+          2048,
+          2048
         ]
       }
     ],
@@ -189,7 +194,8 @@
         2.583,
         0.632
       ]
-    ]
+    ],
+    "gz": "blaze_girl.bin.gz"
   },
   "ellie": {
     "bin": "ellie.bin",
@@ -205,8 +211,8 @@
       {
         "file": "ellie_0.webp",
         "size": [
-          4096,
-          4096
+          2048,
+          2048
         ]
       }
     ],
@@ -221,7 +227,8 @@
         2.342,
         0.448
       ]
-    ]
+    ],
+    "gz": "ellie.bin.gz"
   },
   "elliot": {
     "bin": "elliot.bin",
@@ -237,8 +244,8 @@
       {
         "file": "elliot_0.webp",
         "size": [
-          4096,
-          4096
+          2048,
+          2048
         ]
       }
     ],
@@ -253,7 +260,8 @@
         1.981,
         0.474
       ]
-    ]
+    ],
+    "gz": "elliot.bin.gz"
   },
   "enderwoman": {
     "bin": "enderwoman.bin",
@@ -275,8 +283,8 @@
       {
         "file": "enderwoman_0.webp",
         "size": [
-          4096,
-          4096
+          2048,
+          2048
         ]
       },
       {
@@ -298,7 +306,8 @@
         2.733,
         0.679
       ]
-    ]
+    ],
+    "gz": "enderwoman.bin.gz"
   },
   "galath": {
     "bin": "galath.bin",
@@ -330,7 +339,8 @@
         2.528,
         0.416
       ]
-    ]
+    ],
+    "gz": "galath.bin.gz"
   },
   "goblin": {
     "bin": "goblin.bin",
@@ -362,7 +372,8 @@
         1.091,
         0.228
       ]
-    ]
+    ],
+    "gz": "goblin.bin.gz"
   },
   "jenny": {
     "bin": "jenny.bin",
@@ -394,7 +405,8 @@
         1.981,
         0.399
       ]
-    ]
+    ],
+    "gz": "jenny.bin.gz"
   },
   "kobold": {
     "bin": "kobold.bin",
@@ -410,8 +422,8 @@
       {
         "file": "kobold_0.webp",
         "size": [
-          4096,
-          4096
+          2048,
+          2048
         ]
       }
     ],
@@ -426,7 +438,8 @@
         1.582,
         0.235
       ]
-    ]
+    ],
+    "gz": "kobold.bin.gz"
   },
   "luna": {
     "bin": "luna.bin",
@@ -458,7 +471,8 @@
         1.82,
         0.326
       ]
-    ]
+    ],
+    "gz": "luna.bin.gz"
   },
   "manglelie": {
     "bin": "manglelie.bin",
@@ -480,8 +494,8 @@
       {
         "file": "manglelie_0.webp",
         "size": [
-          4096,
-          4096
+          2048,
+          2048
         ]
       }
     ],
@@ -496,7 +510,8 @@
         1.738,
         0.311
       ]
-    ]
+    ],
+    "gz": "manglelie.bin.gz"
   },
   "slime": {
     "bin": "slime.bin",
@@ -528,7 +543,8 @@
         1.866,
         0.361
       ]
-    ]
+    ],
+    "gz": "slime.bin.gz"
   },
   "snow_girl": {
     "bin": "snow_girl.bin",
@@ -544,8 +560,8 @@
       {
         "file": "snow_girl_0.webp",
         "size": [
-          4096,
-          4096
+          2048,
+          2048
         ]
       }
     ],
@@ -560,7 +576,8 @@
         1.938,
         0.515
       ]
-    ]
+    ],
+    "gz": "snow_girl.bin.gz"
   },
   "villager_woman": {
     "bin": "villager_woman.bin",
@@ -592,6 +609,7 @@
         1.799,
         0.322
       ]
-    ]
+    ],
+    "gz": "villager_woman.bin.gz"
   }
 }
