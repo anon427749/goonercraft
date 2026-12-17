@@ -1,0 +1,597 @@
+{
+  "allie": {
+    "bin": "allie.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 4816,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "allie_0.webp",
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.758,
+        0.211,
+        -0.302
+      ],
+      [
+        0.869,
+        1.972,
+        0.395
+      ]
+    ]
+  },
+  "amalyth": {
+    "bin": "amalyth.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 24760,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "amalyth_0.webp",
+        "size": [
+          4096,
+          4096
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.781,
+        0.01,
+        -1.026
+      ],
+      [
+        0.777,
+        2.68,
+        0.48
+      ]
+    ]
+  },
+  "amber": {
+    "bin": "amber.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 8784,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "amber_0.webp",
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.476,
+        0.004,
+        -0.407
+      ],
+      [
+        0.475,
+        2.021,
+        0.3
+      ]
+    ]
+  },
+  "bee": {
+    "bin": "bee.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 6640,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "bee_0.webp",
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.35,
+        0.56,
+        -0.319
+      ],
+      [
+        0.348,
+        1.554,
+        0.482
+      ]
+    ]
+  },
+  "bia": {
+    "bin": "bia.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 4984,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "bia_0.webp",
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.414,
+        0.011,
+        -0.416
+      ],
+      [
+        0.371,
+        1.915,
+        0.265
+      ]
+    ]
+  },
+  "blaze_girl": {
+    "bin": "blaze_girl.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 13796,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "blaze_girl_0.webp",
+        "size": [
+          4096,
+          4096
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.631,
+        0.007,
+        -0.632
+      ],
+      [
+        0.631,
+        2.583,
+        0.632
+      ]
+    ]
+  },
+  "ellie": {
+    "bin": "ellie.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 11468,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "ellie_0.webp",
+        "size": [
+          4096,
+          4096
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.601,
+        -11.572,
+        -0.586
+      ],
+      [
+        0.601,
+        2.342,
+        0.448
+      ]
+    ]
+  },
+  "elliot": {
+    "bin": "elliot.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 8688,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "elliot_0.webp",
+        "size": [
+          4096,
+          4096
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.465,
+        0.01,
+        -0.302
+      ],
+      [
+        0.542,
+        1.981,
+        0.474
+      ]
+    ]
+  },
+  "enderwoman": {
+    "bin": "enderwoman.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 10148,
+        "offset": 0,
+        "glow": false
+      },
+      {
+        "tex": 1,
+        "verts": 10148,
+        "offset": 172516,
+        "glow": true
+      }
+    ],
+    "textures": [
+      {
+        "file": "enderwoman_0.webp",
+        "size": [
+          4096,
+          4096
+        ]
+      },
+      {
+        "file": "enderwoman_1.webp",
+        "size": [
+          1024,
+          1024
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.598,
+        0.004,
+        -0.672
+      ],
+      [
+        0.593,
+        2.733,
+        0.679
+      ]
+    ]
+  },
+  "galath": {
+    "bin": "galath.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 13184,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "galath_0.webp",
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.781,
+        0.01,
+        -0.652
+      ],
+      [
+        0.777,
+        2.528,
+        0.416
+      ]
+    ]
+  },
+  "goblin": {
+    "bin": "goblin.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 7784,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "goblin_0.webp",
+        "size": [
+          1024,
+          1024
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.272,
+        0.011,
+        -0.212
+      ],
+      [
+        0.272,
+        1.091,
+        0.228
+      ]
+    ]
+  },
+  "jenny": {
+    "bin": "jenny.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 4816,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "jenny_0.webp",
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.482,
+        0.01,
+        -0.302
+      ],
+      [
+        0.489,
+        1.981,
+        0.399
+      ]
+    ]
+  },
+  "kobold": {
+    "bin": "kobold.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 6464,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "kobold_0.webp",
+        "size": [
+          4096,
+          4096
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.359,
+        0.011,
+        -0.526
+      ],
+      [
+        0.359,
+        1.582,
+        0.235
+      ]
+    ]
+  },
+  "luna": {
+    "bin": "luna.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 10444,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "luna_0.webp",
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.669,
+        0.012,
+        -0.791
+      ],
+      [
+        0.829,
+        1.82,
+        0.326
+      ]
+    ]
+  },
+  "manglelie": {
+    "bin": "manglelie.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 8056,
+        "offset": 0,
+        "glow": false
+      },
+      {
+        "tex": 0,
+        "verts": 640,
+        "offset": 136952,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "manglelie_0.webp",
+        "size": [
+          4096,
+          4096
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.505,
+        0.01,
+        -0.321
+      ],
+      [
+        0.5,
+        1.738,
+        0.311
+      ]
+    ]
+  },
+  "slime": {
+    "bin": "slime.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 6948,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "slime_0.webp",
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.418,
+        0.012,
+        -0.369
+      ],
+      [
+        0.412,
+        1.866,
+        0.361
+      ]
+    ]
+  },
+  "snow_girl": {
+    "bin": "snow_girl.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 5964,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "snow_girl_0.webp",
+        "size": [
+          4096,
+          4096
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.368,
+        -0.007,
+        -0.434
+      ],
+      [
+        0.427,
+        1.938,
+        0.515
+      ]
+    ]
+  },
+  "villager_woman": {
+    "bin": "villager_woman.bin",
+    "batches": [
+      {
+        "tex": 0,
+        "verts": 10388,
+        "offset": 0,
+        "glow": false
+      }
+    ],
+    "textures": [
+      {
+        "file": "villager_woman_0.webp",
+        "size": [
+          1024,
+          1024
+        ]
+      }
+    ],
+    "box": [
+      [
+        -0.414,
+        0.004,
+        -0.273
+      ],
+      [
+        0.371,
+        1.799,
+        0.322
+      ]
+    ]
+  }
+}
