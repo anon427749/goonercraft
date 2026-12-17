@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  <a href="https://anon427749.github.io/goonercraft/"><b>Website</b></a>: every character in 3D, scenes, items and the install guide.
+</p>
+
+<p align="center">
   <img alt="Minecraft 26.3" src="https://img.shields.io/badge/Minecraft-26.3-62b47a?style=flat-square">
   <img alt="NeoForge 26.3.0.99+" src="https://img.shields.io/badge/NeoForge-26.3.0.99%2B-e68c36?style=flat-square">
   <img alt="GeckoLib 5.5.7+" src="https://img.shields.io/badge/GeckoLib-5.5.7%2B-5aa9e6?style=flat-square">
@@ -16,6 +20,7 @@
 </p>
 
 <p align="center">
+  <a href="https://anon427749.github.io/goonercraft/">Website</a> &nbsp;|&nbsp;
   <a href="#features">Features</a> &nbsp;|&nbsp;
   <a href="#setup">Setup</a> &nbsp;|&nbsp;
   <a href="#how-to-play">How to play</a> &nbsp;|&nbsp;
