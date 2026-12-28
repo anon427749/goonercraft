@@ -1,0 +1,456 @@
+---- Minecraft Crash Report ----
+// Daisy, daisy...
+
+Time: 2026-12-28 21:26:38
+Description: Render Frame
+
+java.lang.IllegalStateException: Tried to access entity ID before ID assignment
+	at TRANSFORMER/minecraft@26.3/net.minecraft.world.entity.Entity.getId(Entity.java:405) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:jade.mixins.json:EntityAccess from mod jade,APP:sophisticatedcore.mixins.json:MixinEntity from mod sophisticatedcore,APP:waystones.mixins.json:EntityMixin from mod waystones,APP:entityculling.mixins.json:CullableMixin from mod entityculling,APP:transition.mixins.json:ExtensionMixin from mod transition,APP:transition.mixins.json:EntityAccessor from mod transition,APP:balm.neoforge.mixins.json:EntityMixin from mod balm],neoforge.coremods:field_to_getter.net.minecraft.world.entity.entity}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.item.ItemModelResolver.updateForLiving(ItemModelResolver.java:34) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:mixin[APP:mixins.iris.json:entity_render_context.MixinItemRenderer from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.entity.LivingEntityRenderer.extractRenderState(LivingEntityRenderer.java:296) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.essential.json:client.renderer.entity.MixinRendererLivingEntity from mod essential,APP:entityculling.mixins.json:LivingEntityRendererAccessor from mod entityculling,APP:goonercraft.mixins.json:PortLivingFluidMixin from mod goonercraft]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.entity.player.AvatarRenderer.extractRenderState(AvatarRenderer.java:177) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:mixin[APP:mixins.iris.json:MixinAvatarRenderer from mod iris,APP:mixins.essential.json:client.model.Mixin_PlayerEntityRenderStateExt_UpdateRenderState from mod essential,APP:mixins.essential.json:client.renderer.entity.MixinRenderPlayer from mod essential,APP:mixins.essential.json:cosmetics.skinmask.Mixin_ApplyToPlayerRenderer from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.entity.player.AvatarRenderer.extractRenderState(AvatarRenderer.java:46) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:mixin[APP:mixins.iris.json:MixinAvatarRenderer from mod iris,APP:mixins.essential.json:client.model.Mixin_PlayerEntityRenderStateExt_UpdateRenderState from mod essential,APP:mixins.essential.json:client.renderer.entity.MixinRenderPlayer from mod essential,APP:mixins.essential.json:cosmetics.skinmask.Mixin_ApplyToPlayerRenderer from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.entity.player.AvatarRenderer.essential$getTransform(AvatarRenderer.java:1725) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:mixin[APP:mixins.iris.json:MixinAvatarRenderer from mod iris,APP:mixins.essential.json:client.model.Mixin_PlayerEntityRenderStateExt_UpdateRenderState from mod essential,APP:mixins.essential.json:client.renderer.entity.MixinRenderPlayer from mod essential,APP:mixins.essential.json:cosmetics.skinmask.Mixin_ApplyToPlayerRenderer from mod essential]}
+	at TRANSFORMER/essential@1.5.3/gg.essential.model.PlayerMolangQuery.calculatePositionAndRotation(PlayerMolangQuery.java:268) ~[Essential%20(neoforge_26.3).jar:?] {}
+	at TRANSFORMER/essential@1.5.3/gg.essential.model.PlayerMolangQuery.getPositionAndRotation(PlayerMolangQuery.java:289) ~[Essential%20(neoforge_26.3).jar:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.LevelRenderer.handler$bgj000$essential$renderExtraClientCosmeticGeometry(LevelRenderer.java:5609) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.vertexformat.json:immediate.MixinLevelRenderer from mod iris,APP:mixins.iris.json:LevelRendererAccessor from mod iris,APP:mixins.iris.json:MixinLevelRenderer from mod iris,APP:mixins.iris.json:MixinLevelRenderer_Sky from mod iris,APP:mixins.iris.json:shadows.MixinLevelRenderer from mod iris,APP:mixins.iris.forge.json:MixinLevelRenderer from mod iris,APP:lootr-common.mixins.json:accessor.AccessorMixinLevelRenderer from mod lootr,APP:sodium-common.mixins.json:core.render.world.LevelRendererMixin from mod sodium,APP:mixins.essential.json:client.renderer.entity.Mixin_RenderExtraClientCosmeticGeometryInFirstPerson from mod essential,APP:mixins.essential.json:feature.cosmetics.Mixin_UpdateCosmetics from mod essential,APP:mixins.iris.json:shadows.MixinPreventRebuildNearInShadowPass from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.LevelRenderer.submitEntities(LevelRenderer.java:1061) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.vertexformat.json:immediate.MixinLevelRenderer from mod iris,APP:mixins.iris.json:LevelRendererAccessor from mod iris,APP:mixins.iris.json:MixinLevelRenderer from mod iris,APP:mixins.iris.json:MixinLevelRenderer_Sky from mod iris,APP:mixins.iris.json:shadows.MixinLevelRenderer from mod iris,APP:mixins.iris.forge.json:MixinLevelRenderer from mod iris,APP:lootr-common.mixins.json:accessor.AccessorMixinLevelRenderer from mod lootr,APP:sodium-common.mixins.json:core.render.world.LevelRendererMixin from mod sodium,APP:mixins.essential.json:client.renderer.entity.Mixin_RenderExtraClientCosmeticGeometryInFirstPerson from mod essential,APP:mixins.essential.json:feature.cosmetics.Mixin_UpdateCosmetics from mod essential,APP:mixins.iris.json:shadows.MixinPreventRebuildNearInShadowPass from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.LevelRenderer.submitFeatures(LevelRenderer.java:333) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.vertexformat.json:immediate.MixinLevelRenderer from mod iris,APP:mixins.iris.json:LevelRendererAccessor from mod iris,APP:mixins.iris.json:MixinLevelRenderer from mod iris,APP:mixins.iris.json:MixinLevelRenderer_Sky from mod iris,APP:mixins.iris.json:shadows.MixinLevelRenderer from mod iris,APP:mixins.iris.forge.json:MixinLevelRenderer from mod iris,APP:lootr-common.mixins.json:accessor.AccessorMixinLevelRenderer from mod lootr,APP:sodium-common.mixins.json:core.render.world.LevelRendererMixin from mod sodium,APP:mixins.essential.json:client.renderer.entity.Mixin_RenderExtraClientCosmeticGeometryInFirstPerson from mod essential,APP:mixins.essential.json:feature.cosmetics.Mixin_UpdateCosmetics from mod essential,APP:mixins.iris.json:shadows.MixinPreventRebuildNearInShadowPass from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.LevelRenderer.render(LevelRenderer.java:204) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.vertexformat.json:immediate.MixinLevelRenderer from mod iris,APP:mixins.iris.json:LevelRendererAccessor from mod iris,APP:mixins.iris.json:MixinLevelRenderer from mod iris,APP:mixins.iris.json:MixinLevelRenderer_Sky from mod iris,APP:mixins.iris.json:shadows.MixinLevelRenderer from mod iris,APP:mixins.iris.forge.json:MixinLevelRenderer from mod iris,APP:lootr-common.mixins.json:accessor.AccessorMixinLevelRenderer from mod lootr,APP:sodium-common.mixins.json:core.render.world.LevelRendererMixin from mod sodium,APP:mixins.essential.json:client.renderer.entity.Mixin_RenderExtraClientCosmeticGeometryInFirstPerson from mod essential,APP:mixins.essential.json:feature.cosmetics.Mixin_UpdateCosmetics from mod essential,APP:mixins.iris.json:shadows.MixinPreventRebuildNearInShadowPass from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.GameRenderer.mixinextras$bridge$render$91(GameRenderer.java) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:xaerolib.mixins.json:MixinGameRenderer from mod xaerolib,APP:mixins.iris.json:GameRendererAccessor from mod iris,APP:mixins.iris.json:MixinGameRenderer from mod iris,APP:mixins.iris.json:MixinModelViewBobbing from mod iris,APP:sodium-common.mixins.json:core.render.frustum.GameRendererAccessor from mod sodium,APP:sodium-common.mixins.json:core.render.world.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.console.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:workarounds.window_minimized_state.GameRendererMixin from mod sodium,APP:mixins.essential.json:events.Mixin_RenderTickEvent from mod essential,APP:mixins.essential.json:feature.sps.Mixin_FixServerStatusWhenUpdatingIcon from mod essential,APP:mixins.iris.json:MixinGameRenderer_NightVisionCompat from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.GameRenderer.wrapOperation$zfm000$iris$renderLevel(GameRenderer.java:2523) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:xaerolib.mixins.json:MixinGameRenderer from mod xaerolib,APP:mixins.iris.json:GameRendererAccessor from mod iris,APP:mixins.iris.json:MixinGameRenderer from mod iris,APP:mixins.iris.json:MixinModelViewBobbing from mod iris,APP:sodium-common.mixins.json:core.render.frustum.GameRendererAccessor from mod sodium,APP:sodium-common.mixins.json:core.render.world.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.console.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:workarounds.window_minimized_state.GameRendererMixin from mod sodium,APP:mixins.essential.json:events.Mixin_RenderTickEvent from mod essential,APP:mixins.essential.json:feature.sps.Mixin_FixServerStatusWhenUpdatingIcon from mod essential,APP:mixins.iris.json:MixinGameRenderer_NightVisionCompat from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.GameRenderer.renderLevel(GameRenderer.java:680) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:xaerolib.mixins.json:MixinGameRenderer from mod xaerolib,APP:mixins.iris.json:GameRendererAccessor from mod iris,APP:mixins.iris.json:MixinGameRenderer from mod iris,APP:mixins.iris.json:MixinModelViewBobbing from mod iris,APP:sodium-common.mixins.json:core.render.frustum.GameRendererAccessor from mod sodium,APP:sodium-common.mixins.json:core.render.world.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.console.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:workarounds.window_minimized_state.GameRendererMixin from mod sodium,APP:mixins.essential.json:events.Mixin_RenderTickEvent from mod essential,APP:mixins.essential.json:feature.sps.Mixin_FixServerStatusWhenUpdatingIcon from mod essential,APP:mixins.iris.json:MixinGameRenderer_NightVisionCompat from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:503) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:xaerolib.mixins.json:MixinGameRenderer from mod xaerolib,APP:mixins.iris.json:GameRendererAccessor from mod iris,APP:mixins.iris.json:MixinGameRenderer from mod iris,APP:mixins.iris.json:MixinModelViewBobbing from mod iris,APP:sodium-common.mixins.json:core.render.frustum.GameRendererAccessor from mod sodium,APP:sodium-common.mixins.json:core.render.world.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.console.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:workarounds.window_minimized_state.GameRendererMixin from mod sodium,APP:mixins.essential.json:events.Mixin_RenderTickEvent from mod essential,APP:mixins.essential.json:feature.sps.Mixin_FixServerStatusWhenUpdatingIcon from mod essential,APP:mixins.iris.json:MixinGameRenderer_NightVisionCompat from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.renderFrame(Minecraft.java:1334) [minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.json:MixinOptions_Entrypoint from mod iris,APP:xaeroworldmap.mixins.json:MixinMinecraftClient from mod xaeroworldmap,APP:xaeroworldmap.neoforge.mixins.json:MixinForgeMinecraftClient from mod xaeroworldmap,APP:mixins.iris.json:MixinMinecraft_Images from mod iris,APP:mixins.iris.json:MixinMinecraft_Keybinds from mod iris,APP:mixins.iris.json:MixinMinecraft_PipelineManagement from mod iris,APP:mixins.iris.json:entity_render_context.MixinEntityRenderer from mod iris,APP:goonercraft.mixins.json:PortFastClockMixin from mod goonercraft,APP:transition.mixins.json:MinecraftMixin from mod transition,APP:balm.neoforge.mixins.json:MinecraftMixin from mod balm,APP:sodium-common.mixins.json:core.MinecraftMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.debug.MinecraftRenderFrameMixin from mod sodium,APP:sodium-neoforge.mixins.json:platform.neoforge.EntrypointMixin from mod sodium,APP:mixins.essential.json:client.Mixin_SuppressScreenshotBufferFlip from mod essential,APP:mixins.essential.json:client.Mixin_DisableFriendsHotkey from mod essential,APP:mixins.essential.json:client.Mixin_RunEssentialTasks from mod essential,APP:mixins.essential.json:client.MixinMinecraft from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_AddSPSTitle from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_DisplayScreen from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_LoadWorld from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnDisconnectFromServer from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnServerShutdown_SignalClientReady from mod essential,APP:mixins.essential.json:compatibility.vanilla.Mixin_FixDisconnectDuringResourcePackReload from mod essential,APP:mixins.essential.json:events.Mixin_RenderTickEvent_Final from mod essential,APP:mixins.essential.json:client.gui.Mixin_AllowMovementDuringScreens_HandleKeybinds from mod essential,APP:mixins.essential.json:feature.core.Mixin_Shutdown_Late from mod essential,APP:mixins.essential.json:feature.skin_overwrites.MinecraftAccessor from mod essential,APP:mixins.essential.json:feature.skin_overwrites.Mixin_InstallTrustingServicesKeyInfo from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.runTick(Minecraft.java:1240) [minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.json:MixinOptions_Entrypoint from mod iris,APP:xaeroworldmap.mixins.json:MixinMinecraftClient from mod xaeroworldmap,APP:xaeroworldmap.neoforge.mixins.json:MixinForgeMinecraftClient from mod xaeroworldmap,APP:mixins.iris.json:MixinMinecraft_Images from mod iris,APP:mixins.iris.json:MixinMinecraft_Keybinds from mod iris,APP:mixins.iris.json:MixinMinecraft_PipelineManagement from mod iris,APP:mixins.iris.json:entity_render_context.MixinEntityRenderer from mod iris,APP:goonercraft.mixins.json:PortFastClockMixin from mod goonercraft,APP:transition.mixins.json:MinecraftMixin from mod transition,APP:balm.neoforge.mixins.json:MinecraftMixin from mod balm,APP:sodium-common.mixins.json:core.MinecraftMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.debug.MinecraftRenderFrameMixin from mod sodium,APP:sodium-neoforge.mixins.json:platform.neoforge.EntrypointMixin from mod sodium,APP:mixins.essential.json:client.Mixin_SuppressScreenshotBufferFlip from mod essential,APP:mixins.essential.json:client.Mixin_DisableFriendsHotkey from mod essential,APP:mixins.essential.json:client.Mixin_RunEssentialTasks from mod essential,APP:mixins.essential.json:client.MixinMinecraft from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_AddSPSTitle from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_DisplayScreen from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_LoadWorld from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnDisconnectFromServer from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnServerShutdown_SignalClientReady from mod essential,APP:mixins.essential.json:compatibility.vanilla.Mixin_FixDisconnectDuringResourcePackReload from mod essential,APP:mixins.essential.json:events.Mixin_RenderTickEvent_Final from mod essential,APP:mixins.essential.json:client.gui.Mixin_AllowMovementDuringScreens_HandleKeybinds from mod essential,APP:mixins.essential.json:feature.core.Mixin_Shutdown_Late from mod essential,APP:mixins.essential.json:feature.skin_overwrites.MinecraftAccessor from mod essential,APP:mixins.essential.json:feature.skin_overwrites.Mixin_InstallTrustingServicesKeyInfo from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.run(Minecraft.java:941) [minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.json:MixinOptions_Entrypoint from mod iris,APP:xaeroworldmap.mixins.json:MixinMinecraftClient from mod xaeroworldmap,APP:xaeroworldmap.neoforge.mixins.json:MixinForgeMinecraftClient from mod xaeroworldmap,APP:mixins.iris.json:MixinMinecraft_Images from mod iris,APP:mixins.iris.json:MixinMinecraft_Keybinds from mod iris,APP:mixins.iris.json:MixinMinecraft_PipelineManagement from mod iris,APP:mixins.iris.json:entity_render_context.MixinEntityRenderer from mod iris,APP:goonercraft.mixins.json:PortFastClockMixin from mod goonercraft,APP:transition.mixins.json:MinecraftMixin from mod transition,APP:balm.neoforge.mixins.json:MinecraftMixin from mod balm,APP:sodium-common.mixins.json:core.MinecraftMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.debug.MinecraftRenderFrameMixin from mod sodium,APP:sodium-neoforge.mixins.json:platform.neoforge.EntrypointMixin from mod sodium,APP:mixins.essential.json:client.Mixin_SuppressScreenshotBufferFlip from mod essential,APP:mixins.essential.json:client.Mixin_DisableFriendsHotkey from mod essential,APP:mixins.essential.json:client.Mixin_RunEssentialTasks from mod essential,APP:mixins.essential.json:client.MixinMinecraft from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_AddSPSTitle from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_DisplayScreen from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_LoadWorld from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnDisconnectFromServer from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnServerShutdown_SignalClientReady from mod essential,APP:mixins.essential.json:compatibility.vanilla.Mixin_FixDisconnectDuringResourcePackReload from mod essential,APP:mixins.essential.json:events.Mixin_RenderTickEvent_Final from mod essential,APP:mixins.essential.json:client.gui.Mixin_AllowMovementDuringScreens_HandleKeybinds from mod essential,APP:mixins.essential.json:feature.core.Mixin_Shutdown_Late from mod essential,APP:mixins.essential.json:feature.skin_overwrites.MinecraftAccessor from mod essential,APP:mixins.essential.json:feature.skin_overwrites.Mixin_InstallTrustingServicesKeyInfo from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.main.Main.main(Main.java:296) [minecraft-client-patched-26.3.0.119.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-12.0.17.jar:12.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at io.github.zekerzhayard.forgewrapper.installer.Main.main(Main.java:67) [ForgeWrapper-prism-2026-08-01.jar:prism-2026-08-01] {}
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) [NewLaunch.jar:?] {}
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) [NewLaunch.jar:?] {}
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) [NewLaunch.jar:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at TRANSFORMER/minecraft@26.3/net.minecraft.world.entity.Entity.getId(Entity.java:405) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:jade.mixins.json:EntityAccess from mod jade,APP:sophisticatedcore.mixins.json:MixinEntity from mod sophisticatedcore,APP:waystones.mixins.json:EntityMixin from mod waystones,APP:entityculling.mixins.json:CullableMixin from mod entityculling,APP:transition.mixins.json:ExtensionMixin from mod transition,APP:transition.mixins.json:EntityAccessor from mod transition,APP:balm.neoforge.mixins.json:EntityMixin from mod balm],neoforge.coremods:field_to_getter.net.minecraft.world.entity.entity}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.item.ItemModelResolver.updateForLiving(ItemModelResolver.java:34) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:mixin[APP:mixins.iris.json:entity_render_context.MixinItemRenderer from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.entity.LivingEntityRenderer.extractRenderState(LivingEntityRenderer.java:296) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.essential.json:client.renderer.entity.MixinRendererLivingEntity from mod essential,APP:entityculling.mixins.json:LivingEntityRendererAccessor from mod entityculling,APP:goonercraft.mixins.json:PortLivingFluidMixin from mod goonercraft]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.entity.player.AvatarRenderer.extractRenderState(AvatarRenderer.java:177) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:mixin[APP:mixins.iris.json:MixinAvatarRenderer from mod iris,APP:mixins.essential.json:client.model.Mixin_PlayerEntityRenderStateExt_UpdateRenderState from mod essential,APP:mixins.essential.json:client.renderer.entity.MixinRenderPlayer from mod essential,APP:mixins.essential.json:cosmetics.skinmask.Mixin_ApplyToPlayerRenderer from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.entity.player.AvatarRenderer.extractRenderState(AvatarRenderer.java:46) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:mixin[APP:mixins.iris.json:MixinAvatarRenderer from mod iris,APP:mixins.essential.json:client.model.Mixin_PlayerEntityRenderStateExt_UpdateRenderState from mod essential,APP:mixins.essential.json:client.renderer.entity.MixinRenderPlayer from mod essential,APP:mixins.essential.json:cosmetics.skinmask.Mixin_ApplyToPlayerRenderer from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.entity.player.AvatarRenderer.essential$getTransform(AvatarRenderer.java:1725) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:mixin[APP:mixins.iris.json:MixinAvatarRenderer from mod iris,APP:mixins.essential.json:client.model.Mixin_PlayerEntityRenderStateExt_UpdateRenderState from mod essential,APP:mixins.essential.json:client.renderer.entity.MixinRenderPlayer from mod essential,APP:mixins.essential.json:cosmetics.skinmask.Mixin_ApplyToPlayerRenderer from mod essential]}
+	at TRANSFORMER/essential@1.5.3/gg.essential.model.PlayerMolangQuery.calculatePositionAndRotation(PlayerMolangQuery.java:268) ~[Essential%20(neoforge_26.3).jar:?] {}
+	at TRANSFORMER/essential@1.5.3/gg.essential.model.PlayerMolangQuery.getPositionAndRotation(PlayerMolangQuery.java:289) ~[Essential%20(neoforge_26.3).jar:?] {}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.LevelRenderer.handler$bgj000$essential$renderExtraClientCosmeticGeometry(LevelRenderer.java:5609) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.vertexformat.json:immediate.MixinLevelRenderer from mod iris,APP:mixins.iris.json:LevelRendererAccessor from mod iris,APP:mixins.iris.json:MixinLevelRenderer from mod iris,APP:mixins.iris.json:MixinLevelRenderer_Sky from mod iris,APP:mixins.iris.json:shadows.MixinLevelRenderer from mod iris,APP:mixins.iris.forge.json:MixinLevelRenderer from mod iris,APP:lootr-common.mixins.json:accessor.AccessorMixinLevelRenderer from mod lootr,APP:sodium-common.mixins.json:core.render.world.LevelRendererMixin from mod sodium,APP:mixins.essential.json:client.renderer.entity.Mixin_RenderExtraClientCosmeticGeometryInFirstPerson from mod essential,APP:mixins.essential.json:feature.cosmetics.Mixin_UpdateCosmetics from mod essential,APP:mixins.iris.json:shadows.MixinPreventRebuildNearInShadowPass from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.LevelRenderer.submitEntities(LevelRenderer.java:1061) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.vertexformat.json:immediate.MixinLevelRenderer from mod iris,APP:mixins.iris.json:LevelRendererAccessor from mod iris,APP:mixins.iris.json:MixinLevelRenderer from mod iris,APP:mixins.iris.json:MixinLevelRenderer_Sky from mod iris,APP:mixins.iris.json:shadows.MixinLevelRenderer from mod iris,APP:mixins.iris.forge.json:MixinLevelRenderer from mod iris,APP:lootr-common.mixins.json:accessor.AccessorMixinLevelRenderer from mod lootr,APP:sodium-common.mixins.json:core.render.world.LevelRendererMixin from mod sodium,APP:mixins.essential.json:client.renderer.entity.Mixin_RenderExtraClientCosmeticGeometryInFirstPerson from mod essential,APP:mixins.essential.json:feature.cosmetics.Mixin_UpdateCosmetics from mod essential,APP:mixins.iris.json:shadows.MixinPreventRebuildNearInShadowPass from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.LevelRenderer.submitFeatures(LevelRenderer.java:333) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.vertexformat.json:immediate.MixinLevelRenderer from mod iris,APP:mixins.iris.json:LevelRendererAccessor from mod iris,APP:mixins.iris.json:MixinLevelRenderer from mod iris,APP:mixins.iris.json:MixinLevelRenderer_Sky from mod iris,APP:mixins.iris.json:shadows.MixinLevelRenderer from mod iris,APP:mixins.iris.forge.json:MixinLevelRenderer from mod iris,APP:lootr-common.mixins.json:accessor.AccessorMixinLevelRenderer from mod lootr,APP:sodium-common.mixins.json:core.render.world.LevelRendererMixin from mod sodium,APP:mixins.essential.json:client.renderer.entity.Mixin_RenderExtraClientCosmeticGeometryInFirstPerson from mod essential,APP:mixins.essential.json:feature.cosmetics.Mixin_UpdateCosmetics from mod essential,APP:mixins.iris.json:shadows.MixinPreventRebuildNearInShadowPass from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.LevelRenderer.render(LevelRenderer.java:204) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.vertexformat.json:immediate.MixinLevelRenderer from mod iris,APP:mixins.iris.json:LevelRendererAccessor from mod iris,APP:mixins.iris.json:MixinLevelRenderer from mod iris,APP:mixins.iris.json:MixinLevelRenderer_Sky from mod iris,APP:mixins.iris.json:shadows.MixinLevelRenderer from mod iris,APP:mixins.iris.forge.json:MixinLevelRenderer from mod iris,APP:lootr-common.mixins.json:accessor.AccessorMixinLevelRenderer from mod lootr,APP:sodium-common.mixins.json:core.render.world.LevelRendererMixin from mod sodium,APP:mixins.essential.json:client.renderer.entity.Mixin_RenderExtraClientCosmeticGeometryInFirstPerson from mod essential,APP:mixins.essential.json:feature.cosmetics.Mixin_UpdateCosmetics from mod essential,APP:mixins.iris.json:shadows.MixinPreventRebuildNearInShadowPass from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.GameRenderer.mixinextras$bridge$render$91(GameRenderer.java) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:xaerolib.mixins.json:MixinGameRenderer from mod xaerolib,APP:mixins.iris.json:GameRendererAccessor from mod iris,APP:mixins.iris.json:MixinGameRenderer from mod iris,APP:mixins.iris.json:MixinModelViewBobbing from mod iris,APP:sodium-common.mixins.json:core.render.frustum.GameRendererAccessor from mod sodium,APP:sodium-common.mixins.json:core.render.world.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.console.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:workarounds.window_minimized_state.GameRendererMixin from mod sodium,APP:mixins.essential.json:events.Mixin_RenderTickEvent from mod essential,APP:mixins.essential.json:feature.sps.Mixin_FixServerStatusWhenUpdatingIcon from mod essential,APP:mixins.iris.json:MixinGameRenderer_NightVisionCompat from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.GameRenderer.wrapOperation$zfm000$iris$renderLevel(GameRenderer.java:2523) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:xaerolib.mixins.json:MixinGameRenderer from mod xaerolib,APP:mixins.iris.json:GameRendererAccessor from mod iris,APP:mixins.iris.json:MixinGameRenderer from mod iris,APP:mixins.iris.json:MixinModelViewBobbing from mod iris,APP:sodium-common.mixins.json:core.render.frustum.GameRendererAccessor from mod sodium,APP:sodium-common.mixins.json:core.render.world.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.console.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:workarounds.window_minimized_state.GameRendererMixin from mod sodium,APP:mixins.essential.json:events.Mixin_RenderTickEvent from mod essential,APP:mixins.essential.json:feature.sps.Mixin_FixServerStatusWhenUpdatingIcon from mod essential,APP:mixins.iris.json:MixinGameRenderer_NightVisionCompat from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.GameRenderer.renderLevel(GameRenderer.java:680) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:xaerolib.mixins.json:MixinGameRenderer from mod xaerolib,APP:mixins.iris.json:GameRendererAccessor from mod iris,APP:mixins.iris.json:MixinGameRenderer from mod iris,APP:mixins.iris.json:MixinModelViewBobbing from mod iris,APP:sodium-common.mixins.json:core.render.frustum.GameRendererAccessor from mod sodium,APP:sodium-common.mixins.json:core.render.world.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.console.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:workarounds.window_minimized_state.GameRendererMixin from mod sodium,APP:mixins.essential.json:events.Mixin_RenderTickEvent from mod essential,APP:mixins.essential.json:feature.sps.Mixin_FixServerStatusWhenUpdatingIcon from mod essential,APP:mixins.iris.json:MixinGameRenderer_NightVisionCompat from mod iris]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:503) ~[minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:xaerolib.mixins.json:MixinGameRenderer from mod xaerolib,APP:mixins.iris.json:GameRendererAccessor from mod iris,APP:mixins.iris.json:MixinGameRenderer from mod iris,APP:mixins.iris.json:MixinModelViewBobbing from mod iris,APP:sodium-common.mixins.json:core.render.frustum.GameRendererAccessor from mod sodium,APP:sodium-common.mixins.json:core.render.world.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.console.GameRendererMixin from mod sodium,APP:sodium-common.mixins.json:workarounds.window_minimized_state.GameRendererMixin from mod sodium,APP:mixins.essential.json:events.Mixin_RenderTickEvent from mod essential,APP:mixins.essential.json:feature.sps.Mixin_FixServerStatusWhenUpdatingIcon from mod essential,APP:mixins.iris.json:MixinGameRenderer_NightVisionCompat from mod iris]}
+-- Render Frame Details --
+Details:
+	Modules: 
+		ADVAPI32.dll:Расширенная библиотека API Windows 32:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		AUDIOSES.DLL:Сеанс обработки звука:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		AVRT.dll:Среда выполнения мультимедиа в реальном времени:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		AppXDeploymentClient.dll:DLL-библиотека клиента развертывания AppX:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		COMCTL32.dll:Библиотека элементов управления взаимодействия с пользователем:6.10 (WinBuild.160101.0800):Microsoft Corporation
+		CRYPT32.dll:API32 криптографии:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		CRYPTBASE.dll:Base cryptographic API DLL:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		CRYPTSP.dll:Cryptographic Service Provider API:10.0.19041.5856 (WinBuild.160101.0800):Microsoft Corporation
+		ColorAdapterClient.dll:Microsoft Color Adapter Client:10.0.19041.5129 (WinBuild.160101.0800):Microsoft Corporation
+		CoreMessaging.dll:Microsoft CoreMessaging Dll:10.0.19041.5915:Microsoft Corporation
+		CoreUIComponents.dll:Microsoft Core UI Components Dll:10.0.19041.3636:Microsoft Corporation
+		D3DCOMPILER_47.dll:Direct3D HLSL Compiler:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		DBGHELP.DLL:Windows Image Helper:10.0.19041.5848 (WinBuild.160101.0800):Microsoft Corporation
+		DEVOBJ.dll:Device Information Set DLL:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		DNSAPI.dll:Динамическая библиотека API DNS-клиента:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		DPAPI.DLL:Data Protection API:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		DWMAPI.DLL:Интерфейс API диспетчера окон рабочего стола (Майкрософт):10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		DWrite.dll:Службы Microsoft DirectX Typography:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		DXGI.DLL:DirectX Graphics Infrastructure:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		GDI32.dll:GDI Client DLL:10.0.19041.6157 (WinBuild.160101.0800):Microsoft Corporation
+		GLU32.dll:Библиотека подпрограмм OpenGL:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		IMM32.DLL:Multi-User Windows IMM32 API Client DLL:10.0.19041.6157 (WinBuild.160101.0800):Microsoft Corporation
+		IPHLPAPI.DLL:API вспомогательного приложения IP:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		KERNEL32.DLL:Библиотека клиента Windows NT BASE API:10.0.19041.5915 (WinBuild.160101.0800):Microsoft Corporation
+		KERNELBASE.dll:Библиотека клиента Windows NT BASE API:10.0.19041.5915 (WinBuild.160101.0800):Microsoft Corporation
+		MMDevApi.dll:MMDevice API:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		MSACM32.dll:Фильтр диспетчера аудиосжатия Microsoft:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		MSASN1.dll:ASN.1 Runtime APIs:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		MSCTF.dll:Серверная библиотека MSCTF:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		NLAapi.dll:Network Location Awareness 2:10.0.19041.6456 (WinBuild.160101.0800):Microsoft Corporation
+		NSI.dll:NSI User-mode interface DLL:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		NTASN1.dll:Microsoft ASN.1 API:10.0.19041.1 (WinBuild.160101.0800):Microsoft Corporation
+		OLEAUT32.dll:OLEAUT32.DLL:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		OPENGL32.DLL:OpenGL Client DLL:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		Oleacc.dll:Active Accessibility Core Component:7.2.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		OpenAL.dll:Main implementation library:1.25.2:
+		POWRPROF.dll:DLL модуля поддержки профиля управления питанием:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		PSAPI.DLL:Process Status Helper:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		RPCRT4.dll:Библиотека удаленного вызова процедур:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		SDL3.dll:SDL:3, 4, 14, 0:
+		SETUPAPI.dll:Windows Setup API:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		SHCORE.dll:SHCORE:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		SHELL32.dll:Общая библиотека оболочки Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		SSPICLI.DLL:Security Support Provider Interface:10.0.19041.6328 (WinBuild.160101.0800):Microsoft Corporation
+		Secur32.dll:Security Support Provider Interface:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		UMPDC.dll
+		USER32.dll:Многопользовательская библиотека клиента USER API Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		USERENV.dll:Userenv:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		USP10.dll:Uniscribe Unicode script processor:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		VCRUNTIME140.dll:Microsoft® C Runtime Library:14.44.35208.0:Microsoft Corporation
+		VERSION.dll:Version Checking and File Installation Libraries:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		WINMM.dll:MCI API DLL:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		WINSTA.dll:Winstation Library:10.0.19041.6456 (WinBuild.160101.0800):Microsoft Corporation
+		WINTRUST.dll:Microsoft Trust Verification APIs:10.0.19041.6456 (WinBuild.160101.0800):Microsoft Corporation
+		WS2_32.dll:32-разрядная библиотека Windows Socket 2.0:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		WTSAPI32.dll:Windows Remote Desktop Session Host Server SDK APIs:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		Wldp.dll:Политика блокировки Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		amsi.dll:Anti-Malware Scan Interface:10.0.19041.4355 (WinBuild.160101.0800):Microsoft Corporation
+		apphelp.dll:Клиентская библиотека совместимости приложений:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		awt.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		bcrypt.dll:Библиотека криптографических примитивов Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		bcryptPrimitives.dll:Windows Cryptographic Primitives Library:10.0.19041.5007 (WinBuild.160101.0800):Microsoft Corporation
+		cfgmgr32.dll:Configuration Manager DLL:10.0.19041.3996 (WinBuild.160101.0800):Microsoft Corporation
+		clbcatq.dll:COM+ Configuration Catalog:2001.12.10941.16384 (WinBuild.160101.0800):Microsoft Corporation
+		com_antivirus.dll:Kaspersky ComAntivirus Component:21.27.6.449:Kaspersky
+		combase.dll:Microsoft COM для Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		cryptnet.dll:Crypto Network Related API:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		d3d11.dll:Direct3D 11 Runtime:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		dataexchange.dll:Data exchange:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		dbgcore.DLL:Windows Core Debugging Helpers:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		dcomp.dll:Microsoft DirectComposition Library:10.0.19041.6157 (WinBuild.160101.0800):Microsoft Corporation
+		drvstore.dll:Driver Store API:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		dxcore.dll:DXCore:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		extnet.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		fastprox.dll:WMI Custom Marshaller:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		freetype.dll:Font Rendering Library:2.15.0:The FreeType Project
+		fwpuclnt.dll:API пользовательского режима FWP/IPsec:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		gdi32full.dll:GDI Client DLL:10.0.19041.6157 (WinBuild.160101.0800):Microsoft Corporation
+		graphics-hook64.dll:OBS Graphics Hook:1.8.1.0:OBS Project
+		hid.dll:Библиотека пользователя HID:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		imagehlp.dll:Windows NT Image Helper:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		java.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		javaw.exe:OpenJDK Platform binary:25.0.5.1:Microsoft
+		jemalloc.dll
+		jimage.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		jli.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		jna5984264673317416970.dll:JNA native library:7.0.2:Java(TM) Native Access (JNA)
+		jvm.dll:OpenJDK 64-Bit server VM:25.0.5.1:Microsoft
+		kernel.appcore.dll:AppModel API Host:10.0.19041.3758 (WinBuild.160101.0800):Microsoft Corporation
+		lwjgl.dll
+		lwjgl_opengl.dll
+		lwjgl_stb.dll
+		lwjgl_vma.dll
+		management.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		management_ext.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		mscms.dll:DLL-библиотека системы сопоставления цветов Майкрософт:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		msdmo.dll:DMO Runtime:10.0.19041.1 (WinBuild.160101.0800):Microsoft Corporation
+		msvcp140.dll:Microsoft® C Runtime Library:14.44.35208.0:Microsoft Corporation
+		msvcp_win.dll:Microsoft® C Runtime Library:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		msvcrt.dll:Windows NT CRT DLL:7.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		mswsock.dll:Расширение поставщика службы API Microsoft Windows Sockets 2.0:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		napinsp.dll:Поставщик оболочки совместимости для имен электронной почты:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		ncrypt.dll:Маршрутизатор Windows NCrypt:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		net.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		nio.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		ntdll.dll:Системная библиотека NT:10.0.19041.4842 (WinBuild.160101.0800):Microsoft Corporation
+		ntmarta.dll:Поставщик Windows NT MARTA:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		nvgpucomp64.dll:NVIDIA GPU Compiler Driver, Version 610.88 :32.0.16.1088:NVIDIA Corporation
+		nvoglv64.dll:NVIDIA Compatible OpenGL ICD:32.0.16.1088:NVIDIA Corporation
+		nvspcap64.dll:NVIDIA Game Proxy\x008\x16\x01FileVersion\x00\x001:11.0.9.251\x00\x008\x16\x01Produc:NVIDIA Corporation\x00\x00L$\x01FileDescriptio
+		ole32.dll:Microsoft OLE для Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		ow-graphics-hook64.dll:Overwolf Graphics Hook:1.0.1.0:Overwolf
+		ow-graphics-vulkan.dll:Overlay:2.2.319.1:Overwolf LTD
+		owclient.dll:Overlay:2.2.319.2:Overwolf LTD
+		pdh.dll:Модуль поддержки данных производительности Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		perfos.dll:Библиотека объектов производительности системы Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		perfproc.dll:Библиотека объектов производительности системных процессов Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		pnrpnsp.dll:Поставщик пространства имен PNRP:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		product_info.dll:Product info library:21.27.6.449:Kaspersky
+		profapi.dll:User Profile Basic API:10.0.19041.6033 (WinBuild.160101.0800):Microsoft Corporation
+		rasadhlp.dll:Remote Access AutoDial Helper:10.0.19041.6328 (WinBuild.160101.0800):Microsoft Corporation
+		resourcepolicyclient.dll:Resource Policy Client:10.0.19041.4355 (WinBuild.160101.0800):Microsoft Corporation
+		rsaenh.dll:Microsoft Enhanced Cryptographic Provider:10.0.19041.1 (WinBuild.160101.0800):Microsoft Corporation
+		sapi.dll:Speech API:5.3.24006.00 (WinBuild.160101.0800):Microsoft Corporation
+		sechost.dll:Host for SCM/SDDL/LSA Lookup APIs:10.0.19041.1 (WinBuild.160101.0800):Microsoft Corporation
+		shaderc.dll
+		shlwapi.dll:Библиотека небольших программ оболочки:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		spirv-cross.dll
+		sunmscapi.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		syslookup.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		textinputframework.dll:"TextInputFramework.DYNLINK":10.0.19041.6456 (WinBuild.160101.0800):Microsoft Corporation
+		twinapi.appcore.dll:twinapi.appcore:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		ucrtbase.dll:Microsoft® C Runtime Library:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		uxtheme.dll:Библиотека тем UxTheme (Microsoft):10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		vcruntime140_1.dll:Microsoft® C Runtime Library:14.44.35208.0:Microsoft Corporation
+		verify.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+		vulkan-1.dll:Vulkan Loader:1.4.341.0:
+		wbemcomn.dll:WMI:10.0.19041.5794 (WinBuild.160101.0800):Microsoft Corporation
+		wbemprox.dll:WMI:10.0.19041.4474 (WinBuild.160101.0800):Microsoft Corporation
+		wbemsvc.dll:WMI:10.0.19041.4474 (WinBuild.160101.0800):Microsoft Corporation
+		win32u.dll:Win32u:10.0.19041.6456 (WinBuild.160101.0800):Microsoft Corporation
+		windows.staterepositorycore.dll:Windows StateRepository API Core:10.0.19041.6456 (WinBuild.160101.0800):Microsoft Corporation
+		windows.storage.dll:API хранения Microsoft WinRT:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		winmmbase.dll:Базовая библиотека API расширения мультимедиа:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		winrnr.dll:LDAP RnR Provider DLL:10.0.19041.3636 (WinBuild.160101.0800):Microsoft Corporation
+		wintypes.dll:Библиотека DLL основных типов Windows:10.0.19041.4522 (WinBuild.160101.0800):Microsoft Corporation
+		wshbth.dll:Windows Sockets Helper DLL:10.0.19041.5848 (WinBuild.160101.0800):Microsoft Corporation
+		wshunix.dll:AF_UNIX Winsock2 Helper DLL:10.0.19041.5438 (WinBuild.160101.0800):Microsoft Corporation
+		zip.dll:OpenJDK Platform binary:25.0.5.1:Microsoft
+	Post effects: [minecraft:end_of_frame]
+Stacktrace:
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.runTick(Minecraft.java:1240) [minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.json:MixinOptions_Entrypoint from mod iris,APP:xaeroworldmap.mixins.json:MixinMinecraftClient from mod xaeroworldmap,APP:xaeroworldmap.neoforge.mixins.json:MixinForgeMinecraftClient from mod xaeroworldmap,APP:mixins.iris.json:MixinMinecraft_Images from mod iris,APP:mixins.iris.json:MixinMinecraft_Keybinds from mod iris,APP:mixins.iris.json:MixinMinecraft_PipelineManagement from mod iris,APP:mixins.iris.json:entity_render_context.MixinEntityRenderer from mod iris,APP:goonercraft.mixins.json:PortFastClockMixin from mod goonercraft,APP:transition.mixins.json:MinecraftMixin from mod transition,APP:balm.neoforge.mixins.json:MinecraftMixin from mod balm,APP:sodium-common.mixins.json:core.MinecraftMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.debug.MinecraftRenderFrameMixin from mod sodium,APP:sodium-neoforge.mixins.json:platform.neoforge.EntrypointMixin from mod sodium,APP:mixins.essential.json:client.Mixin_SuppressScreenshotBufferFlip from mod essential,APP:mixins.essential.json:client.Mixin_DisableFriendsHotkey from mod essential,APP:mixins.essential.json:client.Mixin_RunEssentialTasks from mod essential,APP:mixins.essential.json:client.MixinMinecraft from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_AddSPSTitle from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_DisplayScreen from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_LoadWorld from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnDisconnectFromServer from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnServerShutdown_SignalClientReady from mod essential,APP:mixins.essential.json:compatibility.vanilla.Mixin_FixDisconnectDuringResourcePackReload from mod essential,APP:mixins.essential.json:events.Mixin_RenderTickEvent_Final from mod essential,APP:mixins.essential.json:client.gui.Mixin_AllowMovementDuringScreens_HandleKeybinds from mod essential,APP:mixins.essential.json:feature.core.Mixin_Shutdown_Late from mod essential,APP:mixins.essential.json:feature.skin_overwrites.MinecraftAccessor from mod essential,APP:mixins.essential.json:feature.skin_overwrites.Mixin_InstallTrustingServicesKeyInfo from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.run(Minecraft.java:941) [minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.json:MixinOptions_Entrypoint from mod iris,APP:xaeroworldmap.mixins.json:MixinMinecraftClient from mod xaeroworldmap,APP:xaeroworldmap.neoforge.mixins.json:MixinForgeMinecraftClient from mod xaeroworldmap,APP:mixins.iris.json:MixinMinecraft_Images from mod iris,APP:mixins.iris.json:MixinMinecraft_Keybinds from mod iris,APP:mixins.iris.json:MixinMinecraft_PipelineManagement from mod iris,APP:mixins.iris.json:entity_render_context.MixinEntityRenderer from mod iris,APP:goonercraft.mixins.json:PortFastClockMixin from mod goonercraft,APP:transition.mixins.json:MinecraftMixin from mod transition,APP:balm.neoforge.mixins.json:MinecraftMixin from mod balm,APP:sodium-common.mixins.json:core.MinecraftMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.debug.MinecraftRenderFrameMixin from mod sodium,APP:sodium-neoforge.mixins.json:platform.neoforge.EntrypointMixin from mod sodium,APP:mixins.essential.json:client.Mixin_SuppressScreenshotBufferFlip from mod essential,APP:mixins.essential.json:client.Mixin_DisableFriendsHotkey from mod essential,APP:mixins.essential.json:client.Mixin_RunEssentialTasks from mod essential,APP:mixins.essential.json:client.MixinMinecraft from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_AddSPSTitle from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_DisplayScreen from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_LoadWorld from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnDisconnectFromServer from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnServerShutdown_SignalClientReady from mod essential,APP:mixins.essential.json:compatibility.vanilla.Mixin_FixDisconnectDuringResourcePackReload from mod essential,APP:mixins.essential.json:events.Mixin_RenderTickEvent_Final from mod essential,APP:mixins.essential.json:client.gui.Mixin_AllowMovementDuringScreens_HandleKeybinds from mod essential,APP:mixins.essential.json:feature.core.Mixin_Shutdown_Late from mod essential,APP:mixins.essential.json:feature.skin_overwrites.MinecraftAccessor from mod essential,APP:mixins.essential.json:feature.skin_overwrites.Mixin_InstallTrustingServicesKeyInfo from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.main.Main.main(Main.java:296) [minecraft-client-patched-26.3.0.119.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-12.0.17.jar:12.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at io.github.zekerzhayard.forgewrapper.installer.Main.main(Main.java:67) [ForgeWrapper-prism-2026-08-01.jar:prism-2026-08-01] {}
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) [NewLaunch.jar:?] {}
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) [NewLaunch.jar:?] {}
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) [NewLaunch.jar:?] {}
+
+
+-- Uptime --
+Details:
+	JVM uptime: 72.194s
+	Wall uptime: 63.865s
+	High-res time: 70.993s
+	Client ticks: 820 ticks / 41.000s
+Stacktrace:
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.fillReport(Minecraft.java:2510) [minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.json:MixinOptions_Entrypoint from mod iris,APP:xaeroworldmap.mixins.json:MixinMinecraftClient from mod xaeroworldmap,APP:xaeroworldmap.neoforge.mixins.json:MixinForgeMinecraftClient from mod xaeroworldmap,APP:mixins.iris.json:MixinMinecraft_Images from mod iris,APP:mixins.iris.json:MixinMinecraft_Keybinds from mod iris,APP:mixins.iris.json:MixinMinecraft_PipelineManagement from mod iris,APP:mixins.iris.json:entity_render_context.MixinEntityRenderer from mod iris,APP:goonercraft.mixins.json:PortFastClockMixin from mod goonercraft,APP:transition.mixins.json:MinecraftMixin from mod transition,APP:balm.neoforge.mixins.json:MinecraftMixin from mod balm,APP:sodium-common.mixins.json:core.MinecraftMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.debug.MinecraftRenderFrameMixin from mod sodium,APP:sodium-neoforge.mixins.json:platform.neoforge.EntrypointMixin from mod sodium,APP:mixins.essential.json:client.Mixin_SuppressScreenshotBufferFlip from mod essential,APP:mixins.essential.json:client.Mixin_DisableFriendsHotkey from mod essential,APP:mixins.essential.json:client.Mixin_RunEssentialTasks from mod essential,APP:mixins.essential.json:client.MixinMinecraft from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_AddSPSTitle from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_DisplayScreen from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_LoadWorld from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnDisconnectFromServer from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnServerShutdown_SignalClientReady from mod essential,APP:mixins.essential.json:compatibility.vanilla.Mixin_FixDisconnectDuringResourcePackReload from mod essential,APP:mixins.essential.json:events.Mixin_RenderTickEvent_Final from mod essential,APP:mixins.essential.json:client.gui.Mixin_AllowMovementDuringScreens_HandleKeybinds from mod essential,APP:mixins.essential.json:feature.core.Mixin_Shutdown_Late from mod essential,APP:mixins.essential.json:feature.skin_overwrites.MinecraftAccessor from mod essential,APP:mixins.essential.json:feature.skin_overwrites.Mixin_InstallTrustingServicesKeyInfo from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:983) [minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.json:MixinOptions_Entrypoint from mod iris,APP:xaeroworldmap.mixins.json:MixinMinecraftClient from mod xaeroworldmap,APP:xaeroworldmap.neoforge.mixins.json:MixinForgeMinecraftClient from mod xaeroworldmap,APP:mixins.iris.json:MixinMinecraft_Images from mod iris,APP:mixins.iris.json:MixinMinecraft_Keybinds from mod iris,APP:mixins.iris.json:MixinMinecraft_PipelineManagement from mod iris,APP:mixins.iris.json:entity_render_context.MixinEntityRenderer from mod iris,APP:goonercraft.mixins.json:PortFastClockMixin from mod goonercraft,APP:transition.mixins.json:MinecraftMixin from mod transition,APP:balm.neoforge.mixins.json:MinecraftMixin from mod balm,APP:sodium-common.mixins.json:core.MinecraftMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.debug.MinecraftRenderFrameMixin from mod sodium,APP:sodium-neoforge.mixins.json:platform.neoforge.EntrypointMixin from mod sodium,APP:mixins.essential.json:client.Mixin_SuppressScreenshotBufferFlip from mod essential,APP:mixins.essential.json:client.Mixin_DisableFriendsHotkey from mod essential,APP:mixins.essential.json:client.Mixin_RunEssentialTasks from mod essential,APP:mixins.essential.json:client.MixinMinecraft from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_AddSPSTitle from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_DisplayScreen from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_LoadWorld from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnDisconnectFromServer from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnServerShutdown_SignalClientReady from mod essential,APP:mixins.essential.json:compatibility.vanilla.Mixin_FixDisconnectDuringResourcePackReload from mod essential,APP:mixins.essential.json:events.Mixin_RenderTickEvent_Final from mod essential,APP:mixins.essential.json:client.gui.Mixin_AllowMovementDuringScreens_HandleKeybinds from mod essential,APP:mixins.essential.json:feature.core.Mixin_Shutdown_Late from mod essential,APP:mixins.essential.json:feature.skin_overwrites.MinecraftAccessor from mod essential,APP:mixins.essential.json:feature.skin_overwrites.Mixin_InstallTrustingServicesKeyInfo from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.run(Minecraft.java:961) [minecraft-client-patched-26.3.0.119.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:mixins.iris.json:MixinOptions_Entrypoint from mod iris,APP:xaeroworldmap.mixins.json:MixinMinecraftClient from mod xaeroworldmap,APP:xaeroworldmap.neoforge.mixins.json:MixinForgeMinecraftClient from mod xaeroworldmap,APP:mixins.iris.json:MixinMinecraft_Images from mod iris,APP:mixins.iris.json:MixinMinecraft_Keybinds from mod iris,APP:mixins.iris.json:MixinMinecraft_PipelineManagement from mod iris,APP:mixins.iris.json:entity_render_context.MixinEntityRenderer from mod iris,APP:goonercraft.mixins.json:PortFastClockMixin from mod goonercraft,APP:transition.mixins.json:MinecraftMixin from mod transition,APP:balm.neoforge.mixins.json:MinecraftMixin from mod balm,APP:sodium-common.mixins.json:core.MinecraftMixin from mod sodium,APP:sodium-common.mixins.json:features.gui.hooks.debug.MinecraftRenderFrameMixin from mod sodium,APP:sodium-neoforge.mixins.json:platform.neoforge.EntrypointMixin from mod sodium,APP:mixins.essential.json:client.Mixin_SuppressScreenshotBufferFlip from mod essential,APP:mixins.essential.json:client.Mixin_DisableFriendsHotkey from mod essential,APP:mixins.essential.json:client.Mixin_RunEssentialTasks from mod essential,APP:mixins.essential.json:client.MixinMinecraft from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_AddSPSTitle from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_DisplayScreen from mod essential,APP:mixins.essential.json:client.gui.Mixin_UpdateWindowTitle_LoadWorld from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnDisconnectFromServer from mod essential,APP:mixins.essential.json:compatibility.forge.revertregistrycme.Mixin_RevertRegistryCME_OnServerShutdown_SignalClientReady from mod essential,APP:mixins.essential.json:compatibility.vanilla.Mixin_FixDisconnectDuringResourcePackReload from mod essential,APP:mixins.essential.json:events.Mixin_RenderTickEvent_Final from mod essential,APP:mixins.essential.json:client.gui.Mixin_AllowMovementDuringScreens_HandleKeybinds from mod essential,APP:mixins.essential.json:feature.core.Mixin_Shutdown_Late from mod essential,APP:mixins.essential.json:feature.skin_overwrites.MinecraftAccessor from mod essential,APP:mixins.essential.json:feature.skin_overwrites.Mixin_InstallTrustingServicesKeyInfo from mod essential]}
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.main.Main.main(Main.java:296) [minecraft-client-patched-26.3.0.119.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-12.0.17.jar:12.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at io.github.zekerzhayard.forgewrapper.installer.Main.main(Main.java:67) [ForgeWrapper-prism-2026-08-01.jar:prism-2026-08-01] {}
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) [NewLaunch.jar:?] {}
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) [NewLaunch.jar:?] {}
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) [NewLaunch.jar:?] {}
+
+
+-- Window --
+Details:
+	Error section: Render
+
+-- Affected level --
+Details:
+	All players: 1 total; LocalPlayer{name=FrostyDonuts, id=80, pos=(-542.4673114115378, 64.5, 906.4215271007383), mode=SURVIVAL, permission=none}
+	Chunk stats: 1521, 1057
+	Level dimension: minecraft:overworld
+	Level time: 285344 game time, 370785 day time
+	Level spawn location: World: (-48,71,64), Section: (at 0,7,0 in -3,4,4; chunk contains blocks -48,-64,64 to -33,319,79), Region: (-1,0; contains chunks -32,0 to -1,31, blocks -512,-64,0 to -1,319,511)
+	Server brand: neoforge
+	Server type: Integrated singleplayer server
+	Tracked entity count: 185
+	Client weather: Raining: false, thundering: false
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla, vanilla, mod_resources, mod/sodium, mod/enchdesc, mod/kuma_api, mod/mousetweaks, mod/jade, mod/geckolib, mod/sophisticatedstorage, mod/xaerolib, mod/resourcefulconfig, mod/trender, mod/sophisticatedcore, mod/shogi, mod/waystones, mod/clumps, mod/xaeroworldmap, mod/neoforge, mod/naturescompass, mod/entityculling, mod/iris, mod/goonercraft, mod/sophisticatedbackpacks, mod/appleskin, mod/lootr, mod/transition, mod/balm, mod/prickle, mod/shogi_api, mod/mezz_config, mod/jei, mod/corpse, mod/essential, Essential Assets, essential
+
+-- System Details --
+Details:
+	Minecraft Version: 26.3
+	Minecraft Version ID: 26.3
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 25.0.5.1, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+	Memory: 2288952808 bytes (2182 MiB) / 3707764736 bytes (3536 MiB) up to 8589934592 bytes (8192 MiB)
+	Memory (heap): init: 512MiB, used: 1350MiB, committed: 3536MiB, max: 8192MiB
+	Memory (non-heap): init: 007MiB, used: 396MiB, committed: 416MiB, max: 000MiB
+	CPUs: 20
+	Processor Vendor: GenuineIntel
+	Processor Name: 12th Gen Intel(R) Core(TM) i7-12700K
+	Identifier: Intel64 Family 6 Model 151 Stepping 2
+	Microarchitecture: Alder Lake
+	Frequency (GHz): 3.61
+	Number of physical packages: 1
+	Number of physical CPUs: 12
+	Number of logical CPUs: 20
+	Graphics card #0 name: NVIDIA GeForce RTX 4060 Ti
+	Graphics card #0 vendor: NVIDIA
+	Graphics card #0 VRAM (MiB): 16380.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 32.0.16.1088
+	Graphics card #1 name: Intel(R) UHD Graphics 770
+	Graphics card #1 vendor: Intel Corporation
+	Graphics card #1 VRAM (MiB): 2048.00
+	Graphics card #1 deviceId: VideoController2
+	Graphics card #1 versionInfo: 32.0.101.7085
+	Memory slot #0 capacity (MiB): 16384.00
+	Memory slot #0 clockSpeed (GHz): 2.40
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MiB): 16384.00
+	Memory slot #1 clockSpeed (GHz): 2.40
+	Memory slot #1 type: DDR4
+	Virtual memory max (MiB): 56093.46
+	Virtual memory used (MiB): 21657.16
+	Swap memory total (MiB): 23552.00
+	Swap memory used (MiB): 571.11
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 323153.53, total: 1907071.00
+	Space in storage for workdir (MiB): available: 323153.53, total: 1907071.00
+	Operating System Version: Microsoft Windows 10 build 19045
+	Process Elevated: false
+	Process Loads: Uptime: 72s, user: 206s (287.76%), kernel: 9s (12.50%), total: 215s (300.27%)
+	Process Virtual Size (MiB): 1812.14
+	Process Resident Size (MiB): 4698.85
+	JVM Flags: 6 total; -XX:StackShadowPages=32 -XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Xms512m -Xmx8192m
+	Debug Flags: 0 total; 
+	Loaded Shaderpack: (off)
+	Launched Version: 26.3
+	Launcher name: PrismLauncher
+	Backend library: LWJGL version 3.4.3+4
+	Window size: 854x480
+	Surface Info: acquired, FIFO, 854 x 480
+	SDL Platform: Windows
+	Graphics Device: NVIDIA GeForce RTX 4060 Ti/PCIe/SSE2
+	Graphics Backend: OpenGL
+	Graphics Vendor: NVIDIA Corporation
+	Graphics Drivers: 3.3.0 NVIDIA 610.88
+	Graphics Device Extensions: GL_ARB_multi_draw_indirect, GL_ARB_shader_draw_parameters, GL_ARB_base_instance, GL_KHR_debug, GL_ARB_draw_indirect, GL_ARB_clip_control, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+	Graphics Device Type: OTHER
+	Graphics Device Features: DeviceFeatures[wireframeFillMode=true, shaderDrawParameters=true, multiDrawDirectInterleaved=false, multiDrawDirectSeparate=true, multiDrawIndirect=true, drawIndirect=true, nonZeroFirstInstance=true, persistentMapping=false]
+	GL debug messages: 
+	Is Modded: Definitely; Client brand changed to 'neoforge'
+	Universe: 400921fb54442d18
+	Type: Client
+	Transparency: regular
+	Render Distance: 16/16 chunks
+	Narrator config: OFF
+	Narrator status: true
+	Resource Packs: vanilla, mod_resources, mod/sodium, mod/enchdesc, mod/kuma_api (incompatible), mod/mousetweaks (incompatible), mod/jade (incompatible), mod/geckolib, mod/sophisticatedstorage (incompatible), mod/xaerolib (incompatible), mod/resourcefulconfig, mod/trender, mod/sophisticatedcore (incompatible), mod/shogi (incompatible), mod/waystones (incompatible), mod/clumps (incompatible), mod/xaeroworldmap (incompatible), mod/neoforge (incompatible), mod/naturescompass (incompatible), mod/entityculling, mod/iris, mod/goonercraft, mod/sophisticatedbackpacks (incompatible), mod/appleskin (incompatible), mod/lootr, mod/transition, mod/balm (incompatible), mod/prickle, mod/shogi_api, mod/mezz_config, mod/jei (incompatible), mod/corpse, mod/essential (incompatible)
+	Sound Cache: 1010094 bytes in 6 buffers
+	Current Language: en_us
+	Locale: en_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 20x 12th Gen Intel(R) Core(TM) i7-12700K
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['FrostyDonuts'/80, l='ServerLevel[New World]', x=-542.47, y=64.50, z=906.42]]
+	Active Data Packs: vanilla, mod_data, mod/sodium, mod/enchdesc, mod/kuma_api (incompatible), mod/mousetweaks (incompatible), mod/jade (incompatible), mod/geckolib, mod/sophisticatedstorage (incompatible), mod/xaerolib (incompatible), mod/resourcefulconfig, mod/trender (incompatible), mod/sophisticatedcore (incompatible), mod/shogi (incompatible), mod/waystones (incompatible), mod/clumps (incompatible), mod/xaeroworldmap (incompatible), mod/neoforge, mod/naturescompass, mod/entityculling (incompatible), mod/iris, mod/goonercraft, mod/sophisticatedbackpacks (incompatible), mod/appleskin (incompatible), mod/lootr, mod/transition (incompatible), mod/balm (incompatible), mod/prickle, mod/shogi_api, mod/mezz_config, mod/jei (incompatible), mod/corpse, mod/essential (incompatible)
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla, mod/appleskin (incompatible), mod/balm (incompatible), mod/clumps (incompatible), mod/corpse, mod/enchdesc, mod/entityculling (incompatible), mod/essential (incompatible), mod/geckolib, mod/goonercraft, mod/iris, mod/jade (incompatible), mod/jei (incompatible), mod/kuma_api (incompatible), mod/lootr, mod/mezz_config, mod/mousetweaks (incompatible), mod/naturescompass, mod/neoforge, mod/prickle, mod/resourcefulconfig, mod/shogi (incompatible), mod/shogi_api, mod/sodium, mod/sophisticatedbackpacks (incompatible), mod/sophisticatedcore (incompatible), mod/sophisticatedstorage (incompatible), mod/transition (incompatible), mod/trender (incompatible), mod/waystones (incompatible), mod/xaerolib (incompatible), mod/xaeroworldmap (incompatible), mod_data, mod/lootr:datapacks/lootr_no_advancements, mod/lootr:datapacks/lootr_no_suspicious_blocks
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: 6601062924103369555
+	Suppressed Exceptions: ~~NONE~~
+	Type: Integrated Server
+	Is Modded: Definitely; Client brand changed to 'neoforge'; Server brand changed to 'neoforge'
+	Launched Version: 26.3
+	Class Processors: 
+		02.98%: neoforge:access_transformer
+		00.03%: neoforge:mixin_frame_context
+		00.00%: neoforge:computing_frames (marker)
+		00.01%: neoforge:runtime_enum_extender
+		02.25%: neoforge:mixin
+		00.00%: neoforge:simple_processors_default (marker)
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.entity.entity
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.biome.biome
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.entity.blockentity
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.flowerpotblock
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.levelgen.structure.structure
+		00.12%: neoforge.coremods:method_redirector
+	Mod List: 
+		appleskin-neoforge-mc26.3-3.0.10.jar              |AppleSkin                     |appleskin                     |3.0.10+mc26.3       |Manifest: 1b12ae7b7f129821957c33c6efee0ff1da25af1c4ed8b1f1fa112f41244928e7
+		balm-neoforge-26.3-26.3.0.4.jar                   |Balm                          |balm                          |26.3.0.4            |Manifest: 25ddb7c650746380bd7f76eb6b04afe9e144d4d7c0f7e53756e2874c25daf5b0
+		Clumps-neoforge-26.3-26.3.2.jar                   |Clumps                        |clumps                        |26.3.2              |Manifest: 18d65f554984a81a4dfe5f5e4038298ae02e6d8cc66870469305e8fae2a1fb79
+		corpse-neoforge-1.1.22+26.3.jar                   |Corpse                        |corpse                        |1.1.22+26.3         |Manifest: 03109a81370c2515562ff06e777315aa979e0fe11f6025e513f94c5e1cf53a90
+		EnchantmentDescriptions-neoforge-MC26.3-26.3.0.2.j|EnchantmentDescriptions       |enchdesc                      |26.3.0.2            |Manifest: bd321d6cb2af7051dccca5292f4e02cdc40d6f8a63262fae75fd9162fdb65b8a
+		entityculling-neoforge-1.12.3-mc26.3.jar          |EntityCulling                 |entityculling                 |1.12.3              |Manifest: 7c9b8c30f983d5a13e91cfcf3d3f157fc566668b1176562074f4d4a9e51e72ee
+		Essential (neoforge_26.3).jar                     |Essential                     |essential                     |1.5.3               |Manifest: f4e2914f3e79662d212da3be893ff488184580222e185da2fd67551b1852da0a
+		geckolib-neoforge-26.3-5.5.7.jar                  |GeckoLib 5                    |geckolib                      |5.5.7               |Manifest: 0ec0677c0e2f24fd5925aabe999dd2af2393662a26b16b00f688cf38838b08e3
+		goonercraft-2.1.0.jar                             |GoonerCraft                   |goonercraft                   |2.1.0               |Manifest: 73ba8db60f8b51fafe158d1250d8341186d2b0f911ed2f8a5ee73d0049b7176f
+		iris-neoforge-1.12.3-mc26.3.jar                   |Iris                          |iris                          |1.12.3+mc26.3       |Manifest: 368430e3870eea6e6a19c33bf369dc00519364cd40abed9ef342a1e278891abf
+		Jade-mc26.3-NeoForge-26.3.5.jar                   |Jade                          |jade                          |26.3.5+neoforge     |Manifest: c981ed9ad46613d0805dd10a435190d92e6850a61df3c5f4f6d653e24ef0b712
+		jei-26.3-neoforge-31.25.0.136.jar                 |Just Enough Items             |jei                           |31.25.0.136         |Manifest: 5f9044dfe9be8496857075a505efb8dc8393dc73ba86917aa39db598d4ce12e0
+		kuma-api-neoforge-26.3.0.4.jar                    |KumaAPI                       |kuma_api                      |26.3.0.4            |Manifest: 8f80fcac1f44ba46102f8de651664f2e6bfd7c453319eb6d692639e5de541555
+		lootr-neoforge-26.3-1.25.42.124.jar               |Lootr                         |lootr                         |1.25.42.124         |Manifest: ecdc2c692ce2450d24e8a5251668b6752d8afefdad40eb2838a943f8c6d217fe
+		mezz_config-26.3-neoforge-0.7.6.jar               |MezzConfig                    |mezz_config                   |0.7.6               |Manifest: 0b30cd2befe168b5ec6d03cda7d98a2e2b6286b2818c9b36cf5999e6d90ea7a0
+		minecraft-client-patched-26.3.0.119.jar           |Minecraft                     |minecraft                     |26.3                |Manifest: 937cb462d7ad95039b54696523fdfd88194530c8d3a0922d044e8164ef2cb209
+		MouseTweaks-neoforge-mc26.3-2.31.jar              |Mouse Tweaks                  |mousetweaks                   |2.31                |Manifest: e9ec08badec2e36f875a6b001b456284a40e337f6f224e85c7373770bce8103f
+		NaturesCompass-26.3-3.3.1-neoforge.jar            |Nature's Compass              |naturescompass                |26.3-3.3.1-neoforge |Manifest: 1cc349a87e6dce2e370817a295274aad2b9fbf8ec6dba34f24bd587665aae3d5
+		neoforge-26.3.0.119-universal.jar                 |NeoForge                      |neoforge                      |26.3.0.119          |Manifest: 855cf47e39d09415d7212f4043c2ade2f2d7104615643f098b4cbb28d20a7fe1
+		PrickleMC-neoforge-MC26.3-26.3.0.2.jar            |PrickleMC                     |prickle                       |26.3.0.2            |Manifest: e89766f7b4a75d3bd828aadd56479a0ec674cc23cf60e66b6fe95a98b9bbefd8
+		resourcefulconfig-neoforge-26.3-6.0.1.jar         |Resourcefulconfig             |resourcefulconfig             |6.0.1               |Manifest: 94609489b6bf4c1aa257accac697020e8c5ffa00c9ea8d1960ef45842d1b301b
+		shogi-neoforge-26.3-26.3.0.3.jar                  |Shogi                         |shogi                         |26.3.0.3            |Manifest: 840231483f126d9f4cd090486d5308ff621590390c1a188eab019a758c669dcf
+		net.blay09.mods.shogi-api-26.3.0.3.jar            |Shogi API                     |shogi_api                     |26.3.0.3            |Manifest: 9ec0a037b729e26ea98e134020b483c71397e3e8422feb7048fee72a72df2d1c
+		net.caffeinemc.sodium-neoforge-0.9.4+mc26.3-mod.ja|Sodium                        |sodium                        |0.9.4+mc26.3        |Manifest: 4fd095a9f2d50d47e390ec77db41ce039772292ef4d398bb61123f2887d3f90c
+		sophisticatedbackpacks-26.3-3.26.32.2314.jar      |Sophisticated Backpacks       |sophisticatedbackpacks        |3.26.32             |Manifest: 4027f5d0b05bc975d5f97111535b327e4810055d5b8f4ad5ccfbf22e36295de3
+		sophisticatedcore-26.3-1.5.55.2556.jar            |Sophisticated Core            |sophisticatedcore             |1.5.55              |Manifest: f5b115eb994337cd1ee3942ef70f2acef445e9a10723f662c49ad1cb2b83e3e6
+		sophisticatedstorage-26.3-1.5.148.2291.jar        |Sophisticated Storage         |sophisticatedstorage          |1.5.148             |Manifest: ca72af86e63c1418ba6e77bf45c48aab5aebfbf4a03046cbd478a22c49c896e1
+		TRansition-1.0.29-26.3-neoforge-SNAPSHOT.jar      |TRansition                    |transition                    |1.0.29              |Manifest: 21245c94bc2cdbabf6b15dda72e7dd4deb1390ae5d6c84cb87d5d528b0bf12cb
+		TRender-1.0.18-26.3-neoforge-SNAPSHOT.jar         |TRender                       |trender                       |1.0.18              |Manifest: f828c4832a0b4c31bb069c0c364bf8ea361c7ba2c979d68a347ab4c2c23594e1
+		waystones-neoforge-26.3-26.3.0.4.jar              |Waystones                     |waystones                     |26.3.0.4            |Manifest: a5df3262d4e0849c1df27ce407c6bccc7b4bd13f6dc1dc6e29d89422f15620ab
+		xaeroworldmap-neoforge-26.3-1.47.3.jar            |Xaero's World Map             |xaeroworldmap                 |1.47.3              |Manifest: 85bdfe6453a7bfdf1af52e6838a48d1ac960d34ad012b71738ea589cf23d66e5
+		xaerolib-neoforge-26.3-1.8.11.jar                 |XaeroLib                      |xaerolib                      |1.8.11              |Manifest: b63f7f31f830820899224e3ae00d8b00039a54f3c8f6d705d719f0b725f457b1
+	Crash Report UUID: e72e7162-d2fc-4b0a-bd11-93ef350108d6
+	FML: 12.0.17
+	NeoForge: 26.3.0.119
+	Class Processors: 
+		02.98%: neoforge:access_transformer
+		00.03%: neoforge:mixin_frame_context
+		00.00%: neoforge:computing_frames (marker)
+		00.01%: neoforge:runtime_enum_extender
+		02.25%: neoforge:mixin
+		00.00%: neoforge:simple_processors_default (marker)
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.entity.entity
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.biome.biome
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.entity.blockentity
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.flowerpotblock
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.levelgen.structure.structure
+		00.12%: neoforge.coremods:method_redirector
+	Mod List: 
+		appleskin-neoforge-mc26.3-3.0.10.jar              |AppleSkin                     |appleskin                     |3.0.10+mc26.3       |Manifest: 1b12ae7b7f129821957c33c6efee0ff1da25af1c4ed8b1f1fa112f41244928e7
+		balm-neoforge-26.3-26.3.0.4.jar                   |Balm                          |balm                          |26.3.0.4            |Manifest: 25ddb7c650746380bd7f76eb6b04afe9e144d4d7c0f7e53756e2874c25daf5b0
+		Clumps-neoforge-26.3-26.3.2.jar                   |Clumps                        |clumps                        |26.3.2              |Manifest: 18d65f554984a81a4dfe5f5e4038298ae02e6d8cc66870469305e8fae2a1fb79
+		corpse-neoforge-1.1.22+26.3.jar                   |Corpse                        |corpse                        |1.1.22+26.3         |Manifest: 03109a81370c2515562ff06e777315aa979e0fe11f6025e513f94c5e1cf53a90
+		EnchantmentDescriptions-neoforge-MC26.3-26.3.0.2.j|EnchantmentDescriptions       |enchdesc                      |26.3.0.2            |Manifest: bd321d6cb2af7051dccca5292f4e02cdc40d6f8a63262fae75fd9162fdb65b8a
+		entityculling-neoforge-1.12.3-mc26.3.jar          |EntityCulling                 |entityculling                 |1.12.3              |Manifest: 7c9b8c30f983d5a13e91cfcf3d3f157fc566668b1176562074f4d4a9e51e72ee
+		Essential (neoforge_26.3).jar                     |Essential                     |essential                     |1.5.3               |Manifest: f4e2914f3e79662d212da3be893ff488184580222e185da2fd67551b1852da0a
+		geckolib-neoforge-26.3-5.5.7.jar                  |GeckoLib 5                    |geckolib                      |5.5.7               |Manifest: 0ec0677c0e2f24fd5925aabe999dd2af2393662a26b16b00f688cf38838b08e3
+		goonercraft-2.1.0.jar                             |GoonerCraft                   |goonercraft                   |2.1.0               |Manifest: 73ba8db60f8b51fafe158d1250d8341186d2b0f911ed2f8a5ee73d0049b7176f
+		iris-neoforge-1.12.3-mc26.3.jar                   |Iris                          |iris                          |1.12.3+mc26.3       |Manifest: 368430e3870eea6e6a19c33bf369dc00519364cd40abed9ef342a1e278891abf
+		Jade-mc26.3-NeoForge-26.3.5.jar                   |Jade                          |jade                          |26.3.5+neoforge     |Manifest: c981ed9ad46613d0805dd10a435190d92e6850a61df3c5f4f6d653e24ef0b712
+		jei-26.3-neoforge-31.25.0.136.jar                 |Just Enough Items             |jei                           |31.25.0.136         |Manifest: 5f9044dfe9be8496857075a505efb8dc8393dc73ba86917aa39db598d4ce12e0
+		kuma-api-neoforge-26.3.0.4.jar                    |KumaAPI                       |kuma_api                      |26.3.0.4            |Manifest: 8f80fcac1f44ba46102f8de651664f2e6bfd7c453319eb6d692639e5de541555
+		lootr-neoforge-26.3-1.25.42.124.jar               |Lootr                         |lootr                         |1.25.42.124         |Manifest: ecdc2c692ce2450d24e8a5251668b6752d8afefdad40eb2838a943f8c6d217fe
+		mezz_config-26.3-neoforge-0.7.6.jar               |MezzConfig                    |mezz_config                   |0.7.6               |Manifest: 0b30cd2befe168b5ec6d03cda7d98a2e2b6286b2818c9b36cf5999e6d90ea7a0
+		minecraft-client-patched-26.3.0.119.jar           |Minecraft                     |minecraft                     |26.3                |Manifest: 937cb462d7ad95039b54696523fdfd88194530c8d3a0922d044e8164ef2cb209
+		MouseTweaks-neoforge-mc26.3-2.31.jar              |Mouse Tweaks                  |mousetweaks                   |2.31                |Manifest: e9ec08badec2e36f875a6b001b456284a40e337f6f224e85c7373770bce8103f
+		NaturesCompass-26.3-3.3.1-neoforge.jar            |Nature's Compass              |naturescompass                |26.3-3.3.1-neoforge |Manifest: 1cc349a87e6dce2e370817a295274aad2b9fbf8ec6dba34f24bd587665aae3d5
+		neoforge-26.3.0.119-universal.jar                 |NeoForge                      |neoforge                      |26.3.0.119          |Manifest: 855cf47e39d09415d7212f4043c2ade2f2d7104615643f098b4cbb28d20a7fe1
+		PrickleMC-neoforge-MC26.3-26.3.0.2.jar            |PrickleMC                     |prickle                       |26.3.0.2            |Manifest: e89766f7b4a75d3bd828aadd56479a0ec674cc23cf60e66b6fe95a98b9bbefd8
+		resourcefulconfig-neoforge-26.3-6.0.1.jar         |Resourcefulconfig             |resourcefulconfig             |6.0.1               |Manifest: 94609489b6bf4c1aa257accac697020e8c5ffa00c9ea8d1960ef45842d1b301b
+		shogi-neoforge-26.3-26.3.0.3.jar                  |Shogi                         |shogi                         |26.3.0.3            |Manifest: 840231483f126d9f4cd090486d5308ff621590390c1a188eab019a758c669dcf
+		net.blay09.mods.shogi-api-26.3.0.3.jar            |Shogi API                     |shogi_api                     |26.3.0.3            |Manifest: 9ec0a037b729e26ea98e134020b483c71397e3e8422feb7048fee72a72df2d1c
+		net.caffeinemc.sodium-neoforge-0.9.4+mc26.3-mod.ja|Sodium                        |sodium                        |0.9.4+mc26.3        |Manifest: 4fd095a9f2d50d47e390ec77db41ce039772292ef4d398bb61123f2887d3f90c
+		sophisticatedbackpacks-26.3-3.26.32.2314.jar      |Sophisticated Backpacks       |sophisticatedbackpacks        |3.26.32             |Manifest: 4027f5d0b05bc975d5f97111535b327e4810055d5b8f4ad5ccfbf22e36295de3
+		sophisticatedcore-26.3-1.5.55.2556.jar            |Sophisticated Core            |sophisticatedcore             |1.5.55              |Manifest: f5b115eb994337cd1ee3942ef70f2acef445e9a10723f662c49ad1cb2b83e3e6
+		sophisticatedstorage-26.3-1.5.148.2291.jar        |Sophisticated Storage         |sophisticatedstorage          |1.5.148             |Manifest: ca72af86e63c1418ba6e77bf45c48aab5aebfbf4a03046cbd478a22c49c896e1
+		TRansition-1.0.29-26.3-neoforge-SNAPSHOT.jar      |TRansition                    |transition                    |1.0.29              |Manifest: 21245c94bc2cdbabf6b15dda72e7dd4deb1390ae5d6c84cb87d5d528b0bf12cb
+		TRender-1.0.18-26.3-neoforge-SNAPSHOT.jar         |TRender                       |trender                       |1.0.18              |Manifest: f828c4832a0b4c31bb069c0c364bf8ea361c7ba2c979d68a347ab4c2c23594e1
+		waystones-neoforge-26.3-26.3.0.4.jar              |Waystones                     |waystones                     |26.3.0.4            |Manifest: a5df3262d4e0849c1df27ce407c6bccc7b4bd13f6dc1dc6e29d89422f15620ab
+		xaeroworldmap-neoforge-26.3-1.47.3.jar            |Xaero's World Map             |xaeroworldmap                 |1.47.3              |Manifest: 85bdfe6453a7bfdf1af52e6838a48d1ac960d34ad012b71738ea589cf23d66e5
+		xaerolib-neoforge-26.3-1.8.11.jar                 |XaeroLib                      |xaerolib                      |1.8.11              |Manifest: b63f7f31f830820899224e3ae00d8b00039a54f3c8f6d705d719f0b725f457b1
+	Crash Report UUID: eae2da7a-4600-4d80-998b-acc288c3eda8
+	FML: 12.0.17
+	NeoForge: 26.3.0.119
